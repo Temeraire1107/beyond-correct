@@ -1,16 +1,23 @@
 import { ui, chinese } from "./language"
+import { preferModelScope } from "./modelSource"
 import { frenchPrompt } from './prompts/french'
 import type { PracticeLanguage, Question } from './types'
 
 const params = new URLSearchParams(location.search)
 export type LocalSize = "1.7B" | "4B"
-export const defaultSize: LocalSize = params.get("model")?.toLowerCase() === "4b" ? "4B" : "1.7B"
+const requested = params.get("model")?.toLowerCase()
+export const defaultSize: LocalSize = requested === "1.7b" ? "1.7B" : requested === "4b" || chinese ? "4B" : "1.7B"
 let modelSize: LocalSize = defaultSize
 
 async function createGenerator(report?: (message: string) => void) {
-    const { pipeline } = await import('@huggingface/transformers')
+    const { pipeline, env } = await import('@huggingface/transformers')
     const split = modelSize === "1.7B"
-    return await pipeline(
+    const original = env.fetch
+    if (chinese && !split) {
+        env.fetch = preferModelScope(original, () => report?.("魔搭暂不可用，正在尝试 Hugging Face…"))
+    }
+    try {
+        return await pipeline(
         "text-generation",
         split ? "huggingworld/Qwen3-1.7B" : `onnx-community/Qwen3-${modelSize}-ONNX`,
         {
@@ -26,7 +33,10 @@ async function createGenerator(report?: (message: string) => void) {
                 }
             }
         }
-    )
+        )
+    } finally {
+        env.fetch = original
+    }
 }
 
 let generator: Awaited<ReturnType<typeof createGenerator>> | null = null
