@@ -2,6 +2,9 @@ import { ui } from "./language"
 import { useState } from "react"
 import Quiz from "./components/Quiz"
 import WordImport from "./components/WordImport"
+import ModelCache from "./components/ModelCache"
+import { demoQuestions } from "./demo"
+import { useHardware, hardwareMessage } from "./hardware"
 import type { PracticeLanguage } from "./types"
 import { defaultSize, type LocalSize, loadModel, GenerationError, providers, type Provider } from "./ai"
 
@@ -49,6 +52,10 @@ function App() {
 
     const [session, setSession] =
         useState<StudySession | null>(null)
+    const [demo, setDemo] = useState(false)
+    const hardware = useHardware(!session && !cloud)
+    const blocked = !cloud && (hardware.status === "checking" || hardware.status === "unavailable")
+    const downloadGB = provider === "1.7B" ? 1.2 : 2.8
 
     const [loading, setLoading] = useState(false)
     const [stage, setStage] = useState("")
@@ -133,8 +140,23 @@ function App() {
         }
     }
 
+    function startDemo() {
+        const cards = shuffle(demoQuestions(language, 1))
+        setDemo(true)
+        setKey("")
+        setQuestions(cards)
+        setGroups([cards.map(card => card.word)])
+        setSession(createSession(cards.length))
+        setGroupIndex(0)
+        setSubmitted(false)
+        setFinished(false)
+        setError("")
+        setFailedWords([])
+    }
+
     // Start a new study session
     async function handleStart() {
+        if (blocked || importing) return
 
         const words = parseWords(input)
 
@@ -202,12 +224,19 @@ function App() {
             setGroups(reviewGroups)
             setGroupIndex(0)
 
-            await loadGroup(reviewGroups[0])
+            if (demo) {
+                const cards = demoQuestions(language, session.round + 1)
+                setQuestions(reviewWords.map(word => cards.find(card => card.word === word)!))
+                setSubmitted(false)
+            } else {
+                await loadGroup(reviewGroups[0])
+            }
         }
     }
 
     // Reset the current session
     function handleReset(): void {
+        setDemo(false)
 
         setSession(null)
         setKey("")
@@ -240,6 +269,10 @@ function App() {
                     <section className="intro">
                         <h1>{ui("Learn words ", "在语境中")}<em>{ui("in context", "记单词")}</em></h1>
                         <p>{ui(english ? "Practice English in context and see simpler English explanations after submission." : "Practice French in context and see English translations after submission.", `用${english ? "英语" : "法语"}例句练习填空，提交后查看中文翻译。答错和蒙对的词会自动进入复测。`)}</p>
+                        <div className="demo-entry">
+                            <button disabled={importing} onClick={startDemo}>{ui("Try 8 questions", "轻量体验 · 8 题")}</button>
+                            <small>{ui("Built-in examples · No model download or API key", "内置例题 · 无需下载模型或填写 API 密钥")}</small>
+                        </div>
                         <img src={import.meta.env.BASE_URL + (english ? "english.svg" : "cards.svg")} alt="" />
                     </section>
                     <section className="editor panel">
@@ -251,7 +284,7 @@ function App() {
                         <div className="row note"><span>{ui("Duplicates are removed automatically", "自动过滤重复单词")}</span>
                             {!input.trim() && <button className="link" disabled={importing}
                                 onClick={() => setInput(english ? "achieve\ncurious\nborrow\npatient\ndespite\nconfidence\nrarely\nfuture" : "réussir\ndévouement\nfainéant\naccueillir\nmalgré\nconfiance\nsouvent\navenir")}>
-                                {ui("Try a sample", "试用示例词表")}</button>}
+                                {ui("Fill sample words", "填入示例单词")}</button>}
                         </div>
                         <WordImport key={language} language={language} busy={importing} setBusy={setImporting}
                             append={words => setInput(old => parseWords([old, ...words].join("\n")).join("\n"))} />
@@ -285,6 +318,19 @@ function App() {
                     {!cloud && <small>{ui("Download source: Hugging Face", provider === "4B"
                         ? "下载源：魔搭 ModelScope（社区 ONNX 版），连接失败时尝试 Hugging Face。"
                         : "下载源：Hugging Face（分离权重版）。国内网络建议选择 4B。")}</small>}
+                    {!cloud && <div className="hardware" role="status">
+                        <div className="row"><b>{ui("Device check", "硬件检测")}</b>
+                            <button className="link" disabled={hardware.status === "checking"} onClick={hardware.retry}>{ui("Check again","重新检测")}</button>
+                        </div>
+                        <small className={hardware.status}>{hardwareMessage(hardware.status)}</small>
+                        {hardware.space !== undefined && <small>
+                            {ui("Estimated browser storage available: ", "浏览器预计可用存储：")}{hardware.space.toFixed(1)} GB
+                            {hardware.space < downloadGB && ui(" · May be too low for a new download.", " · 可能不足以缓存新模型。")}
+                        </small>}
+                        {!blocked && <small>{ui("Available GPU memory cannot be verified. Loading may still fail.", "无法检测剩余显存，内存不足时仍可能加载失败。")}</small>}
+                        <small>{ui("On phones or low-memory computers, try the demo or API first. Use Wi-Fi for model downloads.", "手机或内存较小的电脑建议先用轻量体验或 API。下载模型建议连接 Wi-Fi。")}</small>
+                    </div>}
+                    {!cloud && <ModelCache key={provider} size={provider} refresh={hardware.retry} />}
                     {provider === "1.7B" && (
                         <small className="model-note">
                             {ui("Qwen3 1.7B may produce awkward sentences or translations. We recommend Qwen3 4B for more natural wording.", "Qwen3 1.7B 生成的例句或译文有时不够自然，建议使用 Qwen3 4B。")}
@@ -296,7 +342,7 @@ function App() {
                     </div>
                     <button className="start"
                         onClick={handleStart}
-                        disabled={importing || parseWords(input).length === 0 || (cloud && (!key.trim() || !model.trim()))}
+                        disabled={blocked || importing || parseWords(input).length === 0 || (cloud && (!key.trim() || !model.trim()))}
                     >
                         {ui("Start Learning", "开始学习")}
                     </button>
@@ -307,7 +353,7 @@ function App() {
 
             {session && (
                 <div className="panel metrics">
-                    <h2>{ui("Study Progress", "学习进度")} <small>{cloud ? provider + " · " + model : "Qwen3 " + provider}</small></h2>
+                    <h2>{ui("Study Progress", "学习进度")} <small>{demo ? ui("Quick demo", "轻量体验") : cloud ? provider + " · " + model : "Qwen3 " + provider}</small></h2>
 
                     <p>
                         {ui(`Round ${session.round}`, `第 ${session.round} 轮`)}
