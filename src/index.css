@@ -65,3 +65,4 @@ h1{font-size:24px;max-width:76%}.metrics{grid-template-columns:1fr 1fr}.row{flex
 :root{color-scheme:dark;--ink:#f3f1ff;--muted:#bcb7ce;--line:#3c394e;--paper:#232132;--base:#191826;--accent:#c2adff;--tint:#342d52;--button:#7152e6}
 .intro{background:#342d52;color:var(--ink)}.intro p,em{color:var(--accent)}
 }
+.model-note{margin-top:10px;border-left:3px solid var(--accent);padding:8px 12px;background:var(--tint);color:var(--ink);border-radius:0 8px 8px 0}

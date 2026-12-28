@@ -282,6 +282,11 @@ function App() {
                         </> : <small>
                             {ui("Runs locally with WebGPU. No API key needed. First use downloads about ", "通过 WebGPU 在本地运行，无需 API 密钥。首次开始学习时需下载约 ")}{provider === "1.7B" ? "1.2" : "2.8"} GB{ui(" after you start.", " 的模型文件。")}
                         </small>}
+                    {provider === "1.7B" && (
+                        <small className="model-note">
+                            {ui("Qwen3 1.7B may produce awkward sentences or translations. We recommend Qwen3 4B for more natural wording.", "Qwen3 1.7B 生成的例句或译文有时不够自然，建议使用 Qwen3 4B。")}
+                        </small>
+                    )}
                     <div className="summary">
                         <div className="row">{ui("Group size","每组题量")}<b>{ui("Up to 8","最多 8 题")}</b></div>
                         <div className="row">{ui("Review","复测范围")}<b>{ui("Missed & guessed","错题和蒙对的题")}</b></div>
