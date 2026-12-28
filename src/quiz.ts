@@ -1,4 +1,4 @@
-import { generateQuestion } from "./ai"
+import { generateQuestion, GenerationError, type ApiConfig } from "./ai"
 import type { Question } from "./types"
 
 export function parseWords(input: string): string[] {
@@ -40,7 +40,8 @@ export function groupWords(
 
 export async function generateBatch(
     words: string[],
-    onProgress: (current: number, total: number) => void
+    onProgress: (current: number, total: number) => void,
+    api?: ApiConfig
 ): Promise<Question[]> {
 
     const questions: Question[] = []
@@ -49,12 +50,12 @@ export async function generateBatch(
 
         let success = false
 
-        for (let attempt = 0; attempt < 3; attempt++) {
+        for (let attempt = 0; attempt < (api ? 1 : 3); attempt++) {
 
             try {
                 const question = await generateQuestion(
                     words[i],
-                    i + 1
+                    i + 1, api
                 )
 
                 questions.push(question)
@@ -63,6 +64,11 @@ export async function generateBatch(
                 break
 
             } catch (error) {
+                if (error instanceof GenerationError) {
+                    if (!questions.length) throw error
+                    return questions
+                }
+                if (api) break
                 console.warn(
                     `Failed: ${words[i]}, attempt ${attempt + 1}`,
                     error
@@ -78,4 +84,32 @@ export async function generateBatch(
     }
 
     return questions
+}
+export function buildWordBank(
+    questions: Question[],
+    masteredWords: Set<string>,
+    size: number = 8
+): string[] {
+
+    const correctWords = questions.map(
+        question => question.answer
+    )
+
+    const correctSet = new Set(correctWords)
+
+    const candidates = Array.from(masteredWords)
+        .filter(word => !correctSet.has(word))
+
+    const needed = Math.max(
+        0,
+        size - correctWords.length
+    )
+
+    const distractors = shuffle(candidates)
+        .slice(0, needed)
+
+    return shuffle([
+        ...correctWords,
+        ...distractors
+    ])
 }

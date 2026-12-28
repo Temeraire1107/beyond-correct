@@ -1,0 +1,70 @@
+<!doctype html>
+<meta charset="utf-8">
+<script type="module">
+// Runs in a sandboxed frame without access to the app or its API credentials.
+const send = data => parent.postMessage(data, "*")
+const pdfBase = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/"
+const ocrBase = "https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/"
+let worker
+async function recognize(image) {
+    if (!worker) {
+        const { default: Tesseract } = await import(ocrBase + "tesseract.esm.min.js")
+        worker = await Tesseract.createWorker("fra", 1, {
+            cacheMethod: "none",
+            workerPath: ocrBase + "worker.min.js",
+            corePath: "https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0",
+            langPath: "https://cdn.jsdelivr.net/npm/@tesseract.js-data/fra@1.0.0/4.0.0_best_int",
+            errorHandler: () => send({error: "ocr"})
+        })
+    }
+    return (await worker.recognize(image)).data.text
+}
+async function readPdf(file, force) {
+    const pdf = await import(pdfBase + "pdf.min.mjs")
+    globalThis.pdfjsWorker = await import(pdfBase + "pdf.worker.min.mjs")
+    pdf.GlobalWorkerOptions.workerSrc = pdfBase + "pdf.worker.min.mjs"
+    const doc = await pdf.getDocument({data: await file.arrayBuffer(), isEvalSupported: false}).promise
+    for (let i = 1; i <= doc.numPages; i++) {
+        send({progress: i + "/" + doc.numPages})
+        const page = await doc.getPage(i)
+        let text = ""
+        if (!force) {
+            let y
+            for (const item of (await page.getTextContent()).items) {
+                if (!item.str) continue
+                if (y !== undefined && Math.abs(y - item.transform[5]) > 3) text += "\n"
+                y = item.transform[5]
+                text += item.str + (item.hasEOL ? "\n" : "")
+            }
+        }
+        if (!/[a-zÀ-ÿ]/i.test(text)) {
+            const base = page.getViewport({scale: 1})
+            const viewport = page.getViewport({scale: Math.min(3, 3200 / Math.max(base.width, base.height))})
+            const canvas = document.createElement("canvas")
+            canvas.width = viewport.width
+            canvas.height = viewport.height
+            // Hidden frames can suspend the animation frames used by display rendering.
+            await page.render({canvasContext: canvas.getContext("2d"), viewport, intent: "print"}).promise
+            text = await recognize(canvas)
+            canvas.width = canvas.height = 0
+        }
+        send({text})
+        page.cleanup()
+    }
+    await doc.destroy()
+}
+addEventListener("message", async event => {
+    if (event.source !== parent) return
+    const {file, force} = event.data
+    try {
+        if (/\.pdf$/i.test(file.name) || file.type === "application/pdf") await readPdf(file, force)
+        else send({text: await recognize(file)})
+        await worker?.terminate()
+        send({done: true})
+    } catch (error) {
+        console.error(error)
+        send({error: error.name})
+    }
+}, {once: true})
+send({ready: true})
+</script>

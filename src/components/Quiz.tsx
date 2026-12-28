@@ -1,3 +1,4 @@
+import { ui } from "../language"
 import { useState } from "react"
 import type {
     Question,
@@ -5,19 +6,24 @@ import type {
     QuizResult
 } from "../types"
 
-import { shuffle } from "../quiz"
+import { buildWordBank } from "../quiz"
 import { gradeQuiz } from "../grading"
 
 interface QuizProps {
     questions: Question[]
+    masteredWords: Set<string>
+    onComplete: (result: QuizResult) => void
 }
 
-export default function Quiz({ questions }: QuizProps) {
+export default function Quiz({
+    questions,
+    masteredWords,
+    onComplete
+}: QuizProps) {
 
     const [wordBank] = useState(() =>
-        shuffle(questions.map(q => q.answer))
+        buildWordBank(questions, masteredWords)
     )
-
     const [answers, setAnswers] = useState<UserAnswer[]>(
         () => questions.map(q => ({
             questionId: q.id,
@@ -50,13 +56,18 @@ export default function Quiz({ questions }: QuizProps) {
     }
 
     function handleSubmit() {
+        if (result !== null) return
+
         const score = gradeQuiz(questions, answers)
+
         setResult(score)
+
+        onComplete(score)
     }
 
     return (
         <div>
-            <h2>Word Bank</h2>
+            <h2>{ui("Word Bank", "词库")}</h2>
 
             <p>{wordBank.join(" · ")}</p>
 
@@ -70,9 +81,9 @@ export default function Quiz({ questions }: QuizProps) {
                 return (
                     <div key={question.id}>
 
-                        <h3>Question {index + 1}</h3>
+                        <h3>{ui(`Question ${index + 1}`, `第 ${index + 1} 题`)}</h3>
 
-                        <p>{question.sentence}</p>
+                        <p lang="fr">{question.sentence}</p>
 
                         <select
                             value={current.answer}
@@ -85,7 +96,7 @@ export default function Quiz({ questions }: QuizProps) {
                             }
                         >
                             <option value="">
-                                Select a word
+                                {ui("Select a word", "请选择单词")}
                             </option>
 
                             {wordBank.map(word => (
@@ -113,7 +124,7 @@ export default function Quiz({ questions }: QuizProps) {
                                 }
                             />
 
-                            I'm guessing
+                            {ui("I'm guessing", "这题是蒙的")}
                         </label>
 
                         {result && (
@@ -121,17 +132,17 @@ export default function Quiz({ questions }: QuizProps) {
                                 <p>
                                     {isCorrect
                                         ? current.guessed
-                                            ? "🟡 Correct but guessed"
-                                            : "✅ Correct"
-                                        : "❌ Incorrect"}
+                                            ? ui("🟡 Correct but guessed", "🟡 蒙对了")
+                                            : ui("✅ Correct", "✅ 回答正确")
+                                        : ui("❌ Incorrect", "❌ 回答错误")}
                                 </p>
 
                                 <p>
-                                    Answer: {question.answer}
+                                    {ui("Answer:", "正确答案：")} {question.answer}
                                 </p>
 
                                 <p>
-                                    Translation: {question.translation}
+                                    {ui("Translation:", "英文释义：")} <span lang="en">{question.translation}</span>
                                 </p>
                             </div>
                         )}
@@ -147,34 +158,34 @@ export default function Quiz({ questions }: QuizProps) {
                     onClick={handleSubmit}
                     disabled={answers.some(a => !a.answer)}
                 >
-                    Submit Answers
+                    {ui("Submit Answers", "提交答案")}
                 </button>
             )}
 
             {result && (
                 <div>
-                    <h2>Results</h2>
+                    <h2>{ui("Results", "本组成绩")}</h2>
 
                     <p>
-                        Score: {result.correct}/{result.total}
+                        {ui("Score:", "得分：")} {result.correct}/{result.total}
                     </p>
 
                     <p>
-                        Accuracy: {result.accuracy.toFixed(1)}%
+                        {ui("Accuracy:", "正确率：")} {result.accuracy.toFixed(1)}%
                     </p>
 
                     <p>
-                        Lucky Guesses: {result.luckyGuesses}
+                        {ui("Lucky Guesses:", "蒙对次数：")} {result.luckyGuesses}
                     </p>
 
                     <p>
-                        Mastery Rate: {result.masteryRate.toFixed(1)}%
+                        {ui("Mastery Rate:", "掌握率：")} {result.masteryRate.toFixed(1)}%
                     </p>
 
-                    <h3>Words to Review</h3>
+                    <h3>{ui("Words to Review", "待复测单词")}</h3>
 
                     <p>
-                        {result.reviewWords.join(", ") || "None"}
+                        {result.reviewWords.join(", ") || ui("None", "无")}
                     </p>
                 </div>
             )}

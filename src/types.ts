@@ -25,3 +25,13 @@ export interface QuizResult {
     masteryRate: number
     reviewWords: string[]
 }
+
+export interface StudySession {
+    totalWords: number
+    totalAttempts: number
+    totalCorrect: number
+    totalGuesses: number
+    masteredWords: Set<string>
+    reviewWords: Set<string>
+    round: number
+}
