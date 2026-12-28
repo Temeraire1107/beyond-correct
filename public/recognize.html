@@ -5,15 +5,15 @@
 const send = data => parent.postMessage(data, "*")
 const pdfBase = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/"
 const ocrBase = "https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/"
-let worker
+let worker, lang
 async function recognize(image) {
     if (!worker) {
         const { default: Tesseract } = await import(ocrBase + "tesseract.esm.min.js")
-        worker = await Tesseract.createWorker("fra", 1, {
+        worker = await Tesseract.createWorker(lang, 1, {
             cacheMethod: "none",
             workerPath: ocrBase + "worker.min.js",
             corePath: "https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0",
-            langPath: "https://cdn.jsdelivr.net/npm/@tesseract.js-data/fra@1.0.0/4.0.0_best_int",
+            langPath: "https://cdn.jsdelivr.net/npm/@tesseract.js-data/" + lang + "@1.0.0/4.0.0_best_int",
             errorHandler: () => send({error: "ocr"})
         })
     }
@@ -55,6 +55,7 @@ async function readPdf(file, force) {
 }
 addEventListener("message", async event => {
     if (event.source !== parent) return
+    lang = event.data.language === "en" ? "eng" : "fra"
     const {file, force} = event.data
     try {
         if (/\.pdf$/i.test(file.name) || file.type === "application/pdf") await readPdf(file, force)

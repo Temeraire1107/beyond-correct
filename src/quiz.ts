@@ -1,5 +1,5 @@
 import { generateQuestion, GenerationError, type ApiConfig } from "./ai"
-import type { Question } from "./types"
+import type { PracticeLanguage, Question } from "./types"
 
 export function parseWords(input: string): string[] {
     const words = input
@@ -41,7 +41,8 @@ export function groupWords(
 export async function generateBatch(
     words: string[],
     onProgress: (current: number, total: number) => void,
-    api?: ApiConfig
+    api?: ApiConfig,
+    language: PracticeLanguage = "fr"
 ): Promise<Question[]> {
 
     const questions: Question[] = []
@@ -55,7 +56,7 @@ export async function generateBatch(
             try {
                 const question = await generateQuestion(
                     words[i],
-                    i + 1, api
+                    i + 1, api, language
                 )
 
                 questions.push(question)

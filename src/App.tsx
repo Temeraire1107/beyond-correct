@@ -2,6 +2,7 @@ import { ui } from "./language"
 import { useState } from "react"
 import Quiz from "./components/Quiz"
 import WordImport from "./components/WordImport"
+import type { PracticeLanguage } from "./types"
 import { defaultSize, type LocalSize, loadModel, GenerationError, providers, type Provider } from "./ai"
 
 import {
@@ -29,7 +30,13 @@ function App() {
     const cloud = provider !== "1.7B" && provider !== "4B"
     const [model, setModel] = useState(providers.DeepSeek.model)
 
-    const [input, setInput] = useState("")
+    const [language, setLanguage] = useState<PracticeLanguage>("fr")
+    const [lists, setLists] = useState({fr: "", en: ""})
+    const input = lists[language]
+    const english = language === "en"
+    function setInput(value: string | ((old: string) => string)) {
+        setLists(old => ({...old, [language]: typeof value === "string" ? value : value(old[language])}))
+    }
     const [importing, setImporting] = useState(false)
 
     const [questions, setQuestions] =
@@ -86,7 +93,8 @@ function App() {
                     setProgress(current)
                     setTotal(total)
                 },
-                cloud ? { provider, key: key.trim(), model: model.trim() } : undefined
+                cloud ? { provider, key: key.trim(), model: model.trim() } : undefined,
+                language
             )
 
             const combined = [...existing, ...results]
@@ -215,18 +223,41 @@ function App() {
     }
 
     return (
-        <div>
-
-            <h1>Beyond Correct</h1>
-            {session && <p>{cloud ? provider + " · " + model : "Qwen3 " + provider + " · WebGPU"}</p>}
-
-            <p>{ui("AI-Assisted Adaptive Learning", "AI 自适应学习")}</p>
+        <div className={session ? "study" : "home"}>
+            <header><strong><img src={import.meta.env.BASE_URL + "mark.svg"} alt="" width="34"/>Beyond Correct</strong>
+                <label className="language"><span>{ui("Practice", "练习语言")}</span>
+                    <select aria-label={ui("Practice language","练习语言")} value={language}
+                        disabled={!!session || importing}
+                        onChange={e => setLanguage(e.target.value as PracticeLanguage)}>
+                        <option value="fr">{ui("French","法语")} · Français</option>
+                        <option value="en">{ui("English","英语 · English")}</option>
+                    </select>
+                </label>
+            </header>
 
             {!session && (
-                <div>
-
-                    <fieldset style={{maxWidth: 400, margin: "0 auto 16px", borderRadius: 10, padding: 16}}>
-                        <legend>{ui("Question generation", "出题方式")}</legend>
+                <main>
+                    <section className="intro">
+                        <h1>{ui("Learn words ", "在语境中")}<em>{ui("in context", "记单词")}</em></h1>
+                        <p>{ui(english ? "Practice English in context and see simpler English explanations after submission." : "Practice French in context and see English translations after submission.", `用${english ? "英语" : "法语"}例句练习填空，提交后查看中文翻译。答错和蒙对的词会自动进入复测。`)}</p>
+                        <img src={import.meta.env.BASE_URL + (english ? "english.svg" : "cards.svg")} alt="" />
+                    </section>
+                    <section className="editor panel">
+                        <div className="row"><h2>{ui("Vocabulary", "我的词表")}</h2>
+                            <span className="count">{parseWords(input).length} {ui("unique words", "个单词")}</span></div>
+                        <textarea rows={7} lang={language} aria-label={english ? ui("English vocabulary","英语单词") : ui("French vocabulary","法语单词")}
+                            placeholder={ui("Enter one word per line or separate with commas…", "每行输入一个单词，或用逗号分隔…")}
+                            value={input} onChange={e => setInput(e.target.value)} />
+                        <div className="row note"><span>{ui("Duplicates are removed automatically", "自动过滤重复单词")}</span>
+                            {!input.trim() && <button className="link" disabled={importing}
+                                onClick={() => setInput(english ? "achieve\ncurious\nborrow\npatient\ndespite\nconfidence\nrarely\nfuture" : "réussir\ndévouement\nfainéant\naccueillir\nmalgré\nconfiance\nsouvent\navenir")}>
+                                {ui("Try a sample", "试用示例词表")}</button>}
+                        </div>
+                        <WordImport key={language} language={language} busy={importing} setBusy={setImporting}
+                            append={words => setInput(old => parseWords([old, ...words].join("\n")).join("\n"))} />
+                    </section>
+                    <section className="settings panel">
+                        <h2>{ui("Practice settings", "练习设置")}</h2>
                         <label>{ui("Choose a model or API", "选择模型或 API")}{" "}
                             <select value={provider} onChange={e => {
                                 const next = e.target.value as Provider | LocalSize
@@ -243,7 +274,6 @@ function App() {
                                 </optgroup>
                             </select>
                         </label>
-                        <p />
                         {cloud ? <>
                         <label>{provider} {ui("API key", "API 密钥")} <input key={provider} type="password" autoComplete="off" value={key}
                             onChange={e => setKey(e.target.value)} /></label>
@@ -252,35 +282,24 @@ function App() {
                         </> : <small>
                             {ui("Runs locally with WebGPU. No API key needed. First use downloads about ", "通过 WebGPU 在本地运行，无需 API 密钥。首次开始学习时需下载约 ")}{provider === "1.7B" ? "1.2" : "2.8"} GB{ui(" after you start.", " 的模型文件。")}
                         </small>}
-                    </fieldset>
-                    <WordImport busy={importing} setBusy={setImporting}
-                        append={words => setInput(old => parseWords([old, ...words].join("\n")).join("\n"))} />
-                    <textarea
-                        rows={8}
-                        cols={45}
-                        placeholder={ui("Enter your French vocabulary...", "输入法语单词，每行一个")}
-                        value={input}
-                        onChange={e => setInput(e.target.value)}
-                    />
-
-                    <p>
-                        {parseWords(input).length} {ui("unique words", "个不重复的单词")}
-                    </p>
-
-                    <button
+                    <div className="summary">
+                        <div className="row">{ui("Group size","每组题量")}<b>{ui("Up to 8","最多 8 题")}</b></div>
+                        <div className="row">{ui("Review","复测范围")}<b>{ui("Missed & guessed","错题和蒙对的题")}</b></div>
+                    </div>
+                    <button className="start"
                         onClick={handleStart}
                         disabled={importing || parseWords(input).length === 0 || (cloud && (!key.trim() || !model.trim()))}
                     >
                         {ui("Start Learning", "开始学习")}
                     </button>
 
-                </div>
+                    </section>
+                </main>
             )}
 
             {session && (
-                <div>
-
-                    <h2>{ui("Study Progress", "学习进度")}</h2>
+                <div className="panel metrics">
+                    <h2>{ui("Study Progress", "学习进度")} <small>{cloud ? provider + " · " + model : "Qwen3 " + provider}</small></h2>
 
                     <p>
                         {ui(`Round ${session.round}`, `第 ${session.round} 轮`)}

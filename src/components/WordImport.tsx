@@ -10,9 +10,9 @@ export function extractWords(text: string, phrases: boolean) {
     return parseWords(lines.map(line => (line.match(word) ?? []).join(phrases ? " " : "\n")).join("\n"))
 }
 
-type Props = { busy: boolean, setBusy: (value: boolean) => void, append: (words: string[]) => void }
+type Props = { language: "fr" | "en", busy: boolean, setBusy: (value: boolean) => void, append: (words: string[]) => void }
 
-export default function WordImport({ busy, setBusy, append }: Props) {
+export default function WordImport({ language, busy, setBusy, append }: Props) {
     const [message, setMessage] = useState("")
     const [force, setForce] = useState(false)
     const [phrases, setPhrases] = useState(false)
@@ -23,7 +23,7 @@ export default function WordImport({ busy, setBusy, append }: Props) {
         const frame = document.createElement("iframe")
         frame.hidden = true
         frame.sandbox.add("allow-scripts")
-        frame.src = "/recognize.html"
+        frame.src = import.meta.env.BASE_URL + "recognize.html"
         let raw = ""
         let timer: number
         function stop() {
@@ -41,7 +41,7 @@ export default function WordImport({ busy, setBusy, append }: Props) {
             if (source !== frame.contentWindow || !data) return
             clearTimeout(timer)
             timer = window.setTimeout(fail, 120000)
-            if (data.ready) frame.contentWindow?.postMessage({file, force}, "*")
+            if (data.ready) frame.contentWindow?.postMessage({file, force, language}, "*")
             if (data.progress) setMessage(ui("PDF page ", "正在识别 PDF 第 ") + data.progress + ui("", " 页"))
             if (typeof data.text === "string") raw += data.text + "\n"
             if (data.error) return fail()
@@ -62,15 +62,17 @@ export default function WordImport({ busy, setBusy, append }: Props) {
         document.body.append(frame)
     }
 
-    return <fieldset style={{maxWidth:400,margin:"0 auto 16px",borderRadius:10,padding:16}}>
-        <legend>{ui("Import PDF or image", "导入 PDF 或图片")}</legend>
+    return <div className="import">
+        <label className="upload">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>
+        {ui("Import PDF or image", "导入 PDF 或图片")}
         <input aria-label={ui("Choose file","选择文件")} type="file" disabled={busy}
             accept=".pdf,.png,.jpg,.jpeg,.webp" style={{maxWidth:"100%"}}
             onChange={e => {
                 const file = e.target.files?.[0]
                 e.target.value = ""
                 if (file) read(file)
-            }} />
+            }} /></label>
         <div><label><input type="checkbox" disabled={busy} checked={phrases}
             onChange={e => setPhrases(e.target.checked)} />{ui("Keep phrases by line", "按行保留短语")}</label>
         <label><input type="checkbox" disabled={busy} checked={force}
@@ -78,5 +80,5 @@ export default function WordImport({ busy, setBusy, append }: Props) {
         <small>{ui("Files are processed in your browser. Recognition tools load online.", "文件在浏览器内处理，识别工具需联网加载。")}</small>
         <div role="status">{message}</div>
         {busy && <button onClick={() => cancel.current()}>{ui("Cancel", "取消")}</button>}
-    </fieldset>
+    </div>
 }

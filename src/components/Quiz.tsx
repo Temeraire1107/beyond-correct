@@ -66,10 +66,9 @@ export default function Quiz({
     }
 
     return (
-        <div>
-            <h2>{ui("Word Bank", "词库")}</h2>
-
-            <p>{wordBank.join(" · ")}</p>
+        <div className="quiz">
+            <section className="panel bank"><h2>{ui("Word Bank", "词库")}</h2>
+            {wordBank.map(word => <span lang={questions[0].language} key={word}>{word}</span>)}</section>
 
             {questions.map((question, index) => {
 
@@ -79,11 +78,11 @@ export default function Quiz({
                     current.answer === question.answer
 
                 return (
-                    <div key={question.id}>
+                    <div className="panel question" key={question.id}>
 
                         <h3>{ui(`Question ${index + 1}`, `第 ${index + 1} 题`)}</h3>
 
-                        <p lang="fr">{question.sentence}</p>
+                        <p lang={question.language}>{question.sentence}</p>
 
                         <select
                             value={current.answer}
@@ -142,12 +141,11 @@ export default function Quiz({
                                 </p>
 
                                 <p>
-                                    {ui("Translation:", "英文释义：")} <span lang="en">{question.translation}</span>
+                                    {ui(question.language === "en" ? "Meaning:" : "Translation:", "中文翻译：")} <span>{question.translation}</span>
                                 </p>
                             </div>
                         )}
 
-                        <hr />
 
                     </div>
                 )
@@ -163,7 +161,7 @@ export default function Quiz({
             )}
 
             {result && (
-                <div>
+                <div className="panel results">
                     <h2>{ui("Results", "本组成绩")}</h2>
 
                     <p>

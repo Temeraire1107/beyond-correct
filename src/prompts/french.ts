@@ -1,12 +1,13 @@
-export function frenchPrompt(word: string, simple = false): string {
+export function frenchPrompt(word: string, simple: boolean, target: string): string {
     if (simple) return `You teach French vocabulary. Target word: "${word}".
 Write ONE short, natural French sentence with "${word}" exactly once.
 Keep "${word}" exactly as written. Never conjugate it or replace it with a synonym.
 Use 8 to 15 words, A2-B1 grammar and everyday vocabulary.
 Give a clear clue to the meaning through a concrete action or contrast.
 For an infinitive, use "je vais", "nous devons" or "il faut" before "${word}".
-Return ONLY valid JSON with keys "sentence" (French) and "translation" (English).
+Translate the entire sentence into ${target}.
 The French sentence must contain the exact word "${word}".
+Return only valid JSON: {"sentence":"French sentence","translation":"${target === "English" ? "English translation" : "简体中文翻译"}"}.
 /no_think`
     return `
 You are an experienced French teacher creating
@@ -40,13 +41,13 @@ Additional requirements:
 - Provide meaningful contextual clues.
 - Avoid vague or generic sentences.
 - Respect French grammar and elision.
-- Provide a natural English translation.
+- Translate the entire sentence into natural ${target}.
 - Return only valid JSON.
 
 Output format:
 {
     "sentence": "Complete French sentence",
-    "translation": "Natural English translation"
+    "translation": "Natural ${target} translation"
 }
 
 Before responding, verify that "${word}"

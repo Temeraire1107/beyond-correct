@@ -1,4 +1,5 @@
-export type Language = "fr" | "es" | "de" | "zh"
+export type PracticeLanguage = "fr" | "en"
+export type Language = PracticeLanguage | "es" | "de" | "zh"
 
 export interface Question {
     id: number

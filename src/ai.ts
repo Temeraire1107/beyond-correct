@@ -1,6 +1,6 @@
-import { ui } from "./language"
+import { ui, chinese } from "./language"
 import { frenchPrompt } from './prompts/french'
-import type { Question } from './types'
+import type { PracticeLanguage, Question } from './types'
 
 const params = new URLSearchParams(location.search)
 export type LocalSize = "1.7B" | "4B"
@@ -67,7 +67,21 @@ export type Provider = keyof typeof providers
 export type ApiConfig = { provider: Provider, key: string, model: string }
 export class GenerationError extends Error {}
 
-async function apiText(word: string, api: ApiConfig) {
+function promptFor(word: string, language: PracticeLanguage, simple = false) {
+    if (language === "fr") return frenchPrompt(word, simple, ui("English", "Simplified Chinese"))
+    return `Create one English vocabulary exercise.
+Write a natural English sentence of 8 to 15 words. Use the exact target "${word}" once.
+Keep the original spelling and form. Do not leave a blank. Use simple everyday language.
+Use the word in its usual part of speech. Use the present tense.
+For example, "Can I borrow your pen to write down this address?" uses "borrow" unchanged.
+Show the meaning through a concrete action, contrast or consequence.
+${ui("Explain the meaning of the sentence in simpler English without repeating the original sentence.", "Translate the entire sentence into natural Simplified Chinese.")}
+Return only valid JSON: {"sentence":"English sentence","translation":"${ui("Simple English explanation","简体中文翻译")}"}.
+Target: "${word}"
+/no_think`
+}
+
+async function apiText(word: string, api: ApiConfig, language: PracticeLanguage) {
     const response = await fetch(providers[api.provider].url, {
         method: "POST",
         redirect: "error",
@@ -80,7 +94,7 @@ async function apiText(word: string, api: ApiConfig) {
         body: JSON.stringify({
             model: api.model,
             ...(api.provider === "DeepSeek" ? { thinking: { type: "disabled" } } : {}),
-            messages: [{ role: "user", content: frenchPrompt(word).replace("/no_think", "") }],
+            messages: [{ role: "user", content: promptFor(word, language).replace("/no_think", "") }],
             response_format: { type: "json_object" }
         })
     }).catch(() => { throw new GenerationError(ui(`${api.provider} request failed. Check your connection and browser permissions.`, `${api.provider} 请求失败，请检查网络连接和浏览器权限。`)) })
@@ -89,10 +103,10 @@ async function apiText(word: string, api: ApiConfig) {
     return data.choices?.[0]?.message?.content
 }
 
-async function localText(word: string) {
+async function localText(word: string, language: PracticeLanguage) {
     const model = await loadModel()
 
-    const prompt = frenchPrompt(word, modelSize === "1.7B")
+    const prompt = promptFor(word, language, modelSize === "1.7B")
 
     const messages = [
         {
@@ -118,8 +132,8 @@ async function localText(word: string) {
     return text
 }
 
-export async function generateQuestion(word: string, id: number, api?: ApiConfig): Promise<Question> {
-    const text = api ? await apiText(word, api) : await localText(word)
+export async function generateQuestion(word: string, id: number, api?: ApiConfig, language: PracticeLanguage = "fr"): Promise<Question> {
+    const text = api ? await apiText(word, api, language) : await localText(word, language)
     if (typeof text !== "string") {
       throw new Error("AI output is not a string")
   }
@@ -139,6 +153,11 @@ export async function generateQuestion(word: string, id: number, api?: ApiConfig
         throw new Error("Invalid question format")
     }
 
+    if (!data.translation.trim() || /\p{Script=Han}/u.test(data.sentence) ||
+        /\p{Script=Han}/u.test(data.translation) !== chinese ||
+        data.translation.trim() === data.sentence.trim()) {
+        throw new Error("Unexpected sentence or translation language")
+    }
     const escapedWord = word.replace(
         /[.*+?^${}()|[\]\\]/g,
         '\\$&'
@@ -166,6 +185,6 @@ export async function generateQuestion(word: string, id: number, api?: ApiConfig
         sentence: blankSentence,
         answer: word,
         translation: data.translation,
-        language: "fr"
+        language
     }
 }
