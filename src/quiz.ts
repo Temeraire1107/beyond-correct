@@ -1,13 +1,9 @@
-import { generateQuestion, GenerationError, type ApiConfig } from "./ai"
+import { generateQuestion, GenerationError, NoPoolExample, type LocalSize, type ApiConfig } from "./ai"
 import type { PracticeLanguage, Question } from "./types"
+import { parseVocabularyInput, vocabularyKey } from "./vocabulary"
 
-export function parseWords(input: string): string[] {
-    const words = input
-        .split(/[\n,，;；]+/)
-        .map(word => word.trim())
-        .filter(word => word.length > 0)
-
-    return [...new Set(words)]
+export function parseWords(input: string, language: "fr" | "en" = "fr"): string[] {
+    return parseVocabularyInput(input, language).map(entry => entry.word)
 }
 
 export function shuffle<T>(array: T[]): T[] {
@@ -42,29 +38,47 @@ export async function generateBatch(
     words: string[],
     onProgress: (current: number, total: number) => void,
     api?: ApiConfig,
-    language: PracticeLanguage = "fr"
+    language: PracticeLanguage = "fr",
+    options: {
+        /** Learner definitions keyed by vocabularyKey(), or by the exact word. */
+        localSize?: LocalSize
+        poolOnly?: boolean
+        parts?: ReadonlyMap<string, string | undefined>
+        examDefinitions?: ReadonlyMap<string, string | undefined>
+        definitions?: Readonly<Record<string, string>>
+        report?: (message: string) => void
+    } = {}
 ): Promise<Question[]> {
 
     const questions: Question[] = []
+    const usedExampleIds = new Set<number>()
 
     for (let i = 0; i < words.length; i++) {
 
         let success = false
+        const wordKey = vocabularyKey(words[i])
 
-        for (let attempt = 0; attempt < (api ? 1 : 3); attempt++) {
+        for (let attempt = 0; attempt < (api || options.poolOnly ? 1 : 3); attempt++) {
 
             try {
+                const definition = options.definitions?.[wordKey] ?? options.definitions?.[words[i]]
                 const question = await generateQuestion(
                     words[i],
-                    i + 1, api, language
+                    i + 1, api, language, words,
+                    { definition, usedExampleIds, report: options.report, poolOnly: options.poolOnly, localSize: options.localSize,
+                      partOfSpeech: options.parts?.get(wordKey),
+                      dictionaryEntry: !!definition && options.examDefinitions?.get(wordKey) === definition }
                 )
 
                 questions.push(question)
+                if (question.exampleId !== undefined) usedExampleIds.add(question.exampleId)
 
                 success = true
                 break
 
             } catch (error) {
+                if (error instanceof NoPoolExample) break
+                if (options.poolOnly) throw error
                 if (error instanceof GenerationError) {
                     if (!questions.length) throw error
                     return questions
@@ -77,7 +91,7 @@ export async function generateBatch(
             }
         }
 
-        if (!success) {
+        if (!success && !options.poolOnly) {
             console.error(`Skipped: ${words[i]}`)
         }
 

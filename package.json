@@ -1,13 +1,24 @@
 {
   "name": "beyond-correct",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:dictionary": "node scripts/verify_dictionary.mjs",
+    "test:forms": "node scripts/verify_forms.mjs",
+    "test:examples": "node scripts/verify_tatoeba_pool.mjs",
+    "test:vocabulary": "node scripts/verify_vocabulary.mjs",
+    "test:progress": "node scripts/verify_progress.mjs",
+    "test:pool": "node scripts/verify_pool.mjs",
+    "test:english": "node scripts/verify_english.mjs",
+    "report:dictionary": "node scripts/evaluate_dictionary.mjs",
+    "report:lfm-cpu": "node scripts/evaluate_lfm_cpu.mjs",
+    "report:qwen17-cpu": "node scripts/evaluate_qwen17_cpu.mjs",
+    "report:bilingual-cpu": "node scripts/evaluate_bilingual_cpu.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

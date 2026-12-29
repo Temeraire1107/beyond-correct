@@ -1,0 +1,721 @@
+{
+  "note": "Supplied original or evaluation list",
+  "metadata": {
+    "kind": "provided-original-or-supplied",
+    "path": "lfm-original-100-words.txt",
+    "words": 100
+  },
+  "words": [
+    "accompagner",
+    "accord",
+    "affaire",
+    "aigu",
+    "asseoir",
+    "atomique",
+    "autre",
+    "balader",
+    "bière",
+    "bloc",
+    "bébé",
+    "cible",
+    "classé",
+    "constant",
+    "continue",
+    "couler",
+    "couloir",
+    "craindre",
+    "dent",
+    "dessin",
+    "disponible",
+    "draguer",
+    "déclencher",
+    "dégueu",
+    "dérouler",
+    "détective",
+    "effacer",
+    "embarquer",
+    "empêcher",
+    "enfer",
+    "estimer",
+    "favori",
+    "femme",
+    "feu",
+    "ficher",
+    "fin",
+    "foule",
+    "gai",
+    "griller",
+    "gêner",
+    "histoire",
+    "horreur",
+    "impressionner",
+    "incapable",
+    "inconnu",
+    "infirmier",
+    "injecter",
+    "inventer",
+    "maximal",
+    "même",
+    "naze",
+    "numéro",
+    "obtenir",
+    "officier",
+    "offrir",
+    "opportunité",
+    "ordure",
+    "oreille",
+    "particulier",
+    "passage",
+    "patron",
+    "piger",
+    "plage",
+    "poids",
+    "poignarder",
+    "poil",
+    "pont",
+    "poster",
+    "pot",
+    "potentiel",
+    "pourvoir",
+    "prisonnier",
+    "professionnel",
+    "préserver",
+    "radio",
+    "ramasser",
+    "raté",
+    "redoutable",
+    "remplir",
+    "reposer",
+    "restant",
+    "riche",
+    "répandre",
+    "résoudre",
+    "révolutionnaire",
+    "sauvage",
+    "scientifique",
+    "souhaiter",
+    "spécifique",
+    "studio",
+    "suivant",
+    "tas",
+    "terme",
+    "vain",
+    "verser",
+    "version",
+    "viande",
+    "vitesse",
+    "volant",
+    "épouvantable"
+  ],
+  "coverage": {
+    "words": 100,
+    "inPack": 99,
+    "inPackPct": 99.0,
+    "withAtLeastOneCandidate": 99,
+    "withAtLeastOneCandidatePct": 99.0,
+    "withStoredExample": 98,
+    "withStoredExamplePct": 98.0,
+    "details": [
+      {
+        "word": "accompagner",
+        "inPack": true,
+        "candidateCountBeforeCap": 58,
+        "storedExamples": 10
+      },
+      {
+        "word": "accord",
+        "inPack": true,
+        "candidateCountBeforeCap": 329,
+        "storedExamples": 10
+      },
+      {
+        "word": "affaire",
+        "inPack": true,
+        "candidateCountBeforeCap": 380,
+        "storedExamples": 10
+      },
+      {
+        "word": "aigu",
+        "inPack": true,
+        "candidateCountBeforeCap": 13,
+        "storedExamples": 10
+      },
+      {
+        "word": "asseoir",
+        "inPack": true,
+        "candidateCountBeforeCap": 342,
+        "storedExamples": 10
+      },
+      {
+        "word": "atomique",
+        "inPack": true,
+        "candidateCountBeforeCap": 16,
+        "storedExamples": 10
+      },
+      {
+        "word": "autre",
+        "inPack": true,
+        "candidateCountBeforeCap": 1847,
+        "storedExamples": 10
+      },
+      {
+        "word": "balader",
+        "inPack": true,
+        "candidateCountBeforeCap": 18,
+        "storedExamples": 10
+      },
+      {
+        "word": "bière",
+        "inPack": true,
+        "candidateCountBeforeCap": 168,
+        "storedExamples": 10
+      },
+      {
+        "word": "bloc",
+        "inPack": true,
+        "candidateCountBeforeCap": 9,
+        "storedExamples": 9
+      },
+      {
+        "word": "bébé",
+        "inPack": true,
+        "candidateCountBeforeCap": 182,
+        "storedExamples": 10
+      },
+      {
+        "word": "cible",
+        "inPack": true,
+        "candidateCountBeforeCap": 13,
+        "storedExamples": 10
+      },
+      {
+        "word": "classé",
+        "inPack": true,
+        "candidateCountBeforeCap": 11,
+        "storedExamples": 10
+      },
+      {
+        "word": "constant",
+        "inPack": true,
+        "candidateCountBeforeCap": 18,
+        "storedExamples": 10
+      },
+      {
+        "word": "continue",
+        "inPack": true,
+        "candidateCountBeforeCap": 69,
+        "storedExamples": 10
+      },
+      {
+        "word": "couler",
+        "inPack": true,
+        "candidateCountBeforeCap": 62,
+        "storedExamples": 10
+      },
+      {
+        "word": "couloir",
+        "inPack": true,
+        "candidateCountBeforeCap": 27,
+        "storedExamples": 10
+      },
+      {
+        "word": "craindre",
+        "inPack": true,
+        "candidateCountBeforeCap": 155,
+        "storedExamples": 10
+      },
+      {
+        "word": "dent",
+        "inPack": true,
+        "candidateCountBeforeCap": 145,
+        "storedExamples": 10
+      },
+      {
+        "word": "dessin",
+        "inPack": true,
+        "candidateCountBeforeCap": 34,
+        "storedExamples": 10
+      },
+      {
+        "word": "disponible",
+        "inPack": false,
+        "candidateCountBeforeCap": 47,
+        "storedExamples": 0
+      },
+      {
+        "word": "draguer",
+        "inPack": true,
+        "candidateCountBeforeCap": 5,
+        "storedExamples": 5
+      },
+      {
+        "word": "déclencher",
+        "inPack": true,
+        "candidateCountBeforeCap": 36,
+        "storedExamples": 10
+      },
+      {
+        "word": "dégueu",
+        "inPack": true,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "dérouler",
+        "inPack": true,
+        "candidateCountBeforeCap": 49,
+        "storedExamples": 10
+      },
+      {
+        "word": "détective",
+        "inPack": true,
+        "candidateCountBeforeCap": 18,
+        "storedExamples": 10
+      },
+      {
+        "word": "effacer",
+        "inPack": true,
+        "candidateCountBeforeCap": 14,
+        "storedExamples": 10
+      },
+      {
+        "word": "embarquer",
+        "inPack": true,
+        "candidateCountBeforeCap": 7,
+        "storedExamples": 7
+      },
+      {
+        "word": "empêcher",
+        "inPack": true,
+        "candidateCountBeforeCap": 200,
+        "storedExamples": 10
+      },
+      {
+        "word": "enfer",
+        "inPack": true,
+        "candidateCountBeforeCap": 29,
+        "storedExamples": 10
+      },
+      {
+        "word": "estimer",
+        "inPack": true,
+        "candidateCountBeforeCap": 43,
+        "storedExamples": 10
+      },
+      {
+        "word": "favori",
+        "inPack": true,
+        "candidateCountBeforeCap": 34,
+        "storedExamples": 10
+      },
+      {
+        "word": "femme",
+        "inPack": true,
+        "candidateCountBeforeCap": 1863,
+        "storedExamples": 10
+      },
+      {
+        "word": "feu",
+        "inPack": true,
+        "candidateCountBeforeCap": 352,
+        "storedExamples": 10
+      },
+      {
+        "word": "ficher",
+        "inPack": true,
+        "candidateCountBeforeCap": 117,
+        "storedExamples": 10
+      },
+      {
+        "word": "fin",
+        "inPack": true,
+        "candidateCountBeforeCap": 380,
+        "storedExamples": 10
+      },
+      {
+        "word": "foule",
+        "inPack": true,
+        "candidateCountBeforeCap": 68,
+        "storedExamples": 10
+      },
+      {
+        "word": "gai",
+        "inPack": true,
+        "candidateCountBeforeCap": 8,
+        "storedExamples": 8
+      },
+      {
+        "word": "griller",
+        "inPack": true,
+        "candidateCountBeforeCap": 32,
+        "storedExamples": 10
+      },
+      {
+        "word": "gêner",
+        "inPack": true,
+        "candidateCountBeforeCap": 34,
+        "storedExamples": 10
+      },
+      {
+        "word": "histoire",
+        "inPack": true,
+        "candidateCountBeforeCap": 364,
+        "storedExamples": 10
+      },
+      {
+        "word": "horreur",
+        "inPack": true,
+        "candidateCountBeforeCap": 28,
+        "storedExamples": 10
+      },
+      {
+        "word": "impressionner",
+        "inPack": true,
+        "candidateCountBeforeCap": 42,
+        "storedExamples": 10
+      },
+      {
+        "word": "incapable",
+        "inPack": true,
+        "candidateCountBeforeCap": 74,
+        "storedExamples": 10
+      },
+      {
+        "word": "inconnu",
+        "inPack": true,
+        "candidateCountBeforeCap": 40,
+        "storedExamples": 10
+      },
+      {
+        "word": "infirmier",
+        "inPack": true,
+        "candidateCountBeforeCap": 35,
+        "storedExamples": 10
+      },
+      {
+        "word": "injecter",
+        "inPack": true,
+        "candidateCountBeforeCap": 7,
+        "storedExamples": 7
+      },
+      {
+        "word": "inventer",
+        "inPack": true,
+        "candidateCountBeforeCap": 58,
+        "storedExamples": 10
+      },
+      {
+        "word": "maximal",
+        "inPack": true,
+        "candidateCountBeforeCap": 5,
+        "storedExamples": 5
+      },
+      {
+        "word": "même",
+        "inPack": true,
+        "candidateCountBeforeCap": 1817,
+        "storedExamples": 10
+      },
+      {
+        "word": "naze",
+        "inPack": true,
+        "candidateCountBeforeCap": 2,
+        "storedExamples": 2
+      },
+      {
+        "word": "numéro",
+        "inPack": true,
+        "candidateCountBeforeCap": 182,
+        "storedExamples": 10
+      },
+      {
+        "word": "obtenir",
+        "inPack": true,
+        "candidateCountBeforeCap": 253,
+        "storedExamples": 10
+      },
+      {
+        "word": "officier",
+        "inPack": true,
+        "candidateCountBeforeCap": 19,
+        "storedExamples": 10
+      },
+      {
+        "word": "offrir",
+        "inPack": true,
+        "candidateCountBeforeCap": 284,
+        "storedExamples": 10
+      },
+      {
+        "word": "opportunité",
+        "inPack": true,
+        "candidateCountBeforeCap": 31,
+        "storedExamples": 10
+      },
+      {
+        "word": "ordure",
+        "inPack": true,
+        "candidateCountBeforeCap": 15,
+        "storedExamples": 10
+      },
+      {
+        "word": "oreille",
+        "inPack": true,
+        "candidateCountBeforeCap": 116,
+        "storedExamples": 10
+      },
+      {
+        "word": "particulier",
+        "inPack": true,
+        "candidateCountBeforeCap": 78,
+        "storedExamples": 10
+      },
+      {
+        "word": "passage",
+        "inPack": true,
+        "candidateCountBeforeCap": 51,
+        "storedExamples": 10
+      },
+      {
+        "word": "patron",
+        "inPack": true,
+        "candidateCountBeforeCap": 141,
+        "storedExamples": 10
+      },
+      {
+        "word": "piger",
+        "inPack": true,
+        "candidateCountBeforeCap": 27,
+        "storedExamples": 10
+      },
+      {
+        "word": "plage",
+        "inPack": true,
+        "candidateCountBeforeCap": 198,
+        "storedExamples": 10
+      },
+      {
+        "word": "poids",
+        "inPack": true,
+        "candidateCountBeforeCap": 141,
+        "storedExamples": 10
+      },
+      {
+        "word": "poignarder",
+        "inPack": true,
+        "candidateCountBeforeCap": 11,
+        "storedExamples": 10
+      },
+      {
+        "word": "poil",
+        "inPack": true,
+        "candidateCountBeforeCap": 30,
+        "storedExamples": 10
+      },
+      {
+        "word": "pont",
+        "inPack": true,
+        "candidateCountBeforeCap": 127,
+        "storedExamples": 10
+      },
+      {
+        "word": "poster",
+        "inPack": true,
+        "candidateCountBeforeCap": 273,
+        "storedExamples": 10
+      },
+      {
+        "word": "pot",
+        "inPack": true,
+        "candidateCountBeforeCap": 50,
+        "storedExamples": 10
+      },
+      {
+        "word": "potentiel",
+        "inPack": true,
+        "candidateCountBeforeCap": 10,
+        "storedExamples": 10
+      },
+      {
+        "word": "pourvoir",
+        "inPack": true,
+        "candidateCountBeforeCap": 25,
+        "storedExamples": 10
+      },
+      {
+        "word": "prisonnier",
+        "inPack": true,
+        "candidateCountBeforeCap": 26,
+        "storedExamples": 10
+      },
+      {
+        "word": "professionnel",
+        "inPack": true,
+        "candidateCountBeforeCap": 39,
+        "storedExamples": 10
+      },
+      {
+        "word": "préserver",
+        "inPack": true,
+        "candidateCountBeforeCap": 19,
+        "storedExamples": 10
+      },
+      {
+        "word": "radio",
+        "inPack": true,
+        "candidateCountBeforeCap": 98,
+        "storedExamples": 10
+      },
+      {
+        "word": "ramasser",
+        "inPack": true,
+        "candidateCountBeforeCap": 33,
+        "storedExamples": 10
+      },
+      {
+        "word": "raté",
+        "inPack": true,
+        "candidateCountBeforeCap": 55,
+        "storedExamples": 10
+      },
+      {
+        "word": "redoutable",
+        "inPack": true,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 3
+      },
+      {
+        "word": "remplir",
+        "inPack": true,
+        "candidateCountBeforeCap": 94,
+        "storedExamples": 10
+      },
+      {
+        "word": "reposer",
+        "inPack": true,
+        "candidateCountBeforeCap": 99,
+        "storedExamples": 10
+      },
+      {
+        "word": "restant",
+        "inPack": true,
+        "candidateCountBeforeCap": 11,
+        "storedExamples": 10
+      },
+      {
+        "word": "riche",
+        "inPack": true,
+        "candidateCountBeforeCap": 246,
+        "storedExamples": 10
+      },
+      {
+        "word": "répandre",
+        "inPack": true,
+        "candidateCountBeforeCap": 48,
+        "storedExamples": 10
+      },
+      {
+        "word": "résoudre",
+        "inPack": true,
+        "candidateCountBeforeCap": 215,
+        "storedExamples": 10
+      },
+      {
+        "word": "révolutionnaire",
+        "inPack": true,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 3
+      },
+      {
+        "word": "sauvage",
+        "inPack": true,
+        "candidateCountBeforeCap": 44,
+        "storedExamples": 10
+      },
+      {
+        "word": "scientifique",
+        "inPack": true,
+        "candidateCountBeforeCap": 107,
+        "storedExamples": 10
+      },
+      {
+        "word": "souhaiter",
+        "inPack": true,
+        "candidateCountBeforeCap": 258,
+        "storedExamples": 10
+      },
+      {
+        "word": "spécifique",
+        "inPack": true,
+        "candidateCountBeforeCap": 8,
+        "storedExamples": 8
+      },
+      {
+        "word": "studio",
+        "inPack": true,
+        "candidateCountBeforeCap": 4,
+        "storedExamples": 4
+      },
+      {
+        "word": "suivant",
+        "inPack": true,
+        "candidateCountBeforeCap": 93,
+        "storedExamples": 10
+      },
+      {
+        "word": "tas",
+        "inPack": true,
+        "candidateCountBeforeCap": 39,
+        "storedExamples": 10
+      },
+      {
+        "word": "terme",
+        "inPack": true,
+        "candidateCountBeforeCap": 91,
+        "storedExamples": 10
+      },
+      {
+        "word": "vain",
+        "inPack": true,
+        "candidateCountBeforeCap": 51,
+        "storedExamples": 10
+      },
+      {
+        "word": "verser",
+        "inPack": true,
+        "candidateCountBeforeCap": 78,
+        "storedExamples": 10
+      },
+      {
+        "word": "version",
+        "inPack": true,
+        "candidateCountBeforeCap": 35,
+        "storedExamples": 10
+      },
+      {
+        "word": "viande",
+        "inPack": true,
+        "candidateCountBeforeCap": 142,
+        "storedExamples": 10
+      },
+      {
+        "word": "vitesse",
+        "inPack": true,
+        "candidateCountBeforeCap": 86,
+        "storedExamples": 10
+      },
+      {
+        "word": "volant",
+        "inPack": true,
+        "candidateCountBeforeCap": 32,
+        "storedExamples": 10
+      },
+      {
+        "word": "épouvantable",
+        "inPack": true,
+        "candidateCountBeforeCap": 8,
+        "storedExamples": 8
+      }
+    ]
+  }
+}

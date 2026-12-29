@@ -1,0 +1,2205 @@
+{
+  "seed": 20261228,
+  "groups": [
+    "prendre",
+    "responsabilité",
+    "dévouement",
+    "patience",
+    "gentillesse",
+    "jalousie",
+    "honnêteté",
+    "confiance",
+    "courage"
+  ],
+  "examples": {
+    "prendre": {
+      "englishFocused": [
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 533899,
+            "text": "Il a pris le contrôle de l'entreprise après le décès de son père.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/533899",
+            "tags": [],
+            "negativeTag": false,
+            "words": 13
+          },
+          "english": [
+            {
+              "id": 318903,
+              "text": "He took charge of the firm after his father's death.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/318903",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 4806564,
+            "text": "Beaucoup de gens ne peuvent pas imaginer prendre un repas sans ketchup.",
+            "author": "nimfeo",
+            "url": "https://tatoeba.org/en/sentences/show/4806564",
+            "tags": [],
+            "negativeTag": false,
+            "words": 12
+          },
+          "english": [
+            {
+              "id": 4806555,
+              "text": "Many people can't imagine a meal without ketchup.",
+              "author": "Objectivesea",
+              "url": "https://tatoeba.org/en/sentences/show/4806555",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 6135555,
+            "text": "Son garage était dans un drôle d'état : il n'en prenait visiblement pas beaucoup soin.",
+            "author": "Selenyt",
+            "url": "https://tatoeba.org/en/sentences/show/6135555",
+            "tags": [],
+            "negativeTag": false,
+            "words": 15
+          },
+          "english": [
+            {
+              "id": 9773027,
+              "text": "His garage was in quite a state; he clearly didn't take very good care of it.",
+              "author": "traeton",
+              "url": "https://tatoeba.org/en/sentences/show/9773027",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 9108756,
+            "text": "Tu prends des cours avec ce prof ?",
+            "author": "carlosalberto",
+            "url": "https://tatoeba.org/en/sentences/show/9108756",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 9108582,
+              "text": "Are you taking classes with this teacher?",
+              "author": "carlosalberto",
+              "url": "https://tatoeba.org/en/sentences/show/9108582",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 9707551,
+            "text": "Je ne pense pas que tu veuilles prendre ce risque.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/9707551",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 2028609,
+              "text": "I don't think you want to take that chance.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/2028609",
+              "tags": [
+                "9 syllables",
+                "List 907"
+              ],
+              "negativeTag": false
+            },
+            {
+              "id": 8180397,
+              "text": "I don't think that you want to take that chance.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/8180397",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 10484255,
+            "text": "Si tu ne sors pas là, tu seras obligé de prendre l'autoroute à péage.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/10484255",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 10206144,
+              "text": "If you don't get off here, you'll have to get on the turnpike.",
+              "author": "shekitten",
+              "url": "https://tatoeba.org/en/sentences/show/10206144",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 11011608,
+            "text": "New Horizons a pris des photos de Pluton.",
+            "author": "carlosalberto",
+            "url": "https://tatoeba.org/en/sentences/show/11011608",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 4382003,
+              "text": "New Horizons has taken pictures of Pluto.",
+              "author": "Hybrid",
+              "url": "https://tatoeba.org/en/sentences/show/4382003",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 14124747,
+            "text": "Il prend un cours de coréen parce qu'il voyage bientôt en Corée du Sud.",
+            "author": "Ioan_Cristian",
+            "url": "https://tatoeba.org/en/sentences/show/14124747",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 14124746,
+              "text": "He's taking a Korean class because he will travel to South Korea soon.",
+              "author": "Ioan_Cristian",
+              "url": "https://tatoeba.org/en/sentences/show/14124746",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 15617,
+            "text": "Elle a pris sa voiture pour aller au bureau.",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/15617",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 345921,
+              "text": "她开了她的车去办公室。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/345921",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 127944,
+            "text": "Je prends mon petit déjeuner à sept heures tous les matins.",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/127944",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 348171,
+              "text": "我每朝七時吃早餐。",
+              "author": "nickyeow",
+              "url": "https://tatoeba.org/en/sentences/show/348171",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "prendre",
+          "source": {
+            "id": 481538,
+            "text": "J'entends que votre fils a pris part au mouvement étudiant.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/481538",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 339510,
+              "text": "聽說你兒子參與了學生運動。",
+              "author": "nickyeow",
+              "url": "https://tatoeba.org/en/sentences/show/339510",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "responsabilité": {
+      "englishFocused": [
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 7461,
+            "text": "Je vous souhaite bonne chance pour vos nouvelles responsabilités.",
+            "author": "U2FS",
+            "url": "https://tatoeba.org/en/sentences/show/7461",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 252699,
+              "text": "I wish you good luck with your new responsibilities.",
+              "author": "\\N",
+              "url": "https://tatoeba.org/en/sentences/show/252699",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 805623,
+            "text": "Un père ne devrait pas se dérober à ses responsabilités vis-à-vis de ses enfants.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/805623",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 696949,
+              "text": "A father shouldn't shirk his responsibilities to his children.",
+              "author": "darinmex",
+              "url": "https://tatoeba.org/en/sentences/show/696949",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 1405056,
+            "text": "Je pense qu'il est temps que je commence à prendre mes responsabilités au sérieux.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/1405056",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 903873,
+              "text": "I think it's time for me to start taking my responsibilities seriously.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/903873",
+              "tags": [
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 1452044,
+            "text": "Il est de votre responsabilité de terminer ce travail.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/1452044",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 1451604,
+              "text": "It's your responsibility to finish the job.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/1451604",
+              "tags": [
+                "List 907"
+              ],
+              "negativeTag": false
+            },
+            {
+              "id": 3598242,
+              "text": "It's your responsibility to finish this job.",
+              "author": "karloelkebekio",
+              "url": "https://tatoeba.org/en/sentences/show/3598242",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 1452047,
+            "text": "Il est de ta responsabilité de terminer ce boulot.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/1452047",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 1451604,
+              "text": "It's your responsibility to finish the job.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/1451604",
+              "tags": [
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 2093519,
+            "text": "Je ne pouvais pas te laisser prendre toute la responsabilité.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/2093519",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 1887155,
+              "text": "I couldn't let you take all the blame.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/1887155",
+              "tags": [
+                "9 syllables"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 6175470,
+            "text": "Dans la vie de tous les jours nous avons beaucoup d'obligations et de responsabilités.",
+            "author": "ApollineB",
+            "url": "https://tatoeba.org/en/sentences/show/6175470",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 23306,
+              "text": "In everyday life we have many obligations and responsibilities.",
+              "author": "Swift",
+              "url": "https://tatoeba.org/en/sentences/show/23306",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 8448958,
+            "text": "Je ne me suis rendu à la fête que pour assumer mes responsabilités sociales.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/8448958",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 2826322,
+              "text": "I only went to the party to fulfill my societal obligations.",
+              "author": "\\N",
+              "url": "https://tatoeba.org/en/sentences/show/2826322",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 7132,
+            "text": "Je n'aime pas me charger de lourdes responsabilités.",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/7132",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 510902,
+              "text": "我不喜欢担负重要责任。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/510902",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 465421,
+            "text": "Les parents portent la responsabilité de l'éducation de leurs enfants.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/465421",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 466016,
+              "text": "父母承担教育子女的责任。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/466016",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "responsabilité",
+          "source": {
+            "id": 468669,
+            "text": "Tu dois être conscient de tes responsabilités familiales.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/468669",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 469414,
+              "text": "你该知道你对家庭的责任。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/469414",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "dévouement": {
+      "englishFocused": [
+        {
+          "lemma": "dévouement",
+          "source": {
+            "id": 12943702,
+            "text": "La forme physique exige du temps et du dévouement.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/12943702",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 681726,
+              "text": "Physical fitness requires time and dedication.",
+              "author": "Source_VOA",
+              "url": "https://tatoeba.org/en/sentences/show/681726",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": []
+    },
+    "patience": {
+      "englishFocused": [
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 129483,
+            "text": "Le génie n'est rien de plus qu'une grande capacité pour la patience.",
+            "author": "Micsmithel",
+            "url": "https://tatoeba.org/en/sentences/show/129483",
+            "tags": [],
+            "negativeTag": false,
+            "words": 12
+          },
+          "english": [
+            {
+              "id": 278959,
+              "text": "Genius is nothing but a great aptitude for patience.",
+              "author": "shekitten",
+              "url": "https://tatoeba.org/en/sentences/show/278959",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 544934,
+            "text": "Mon petit de 3 ans teste vraiment ma patience.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/544934",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 526833,
+              "text": "My 3 year old is really trying my patience!",
+              "author": "darinmex",
+              "url": "https://tatoeba.org/en/sentences/show/526833",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 968563,
+            "text": "Ils étaient sur le point de perdre patience.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/968563",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 305158,
+              "text": "Their patience was about to give out.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/305158",
+              "tags": [
+                "9 syllables",
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 1251149,
+            "text": "On manque parfois de patience avec les personnes âgées.",
+            "author": "GeeZ",
+            "url": "https://tatoeba.org/en/sentences/show/1251149",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 262818,
+              "text": "We sometimes lack patience with old people.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/262818",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 6883448,
+            "text": "Lui qui veut la sagesse devrait d'abord avoir de la patience.",
+            "author": "Jerem_dY",
+            "url": "https://tatoeba.org/en/sentences/show/6883448",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 6882568,
+              "text": "He who wants wisdom should first have patience.",
+              "author": "CarpeLanam",
+              "url": "https://tatoeba.org/en/sentences/show/6882568",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 7857562,
+            "text": "Je ne pense pas que Tom ait autant de patience que moi.",
+            "author": "Salutlolo",
+            "url": "https://tatoeba.org/en/sentences/show/7857562",
+            "tags": [],
+            "negativeTag": false,
+            "words": 12
+          },
+          "english": [
+            {
+              "id": 6339021,
+              "text": "I don't think Tom has as much patience as I do.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/6339021",
+              "tags": [
+                "List 907"
+              ],
+              "negativeTag": false
+            },
+            {
+              "id": 7232534,
+              "text": "I don't think that Tom has as much patience as I do.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/7232534",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 12470235,
+            "text": "La patience est une vertu que je ne possède pas.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/12470235",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 3452407,
+              "text": "Patience is a virtue that I don't possess.",
+              "author": "TheSupernatural",
+              "url": "https://tatoeba.org/en/sentences/show/3452407",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 13012008,
+            "text": "C'est une tâche délicate qui nécessite beaucoup de patience.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/13012008",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 9435431,
+              "text": "It's a tricky task which requires a lot of patience.",
+              "author": "sundown",
+              "url": "https://tatoeba.org/en/sentences/show/9435431",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 335785,
+            "text": "La patience est parfois l'arme la plus efficace.",
+            "author": "TRANG",
+            "url": "https://tatoeba.org/en/sentences/show/335785",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 335870,
+              "text": "耐心有时候是最有效的武器。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/335870",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 892562,
+            "text": "Où qu'il soit, il prêche l'amour, la patience et surtout la non-violence.",
+            "author": "U2FS",
+            "url": "https://tatoeba.org/en/sentences/show/892562",
+            "tags": [],
+            "negativeTag": false,
+            "words": 12
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 781553,
+              "text": "不論他在哪裡, 他教導了愛, 耐心, 和尤其是非暴力。",
+              "author": "Martha",
+              "url": "https://tatoeba.org/en/sentences/show/781553",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "patience",
+          "source": {
+            "id": 4469027,
+            "text": "Elle n'a pas autant de patience que toi.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/4469027",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 1695526,
+              "text": "她没像你那样有耐心。",
+              "author": "sadhen",
+              "url": "https://tatoeba.org/en/sentences/show/1695526",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "gentillesse": {
+      "englishFocused": [
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 8082,
+            "text": "Où que j'aille, je n'oublierai jamais votre gentillesse.",
+            "author": "arnxy20",
+            "url": "https://tatoeba.org/en/sentences/show/8082",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 73335,
+              "text": "I shall never forget your kindness no matter where I may go.",
+              "author": "\\N",
+              "url": "https://tatoeba.org/en/sentences/show/73335",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": [
+            {
+              "id": 512163,
+              "text": "不管我去哪儿，我都不会忘记您的好。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/512163",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 14068,
+            "text": "Je ne te remercierai jamais assez pour ta gentillesse.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/14068",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 54412,
+              "text": "I cannot thank you enough for your kindness.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/54412",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 181929,
+            "text": "Elle a eu la gentillesse de m'indiquer l'hôpital.",
+            "author": "Romira",
+            "url": "https://tatoeba.org/en/sentences/show/181929",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 315206,
+              "text": "She had the kindness to show me the way to the hospital.",
+              "author": "rul",
+              "url": "https://tatoeba.org/en/sentences/show/315206",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 712236,
+            "text": "Elle a eu la gentillesse de raccompagner la dame chez elle.",
+            "author": "guryushika",
+            "url": "https://tatoeba.org/en/sentences/show/712236",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 315193,
+              "text": "She had the kindness to take the lady to her home.",
+              "author": "\\N",
+              "url": "https://tatoeba.org/en/sentences/show/315193",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 1683378,
+            "text": "Auriez-vous la gentillesse de me prêter votre livre ?",
+            "author": "gall",
+            "url": "https://tatoeba.org/en/sentences/show/1683378",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 249665,
+              "text": "Would you be so kind as to lend me your book?",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/249665",
+              "tags": [
+                "Tanaka Corpus",
+                "request"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 7700085,
+            "text": "Il a eu la gentillesse de me montrer le chemin.",
+            "author": "Maxence",
+            "url": "https://tatoeba.org/en/sentences/show/7700085",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 300044,
+              "text": "He was kind enough to show me the way.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/300044",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 11274114,
+            "text": "Le garçon a eu la gentillesse de nous faire visiter.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/11274114",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 46326,
+              "text": "The boy had the kindness to show us around.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/46326",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 11759331,
+            "text": "Je ne veux pas abuser de votre gentillesse.",
+            "author": "Fenrir",
+            "url": "https://tatoeba.org/en/sentences/show/11759331",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 7538137,
+              "text": "I don't want to impose on you.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/7538137",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "gentillesse",
+          "source": {
+            "id": 8082,
+            "text": "Où que j'aille, je n'oublierai jamais votre gentillesse.",
+            "author": "arnxy20",
+            "url": "https://tatoeba.org/en/sentences/show/8082",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 512163,
+              "text": "不管我去哪儿，我都不会忘记您的好。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/512163",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "jalousie": {
+      "englishFocused": [
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 671763,
+            "text": "La jalousie naît toujours avec l'amour, mais elle ne meurt pas toujours avec lui.",
+            "author": "Scott",
+            "url": "https://tatoeba.org/en/sentences/show/671763",
+            "tags": [
+              "by François de La Rochefoucauld",
+              "quote"
+            ],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 671768,
+              "text": "Jealousy is always born at the same time as love, but it does not always die at the same time as love.",
+              "author": "Scott",
+              "url": "https://tatoeba.org/en/sentences/show/671768",
+              "tags": [
+                "romance"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 788698,
+            "text": "C'est la jalousie qui l'a fait agir ainsi.",
+            "author": "siggg",
+            "url": "https://tatoeba.org/en/sentences/show/788698",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 328932,
+              "text": "Jealousy made him do that.",
+              "author": "fcbond",
+              "url": "https://tatoeba.org/en/sentences/show/328932",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 971374,
+            "text": "L'amour est aveugle mais la jalousie peut voir des choses qui n'existent même pas.",
+            "author": "NomadSoul",
+            "url": "https://tatoeba.org/en/sentences/show/971374",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [
+            {
+              "id": 970764,
+              "text": "Love is blind, but jealousy can see even nonexistent things.",
+              "author": "zipangu",
+              "url": "https://tatoeba.org/en/sentences/show/970764",
+              "tags": [],
+              "negativeTag": false
+            },
+            {
+              "id": 12231609,
+              "text": "Love is blind, but jealousy can see things which don't even exist.",
+              "author": "sundown",
+              "url": "https://tatoeba.org/en/sentences/show/12231609",
+              "tags": [],
+              "negativeTag": false
+            },
+            {
+              "id": 12231610,
+              "text": "Love is blind, but jealousy can see things which aren't even there.",
+              "author": "sundown",
+              "url": "https://tatoeba.org/en/sentences/show/12231610",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": [
+            {
+              "id": 1312449,
+              "text": "爱是盲目的，但是嫉妒却可以看到即使并不存在的东西。",
+              "author": "vicch",
+              "url": "https://tatoeba.org/en/sentences/show/1312449",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 3288211,
+            "text": "La jalousie est pour moi le sentiment humain le plus ignoble qui soit.",
+            "author": "gillux",
+            "url": "https://tatoeba.org/en/sentences/show/3288211",
+            "tags": [],
+            "negativeTag": false,
+            "words": 13
+          },
+          "english": [
+            {
+              "id": 9243460,
+              "text": "To me, jealousy is the most repulsive human feeling there is.",
+              "author": "Lebensfreude",
+              "url": "https://tatoeba.org/en/sentences/show/9243460",
+              "tags": [],
+              "negativeTag": false
+            },
+            {
+              "id": 10089194,
+              "text": "Jealousy is, to me, the most ignoble human feeling there is.",
+              "author": "shekitten",
+              "url": "https://tatoeba.org/en/sentences/show/10089194",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 4873807,
+            "text": "La jalousie et la stupidité marchent souvent ensemble.",
+            "author": "Micsmithel",
+            "url": "https://tatoeba.org/en/sentences/show/4873807",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 6544573,
+              "text": "Jealousy and stupidity often walk together.",
+              "author": "barryo",
+              "url": "https://tatoeba.org/en/sentences/show/6544573",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 4890992,
+            "text": "La couleur verte n'est pas symbole de jalousie dans tous les pays.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/4890992",
+            "tags": [],
+            "negativeTag": false,
+            "words": 12
+          },
+          "english": [
+            {
+              "id": 4625110,
+              "text": "The colour green meaning jealousy isn't international.",
+              "author": "nonong",
+              "url": "https://tatoeba.org/en/sentences/show/4625110",
+              "tags": [
+                "OK"
+              ],
+              "negativeTag": false
+            },
+            {
+              "id": 10654105,
+              "text": "The color green doesn't symbolize jealousy in all countries.",
+              "author": "DJ_Saidez",
+              "url": "https://tatoeba.org/en/sentences/show/10654105",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 10684913,
+            "text": "Les personnes jalouses disparaissent, mais la jalousie ne disparaît jamais.",
+            "author": "Micsmithel",
+            "url": "https://tatoeba.org/en/sentences/show/10684913",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 3752304,
+              "text": "Envious people die, but envy never does.",
+              "author": "cromwellt",
+              "url": "https://tatoeba.org/en/sentences/show/3752304",
+              "tags": [
+                "proverb-like"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 12808429,
+            "text": "La jalousie peut facilement semer la zizanie entre les gens.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/12808429",
+            "tags": [
+              "idiom"
+            ],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 12808428,
+              "text": "Jealousy can easily drive a wedge between people.",
+              "author": "rul",
+              "url": "https://tatoeba.org/en/sentences/show/12808428",
+              "tags": [
+                "idiom"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "jalousie",
+          "source": {
+            "id": 971374,
+            "text": "L'amour est aveugle mais la jalousie peut voir des choses qui n'existent même pas.",
+            "author": "NomadSoul",
+            "url": "https://tatoeba.org/en/sentences/show/971374",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 1312449,
+              "text": "爱是盲目的，但是嫉妒却可以看到即使并不存在的东西。",
+              "author": "vicch",
+              "url": "https://tatoeba.org/en/sentences/show/1312449",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "honnêteté": {
+      "englishFocused": [
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 130011,
+            "text": "Comment pouvons-nous être sûrs de son honnêteté ?",
+            "author": "dominiko",
+            "url": "https://tatoeba.org/en/sentences/show/130011",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 283934,
+              "text": "How can we be sure of his honesty?",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/283934",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 180957,
+            "text": "Je t'assure que l'honnêteté paie sur le long terme.",
+            "author": "Romira",
+            "url": "https://tatoeba.org/en/sentences/show/180957",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 275738,
+              "text": "I can assure you that honesty pays in the long run.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/275738",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 548867,
+            "text": "Nous le respectons d'autant plus pour son honnêteté.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/548867",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 283942,
+              "text": "We respect him all the more for his honesty.",
+              "author": "\\N",
+              "url": "https://tatoeba.org/en/sentences/show/283942",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 575166,
+            "text": "Il va de soi que la clé du succès est l'honnêteté.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/575166",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 271650,
+              "text": "It goes without saying that honesty is the key to success.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/271650",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 1549643,
+            "text": "Il y a des cas où l'honnêteté ne paie pas.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/1549643",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 271643,
+              "text": "There are cases where honesty doesn't pay.",
+              "author": "Dejo",
+              "url": "https://tatoeba.org/en/sentences/show/271643",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 1968541,
+            "text": "Il va sans dire que l'honnêteté est la meilleure politique.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/1968541",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 66677,
+              "text": "It goes without saying that honesty is the best policy.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/66677",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 9765715,
+            "text": "L'honnêteté est le premier chapitre du livre de la sagesse.",
+            "author": "Rovo",
+            "url": "https://tatoeba.org/en/sentences/show/9765715",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 9628529,
+              "text": "Honesty is the first chapter in the book of wisdom.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/9628529",
+              "tags": [
+                "by Thomas Jefferson",
+                "quote"
+              ],
+              "negativeTag": false
+            },
+            {
+              "id": 9767439,
+              "text": "Honesty is the first chapter of the book of wisdom.",
+              "author": "shekitten",
+              "url": "https://tatoeba.org/en/sentences/show/9767439",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 13223584,
+            "text": "Je répondrai à vos questions en toute honnêteté.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/13223584",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 7448500,
+              "text": "I'll answer your questions with complete honesty.",
+              "author": "Mrdrumjunkie3",
+              "url": "https://tatoeba.org/en/sentences/show/7448500",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 584753,
+            "text": "L'honnêteté fut le facteur le plus important de sa réussite.",
+            "author": "qdii",
+            "url": "https://tatoeba.org/en/sentences/show/584753",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 337246,
+              "text": "誠實是他成功最重要的因素。",
+              "author": "nickyeow",
+              "url": "https://tatoeba.org/en/sentences/show/337246",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 817903,
+            "text": "Les parents tentent d'inculquer à leurs enfants l'importance de l'honnêteté et du travail.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/817903",
+            "tags": [],
+            "negativeTag": false,
+            "words": 13
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 818828,
+              "text": "父母试图将诚实和工作的重要性灌输给孩子。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/818828",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "honnêteté",
+          "source": {
+            "id": 1073398,
+            "text": "Entre amis, on parle à cœur ouvert, avec franchise et honnêteté.",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/1073398",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 421078,
+              "text": "朋友之间，大家谈谈心，非常爽快。",
+              "author": "sysko",
+              "url": "https://tatoeba.org/en/sentences/show/421078",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "confiance": {
+      "englishFocused": [
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 1745195,
+            "text": "Accorde ta confiance, mais pas sans prudence !",
+            "author": "Rovo",
+            "url": "https://tatoeba.org/en/sentences/show/1745195",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 6546935,
+              "text": "Trust, but verify.",
+              "author": "dzoja",
+              "url": "https://tatoeba.org/en/sentences/show/6546935",
+              "tags": [
+                "List 907",
+                "imperative"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 2283369,
+            "text": "Je ne manque pas de confiance en moi !",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/2283369",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 2282180,
+              "text": "I'm not insecure!",
+              "author": "Hybrid",
+              "url": "https://tatoeba.org/en/sentences/show/2282180",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 2388662,
+            "text": "Jamais je n’aurais dû faire confiance à Tom.",
+            "author": "gillux",
+            "url": "https://tatoeba.org/en/sentences/show/2388662",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 2388197,
+              "text": "I never should've trusted Tom.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/2388197",
+              "tags": [
+                "8 syllables",
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 3428124,
+            "text": "Je suis pratiquement sûr qu'on peut faire confiance à Tom.",
+            "author": "Micsmithel",
+            "url": "https://tatoeba.org/en/sentences/show/3428124",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 3330205,
+              "text": "I'm pretty sure Tom's reliable.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/3330205",
+              "tags": [
+                "9 syllables",
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 5685848,
+            "text": "Je n'aime pas Tom et je ne lui fais pas confiance.",
+            "author": "Aiji",
+            "url": "https://tatoeba.org/en/sentences/show/5685848",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 1839488,
+              "text": "I don't like Tom and I don't trust him.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/1839488",
+              "tags": [
+                "9 syllables",
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 6169109,
+            "text": "Il semble que tu aies retrouvé ta confiance en toi-même.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/6169109",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 2537870,
+              "text": "It looks like you've regained your confidence.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/2537870",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 7955810,
+            "text": "Je ne peux pas faire confiance à une personne comme ça.",
+            "author": "Aiji",
+            "url": "https://tatoeba.org/en/sentences/show/7955810",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 6873424,
+              "text": "I can't trust a person like that.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/6873424",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 11702702,
+            "text": "Ne lui fais pas confiance. Il est très hypocrite.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/11702702",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 2265883,
+              "text": "Don't trust him. He's very two-faced.",
+              "author": "_undertoad",
+              "url": "https://tatoeba.org/en/sentences/show/2265883",
+              "tags": [
+                "8 syllables"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 14459,
+            "text": "Il a une grande confiance en ce médecin.",
+            "author": "sacredceltic",
+            "url": "https://tatoeba.org/en/sentences/show/14459",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 4459757,
+              "text": "他非常信任这个医生。",
+              "author": "yuiyu",
+              "url": "https://tatoeba.org/en/sentences/show/4459757",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 336173,
+            "text": "Nous faisons confiance à Patty parce qu'elle tient toujours ses promesses.",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/336173",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 336184,
+              "text": "我们信任Patty因为她总是遵守诺言。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/336184",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "confiance",
+          "source": {
+            "id": 1078608,
+            "text": "Je ne lui fais pas du tout confiance.",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/1078608",
+            "tags": [
+              "OK"
+            ],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 398343,
+              "text": "我一直不相信他。",
+              "author": "ver",
+              "url": "https://tatoeba.org/en/sentences/show/398343",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    },
+    "courage": {
+      "englishFocused": [
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 1104663,
+            "text": "Je crois que Tom n'a pas le courage de contredire Mary.",
+            "author": "kynax",
+            "url": "https://tatoeba.org/en/sentences/show/1104663",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 1030116,
+              "text": "I think Tom doesn't have the courage to oppose Mary.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/1030116",
+              "tags": [
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 1495587,
+            "text": "Les sauveteurs en mer ont beaucoup de courage.",
+            "author": "martin9",
+            "url": "https://tatoeba.org/en/sentences/show/1495587",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [
+            {
+              "id": 4563353,
+              "text": "Lifeguards are very brave.",
+              "author": "mailohilohi",
+              "url": "https://tatoeba.org/en/sentences/show/4563353",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 5297899,
+            "text": "Tom n'a pas eu le courage de désobéir à Mary.",
+            "author": "Aiji",
+            "url": "https://tatoeba.org/en/sentences/show/5297899",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 1029325,
+              "text": "Tom didn't have the courage to disobey Mary.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/1029325",
+              "tags": [
+                "List 907"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 5595694,
+            "text": "Aie le courage de faire usage de ton propre entendement.",
+            "author": "Adelpa",
+            "url": "https://tatoeba.org/en/sentences/show/5595694",
+            "tags": [
+              "by Immanuel Kant",
+              "quote",
+              "translated quote"
+            ],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 5595679,
+              "text": "Have the courage to use your own reason.",
+              "author": "Adelpa",
+              "url": "https://tatoeba.org/en/sentences/show/5595679",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 10760637,
+            "text": "Ce n'est pas la bonne volonté qui manque, seulement le courage.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/10760637",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 10243770,
+              "text": "There is no dearth of good will, only of courage.",
+              "author": "shekitten",
+              "url": "https://tatoeba.org/en/sentences/show/10243770",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 11915686,
+            "text": "Il a fait preuve de courage face au danger.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/11915686",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [
+            {
+              "id": 295029,
+              "text": "He showed courage in the face of danger.",
+              "author": "Eldad",
+              "url": "https://tatoeba.org/en/sentences/show/295029",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 12264260,
+            "text": "J'ai pris mon courage à deux mains et je suis entré.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/12264260",
+            "tags": [],
+            "negativeTag": false,
+            "words": 11
+          },
+          "english": [
+            {
+              "id": 262034,
+              "text": "I summoned up my courage, and walked inside.",
+              "author": "CM",
+              "url": "https://tatoeba.org/en/sentences/show/262034",
+              "tags": [
+                "Tanaka Corpus"
+              ],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 12926894,
+            "text": "Je n'ai pas eu le courage de dire la vérité.",
+            "author": "lbdx",
+            "url": "https://tatoeba.org/en/sentences/show/12926894",
+            "tags": [],
+            "negativeTag": false,
+            "words": 10
+          },
+          "english": [
+            {
+              "id": 6240889,
+              "text": "I didn't have the nerve to tell the truth.",
+              "author": "CK",
+              "url": "https://tatoeba.org/en/sentences/show/6240889",
+              "tags": [],
+              "negativeTag": false
+            }
+          ],
+          "chinese": []
+        }
+      ],
+      "chineseFocused": [
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 335753,
+            "text": "Les soldats ont perdu le courage de se battre.",
+            "author": "TRANG",
+            "url": "https://tatoeba.org/en/sentences/show/335753",
+            "tags": [],
+            "negativeTag": false,
+            "words": 9
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 335839,
+              "text": "士兵们失去了战斗的勇气。",
+              "author": "fucongcong",
+              "url": "https://tatoeba.org/en/sentences/show/335839",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 1008646,
+            "text": "Elle lui insuffla le courage de se battre.",
+            "author": "U2FS",
+            "url": "https://tatoeba.org/en/sentences/show/1008646",
+            "tags": [],
+            "negativeTag": false,
+            "words": 8
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 1008645,
+              "text": "她激起了他战斗的勇气。",
+              "author": "U2FS",
+              "url": "https://tatoeba.org/en/sentences/show/1008645",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        },
+        {
+          "lemma": "courage",
+          "source": {
+            "id": 1077120,
+            "text": "Aujourd'hui, j'ai enfin eu le courage de lui dire « Je t'aime ! »",
+            "author": "sysko",
+            "url": "https://tatoeba.org/en/sentences/show/1077120",
+            "tags": [],
+            "negativeTag": false,
+            "words": 14
+          },
+          "english": [],
+          "chinese": [
+            {
+              "id": 358188,
+              "text": "今天我终于鼓起勇气对她说：“我爱你！”。",
+              "author": "rmgao",
+              "url": "https://tatoeba.org/en/sentences/show/358188",
+              "tags": [],
+              "negativeTag": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

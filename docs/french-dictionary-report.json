@@ -1,0 +1,305 @@
+{
+  "counts": {
+    "adjective_entries_with_agreement": 66742,
+    "duplicate_entries_removed": 483,
+    "entries_ranked_with_lexique": 266130,
+    "entries_with_expressions": 12134,
+    "entries_with_gloss": 271475,
+    "expression_candidates": 86376,
+    "expressions_included": 35843,
+    "expressions_single_letter_rejected": 254,
+    "expressions_target_repeated": 151,
+    "expressions_too_long": 306,
+    "french_rows": 2115720,
+    "glosses_omitted_too_long": 131362,
+    "kept_entries": 403213,
+    "noun_entries_with_gender": 262608,
+    "noun_entries_with_plural": 222720,
+    "noun_entries_with_singular": 224771,
+    "pos:adjectif": 75317,
+    "pos:adverbe": 8195,
+    "pos:article": 20,
+    "pos:conjonction": 262,
+    "pos:déterminant": 33,
+    "pos:interjection": 1803,
+    "pos:nom": 266130,
+    "pos:numéral": 3,
+    "pos:particule": 12,
+    "pos:pronom": 519,
+    "pos:préposition": 521,
+    "pos:verbe": 50398,
+    "skipped_forms": 1564518,
+    "skipped_other_pos": 147989,
+    "source_lines": 7541868,
+    "unique_entries": 402730,
+    "unique_words": 350400,
+    "verb_entries_with_auxiliary": 35805,
+    "verb_entries_with_usage": 39577
+  },
+  "coverage": {
+    "adjectiveEntries": 75277,
+    "adjectiveEntriesWithAgreement": 66717,
+    "entriesWithExpressions": 12134,
+    "entriesWithExpressionsPct": 3.01,
+    "entriesWithGloss": 271387,
+    "entriesWithGlossPct": 67.39,
+    "expressionsIncluded": 35843,
+    "nounEntries": 265724,
+    "nounEntriesWithExpressions": 12134,
+    "nounEntriesWithExpressionsPct": 4.57,
+    "nounEntriesWithGender": 262221,
+    "nounEntriesWithPlural": 222494,
+    "nounEntriesWithSingular": 224534,
+    "nounGenderPct": 98.68,
+    "nounPluralPct": 83.73,
+    "nounSingularPct": 84.5,
+    "verbEntries": 50380,
+    "verbEntriesWithAuxiliary": 35790,
+    "verbEntriesWithUsage": 39562
+  },
+  "durationSeconds": 106.54,
+  "generatedAt": "2026-12-28T20:00:13+00:00",
+  "input": {
+    "gzipBytes": 755477046,
+    "gzipSha256": "ae220d95994abb63b7d74746af3cf17533c1286ddb8e51dc743b699b3bc66951",
+    "path": ".cache\\frwiktionary-raw-wiktextract-data.jsonl.gz"
+  },
+  "outputCounts": {
+    "adjective_entries": 75277,
+    "adjective_entries_with_agreement": 66717,
+    "entries": 402730,
+    "entries_with_expressions": 12134,
+    "entries_with_gloss": 271387,
+    "expressions_included": 35843,
+    "noun_entries": 265724,
+    "noun_entries_with_expressions": 12134,
+    "noun_entries_with_gender": 262221,
+    "noun_entries_with_plural": 222494,
+    "noun_entries_with_singular": 224534,
+    "pos:adjectif": 75277,
+    "pos:adverbe": 8188,
+    "pos:article": 19,
+    "pos:conjonction": 262,
+    "pos:déterminant": 33,
+    "pos:interjection": 1797,
+    "pos:nom": 265724,
+    "pos:numéral": 3,
+    "pos:particule": 12,
+    "pos:pronom": 514,
+    "pos:préposition": 521,
+    "pos:verbe": 50380,
+    "verb_entries": 50380,
+    "verb_entries_with_auxiliary": 35790,
+    "verb_entries_with_usage": 39562
+  },
+  "rankingSource": {
+    "archiveSha256": "4919964adc4e45ef17c93bdc816152bc8f0857e4c29654299b517e366fd93166",
+    "archiveUrl": "https://www.lexique.org/databases/Lexique/Lexique415.zip",
+    "frequencyField": "10_FreqMot",
+    "homepage": "https://www.lexique.org/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "name": "Lexique",
+    "rowsRead": 189863,
+    "usedFor": "Ordering only: shortlist among expressions already attested by Kaikki; no frequency value or Lexique-only lexeme is published.",
+    "version": "4.15"
+  },
+  "shards": {
+    "_": {
+      "compressedBytes": 21079,
+      "entries": 1124,
+      "file": "_.json.gz",
+      "uncompressedBytes": 141315,
+      "words": 1068
+    },
+    "a": {
+      "compressedBytes": 775152,
+      "entries": 33817,
+      "file": "a.json.gz",
+      "uncompressedBytes": 4793828,
+      "words": 29667
+    },
+    "b": {
+      "compressedBytes": 597524,
+      "entries": 26403,
+      "file": "b.json.gz",
+      "uncompressedBytes": 3812210,
+      "words": 21696
+    },
+    "c": {
+      "compressedBytes": 1062909,
+      "entries": 45561,
+      "file": "c.json.gz",
+      "uncompressedBytes": 6690673,
+      "words": 39286
+    },
+    "d": {
+      "compressedBytes": 504624,
+      "entries": 22211,
+      "file": "d.json.gz",
+      "uncompressedBytes": 3129596,
+      "words": 20250
+    },
+    "e": {
+      "compressedBytes": 480993,
+      "entries": 20797,
+      "file": "e.json.gz",
+      "uncompressedBytes": 2917559,
+      "words": 18995
+    },
+    "f": {
+      "compressedBytes": 355673,
+      "entries": 15244,
+      "file": "f.json.gz",
+      "uncompressedBytes": 2133875,
+      "words": 13266
+    },
+    "g": {
+      "compressedBytes": 346795,
+      "entries": 14951,
+      "file": "g.json.gz",
+      "uncompressedBytes": 2151392,
+      "words": 12678
+    },
+    "h": {
+      "compressedBytes": 279352,
+      "entries": 11058,
+      "file": "h.json.gz",
+      "uncompressedBytes": 1735203,
+      "words": 9712
+    },
+    "i": {
+      "compressedBytes": 244320,
+      "entries": 9970,
+      "file": "i.json.gz",
+      "uncompressedBytes": 1630583,
+      "words": 8988
+    },
+    "j": {
+      "compressedBytes": 93522,
+      "entries": 3981,
+      "file": "j.json.gz",
+      "uncompressedBytes": 550597,
+      "words": 3373
+    },
+    "k": {
+      "compressedBytes": 65661,
+      "entries": 2783,
+      "file": "k.json.gz",
+      "uncompressedBytes": 353238,
+      "words": 2429
+    },
+    "l": {
+      "compressedBytes": 316895,
+      "entries": 14253,
+      "file": "l.json.gz",
+      "uncompressedBytes": 2050490,
+      "words": 11761
+    },
+    "m": {
+      "compressedBytes": 649324,
+      "entries": 28540,
+      "file": "m.json.gz",
+      "uncompressedBytes": 4214571,
+      "words": 23991
+    },
+    "n": {
+      "compressedBytes": 206050,
+      "entries": 8910,
+      "file": "n.json.gz",
+      "uncompressedBytes": 1247530,
+      "words": 7690
+    },
+    "o": {
+      "compressedBytes": 179854,
+      "entries": 7486,
+      "file": "o.json.gz",
+      "uncompressedBytes": 1094684,
+      "words": 6550
+    },
+    "p": {
+      "compressedBytes": 857984,
+      "entries": 35734,
+      "file": "p.json.gz",
+      "uncompressedBytes": 5161802,
+      "words": 31584
+    },
+    "q": {
+      "compressedBytes": 54839,
+      "entries": 2310,
+      "file": "q.json.gz",
+      "uncompressedBytes": 324789,
+      "words": 1945
+    },
+    "r": {
+      "compressedBytes": 466464,
+      "entries": 23345,
+      "file": "r.json.gz",
+      "uncompressedBytes": 3195307,
+      "words": 21146
+    },
+    "s": {
+      "compressedBytes": 748857,
+      "entries": 36024,
+      "file": "s.json.gz",
+      "uncompressedBytes": 5077237,
+      "words": 31649
+    },
+    "t": {
+      "compressedBytes": 468921,
+      "entries": 19866,
+      "file": "t.json.gz",
+      "uncompressedBytes": 2804774,
+      "words": 17324
+    },
+    "u": {
+      "compressedBytes": 52984,
+      "entries": 2261,
+      "file": "u.json.gz",
+      "uncompressedBytes": 337858,
+      "words": 1996
+    },
+    "v": {
+      "compressedBytes": 248026,
+      "entries": 11150,
+      "file": "v.json.gz",
+      "uncompressedBytes": 1636295,
+      "words": 9147
+    },
+    "w": {
+      "compressedBytes": 37338,
+      "entries": 1725,
+      "file": "w.json.gz",
+      "uncompressedBytes": 241401,
+      "words": 1386
+    },
+    "x": {
+      "compressedBytes": 11413,
+      "entries": 464,
+      "file": "x.json.gz",
+      "uncompressedBytes": 64470,
+      "words": 411
+    },
+    "y": {
+      "compressedBytes": 21579,
+      "entries": 992,
+      "file": "y.json.gz",
+      "uncompressedBytes": 122552,
+      "words": 817
+    },
+    "z": {
+      "compressedBytes": 42397,
+      "entries": 1770,
+      "file": "z.json.gz",
+      "uncompressedBytes": 236285,
+      "words": 1595
+    }
+  },
+  "sizes": {
+    "attributionBytes": 2603,
+    "manifestBytes": 7589,
+    "publishedBytesIncludingManifestAndAttribution": 9200721,
+    "shardCompressedBytes": 9190529,
+    "shardUncompressedBytes": 57850114
+  }
+}

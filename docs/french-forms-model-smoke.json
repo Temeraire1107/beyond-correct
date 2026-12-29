@@ -1,0 +1,155 @@
+{
+  "startedAt": "2026-12-28T22:08:59.086Z",
+  "completedAt": "2026-12-28T22:09:17.441Z",
+  "model": "LiquidAI/LFM2.5-1.2B-Instruct-ONNX",
+  "device": "cpu",
+  "dtype": "q4",
+  "word": "prendre",
+  "prompt": "Mot : prendre (verbe transitif). Écris une phrase simple de 8 à 15 mots avec une seule forme de « prendre » (pas deux formes différentes).\nTu peux conjuguer ce verbe à un temps simple (ou employer l’infinitif), mais n’utilise qu’une seule forme de ce verbe.\nMontre une action concrète et observable, pas une définition abstraite.\nCommence par « Elle » ou « Il ». Raconte ce qui se passe quand cette personne agit. Réponds uniquement par la phrase.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "generationMs": 2162,
+      "raw": "Elle prend son sac à la main.",
+      "sentence": "Elle prend son sac à la main.",
+      "blankSentence": "Elle _____ son sac à la main.",
+      "words": 7,
+      "reasons": [
+        "longueur_7"
+      ],
+      "otherTargetsFound": [],
+      "abstractFraming": false,
+      "matchedForm": "prend",
+      "matchedFormLabel": "verbe · indicatif présent 3e personne du singulier",
+      "passed": false,
+      "matches": [
+        {
+          "text": "prend",
+          "surface": "prend",
+          "features": "verbe · indicatif présent 3e personne du singulier",
+          "competitors": []
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "generationMs": 1510,
+      "raw": "Elle prend l’eau du robinet.",
+      "sentence": "Elle prend l’eau du robinet.",
+      "blankSentence": "Elle _____ l’eau du robinet.",
+      "words": 5,
+      "reasons": [
+        "longueur_5"
+      ],
+      "otherTargetsFound": [],
+      "abstractFraming": false,
+      "matchedForm": "prend",
+      "matchedFormLabel": "verbe · indicatif présent 3e personne du singulier",
+      "passed": false,
+      "matches": [
+        {
+          "text": "prend",
+          "surface": "prend",
+          "features": "verbe · indicatif présent 3e personne du singulier",
+          "competitors": []
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "generationMs": 534,
+      "raw": "Elle prend son sac dans ses mains.",
+      "sentence": "Elle prend son sac dans ses mains.",
+      "blankSentence": "Elle _____ son sac dans ses mains.",
+      "words": 7,
+      "reasons": [
+        "longueur_7"
+      ],
+      "otherTargetsFound": [],
+      "abstractFraming": false,
+      "matchedForm": "prend",
+      "matchedFormLabel": "verbe · indicatif présent 3e personne du singulier",
+      "passed": false,
+      "matches": [
+        {
+          "text": "prend",
+          "surface": "prend",
+          "features": "verbe · indicatif présent 3e personne du singulier",
+          "competitors": []
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "generationMs": 570,
+      "raw": "Elle prend le livre à la main.",
+      "sentence": "Elle prend le livre à la main.",
+      "blankSentence": "Elle _____ le livre à la main.",
+      "words": 7,
+      "reasons": [
+        "longueur_7"
+      ],
+      "otherTargetsFound": [],
+      "abstractFraming": false,
+      "matchedForm": "prend",
+      "matchedFormLabel": "verbe · indicatif présent 3e personne du singulier",
+      "passed": false,
+      "matches": [
+        {
+          "text": "prend",
+          "surface": "prend",
+          "features": "verbe · indicatif présent 3e personne du singulier",
+          "competitors": []
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "generationMs": 932,
+      "raw": "Elle prend l’ordinateur pour vérifier son travail.",
+      "sentence": "Elle prend l’ordinateur pour vérifier son travail.",
+      "blankSentence": "Elle _____ l’ordinateur pour vérifier son travail.",
+      "words": 7,
+      "reasons": [
+        "longueur_7"
+      ],
+      "otherTargetsFound": [],
+      "abstractFraming": false,
+      "matchedForm": "prend",
+      "matchedFormLabel": "verbe · indicatif présent 3e personne du singulier",
+      "passed": false,
+      "matches": [
+        {
+          "text": "prend",
+          "surface": "prend",
+          "features": "verbe · indicatif présent 3e personne du singulier",
+          "competitors": []
+        }
+      ]
+    },
+    {
+      "attempt": 6,
+      "generationMs": 624,
+      "raw": "Elle prend son livre à la table.",
+      "sentence": "Elle prend son livre à la table.",
+      "blankSentence": "Elle _____ son livre à la table.",
+      "words": 7,
+      "reasons": [
+        "longueur_7"
+      ],
+      "otherTargetsFound": [],
+      "abstractFraming": false,
+      "matchedForm": "prend",
+      "matchedFormLabel": "verbe · indicatif présent 3e personne du singulier",
+      "passed": false,
+      "matches": [
+        {
+          "text": "prend",
+          "surface": "prend",
+          "features": "verbe · indicatif présent 3e personne du singulier",
+          "competitors": []
+        }
+      ]
+    }
+  ]
+}

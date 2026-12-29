@@ -1,0 +1,560 @@
+{
+  "ambiguousSurfaces": 152732,
+  "attribution": "Formes fléchies françaises dérivées du Wiktionnaire francophone (fr.wiktionary.org), extraites par Kaikki.org / Wiktextract. Licence des données : CC BY-SA 4.0 (et GFDL selon Wiktionnaire). Modifications : normalisation NFC, extraction des formes simples, conservation de toutes les analyses concurrentes, codes de traits grammaticaux.",
+  "featureCodeExamples": {
+    "adj.m.p": "adjectif masculin pluriel",
+    "ind.pres.3s": "indicatif présent, 3e personne du singulier",
+    "nom.f.p": "nom féminin pluriel",
+    "part.past.f.s": "participe passé féminin singulier"
+  },
+  "featurePrefixCounts": {
+    "adj": 302623,
+    "cond": 166513,
+    "ger": 28077,
+    "imp": 85177,
+    "ind": 672771,
+    "inf": 28068,
+    "nom": 478316,
+    "part": 164236,
+    "subj": 328596
+  },
+  "generatedAt": "2026-12-28T22:06:03+00:00",
+  "language": "fr",
+  "maxAnalysesPerSurface": 12,
+  "multiLemmaSurfaces": 125615,
+  "schemaVersion": 1,
+  "scope": "Single-token French forms for verb/noun/adjective lemmas; all competing analyses kept; multiword compound forms excluded as keys.",
+  "shards": {
+    "_": {
+      "analyses": 880,
+      "compressedBytes": 5766,
+      "featureCodes": 1093,
+      "file": "_.json.gz",
+      "surfaces": 784,
+      "uncompressedBytes": 43332
+    },
+    "a": {
+      "analyses": 111253,
+      "compressedBytes": 661443,
+      "featureCodes": 148078,
+      "file": "a.json.gz",
+      "surfaces": 94085,
+      "uncompressedBytes": 5647942
+    },
+    "b": {
+      "analyses": 91086,
+      "compressedBytes": 525529,
+      "featureCodes": 123393,
+      "file": "b.json.gz",
+      "surfaces": 70743,
+      "uncompressedBytes": 4403090
+    },
+    "c": {
+      "analyses": 152432,
+      "compressedBytes": 893469,
+      "featureCodes": 204666,
+      "file": "c.json.gz",
+      "surfaces": 124354,
+      "uncompressedBytes": 7652079
+    },
+    "d": {
+      "analyses": 199743,
+      "compressedBytes": 1200583,
+      "featureCodes": 269812,
+      "file": "d.json.gz",
+      "surfaces": 190567,
+      "uncompressedBytes": 11667399
+    },
+    "e": {
+      "analyses": 107450,
+      "compressedBytes": 646794,
+      "featureCodes": 142850,
+      "file": "e.json.gz",
+      "surfaces": 97962,
+      "uncompressedBytes": 5705474
+    },
+    "f": {
+      "analyses": 48498,
+      "compressedBytes": 285137,
+      "featureCodes": 65186,
+      "file": "f.json.gz",
+      "surfaces": 39931,
+      "uncompressedBytes": 2389108
+    },
+    "g": {
+      "analyses": 50602,
+      "compressedBytes": 296540,
+      "featureCodes": 68038,
+      "file": "g.json.gz",
+      "surfaces": 41120,
+      "uncompressedBytes": 2480148
+    },
+    "h": {
+      "analyses": 33855,
+      "compressedBytes": 205758,
+      "featureCodes": 45067,
+      "file": "h.json.gz",
+      "surfaces": 28554,
+      "uncompressedBytes": 1753953
+    },
+    "i": {
+      "analyses": 38382,
+      "compressedBytes": 234585,
+      "featureCodes": 51689,
+      "file": "i.json.gz",
+      "surfaces": 34675,
+      "uncompressedBytes": 2072975
+    },
+    "j": {
+      "analyses": 11820,
+      "compressedBytes": 68395,
+      "featureCodes": 15922,
+      "file": "j.json.gz",
+      "surfaces": 9320,
+      "uncompressedBytes": 560299
+    },
+    "k": {
+      "analyses": 7839,
+      "compressedBytes": 48553,
+      "featureCodes": 10042,
+      "file": "k.json.gz",
+      "surfaces": 6659,
+      "uncompressedBytes": 369584
+    },
+    "l": {
+      "analyses": 39136,
+      "compressedBytes": 222603,
+      "featureCodes": 53710,
+      "file": "l.json.gz",
+      "surfaces": 28641,
+      "uncompressedBytes": 1846485
+    },
+    "m": {
+      "analyses": 85490,
+      "compressedBytes": 497107,
+      "featureCodes": 115958,
+      "file": "m.json.gz",
+      "surfaces": 66572,
+      "uncompressedBytes": 4241666
+    },
+    "n": {
+      "analyses": 23320,
+      "compressedBytes": 138682,
+      "featureCodes": 31432,
+      "file": "n.json.gz",
+      "surfaces": 18853,
+      "uncompressedBytes": 1148013
+    },
+    "o": {
+      "analyses": 22170,
+      "compressedBytes": 132532,
+      "featureCodes": 29649,
+      "file": "o.json.gz",
+      "surfaces": 18412,
+      "uncompressedBytes": 1084295
+    },
+    "p": {
+      "analyses": 114457,
+      "compressedBytes": 684926,
+      "featureCodes": 152789,
+      "file": "p.json.gz",
+      "surfaces": 98806,
+      "uncompressedBytes": 5955954
+    },
+    "q": {
+      "analyses": 6118,
+      "compressedBytes": 36577,
+      "featureCodes": 8226,
+      "file": "q.json.gz",
+      "surfaces": 4978,
+      "uncompressedBytes": 306958
+    },
+    "r": {
+      "analyses": 307938,
+      "compressedBytes": 1846104,
+      "featureCodes": 420939,
+      "file": "r.json.gz",
+      "surfaces": 296806,
+      "uncompressedBytes": 17597848
+    },
+    "s": {
+      "analyses": 96325,
+      "compressedBytes": 573116,
+      "featureCodes": 128931,
+      "file": "s.json.gz",
+      "surfaces": 82606,
+      "uncompressedBytes": 4947830
+    },
+    "t": {
+      "analyses": 68220,
+      "compressedBytes": 406700,
+      "featureCodes": 91148,
+      "file": "t.json.gz",
+      "surfaces": 58238,
+      "uncompressedBytes": 3490386
+    },
+    "u": {
+      "analyses": 6613,
+      "compressedBytes": 40403,
+      "featureCodes": 8761,
+      "file": "u.json.gz",
+      "surfaces": 5709,
+      "uncompressedBytes": 336491
+    },
+    "v": {
+      "analyses": 34289,
+      "compressedBytes": 194679,
+      "featureCodes": 47309,
+      "file": "v.json.gz",
+      "surfaces": 25041,
+      "uncompressedBytes": 1642593
+    },
+    "w": {
+      "analyses": 5097,
+      "compressedBytes": 29696,
+      "featureCodes": 6903,
+      "file": "w.json.gz",
+      "surfaces": 3672,
+      "uncompressedBytes": 240276
+    },
+    "x": {
+      "analyses": 986,
+      "compressedBytes": 6549,
+      "featureCodes": 1366,
+      "file": "x.json.gz",
+      "surfaces": 850,
+      "uncompressedBytes": 49232
+    },
+    "y": {
+      "analyses": 2554,
+      "compressedBytes": 15118,
+      "featureCodes": 3424,
+      "file": "y.json.gz",
+      "surfaces": 2031,
+      "uncompressedBytes": 116157
+    },
+    "z": {
+      "analyses": 6075,
+      "compressedBytes": 37317,
+      "featureCodes": 7996,
+      "file": "z.json.gz",
+      "surfaces": 5454,
+      "uncompressedBytes": 297905
+    }
+  },
+  "source": {
+    "dumpDate": "2026-12-01",
+    "extractedDate": "2026-12-18",
+    "license": "Wiktionary data: CC BY-SA 4.0 / GFDL; Wiktextract code: MIT",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "name": "Kaikki.org / Wiktextract — frwiktionary raw JSONL",
+    "pageUrl": "https://kaikki.org/frwiktionary/rawdata.html",
+    "rawGzipBytes": 755477046,
+    "rawGzipSha256": "ae220d95994abb63b7d74746af3cf17533c1286ddb8e51dc743b699b3bc66951",
+    "url": "https://kaikki.org/frwiktionary/raw-wiktextract-data.jsonl.gz",
+    "wikitextprocessorCommit": "76598f8b5db371f2b7c87d438dc20924c3118717",
+    "wiktextractCommit": "859b68591078534f3e7b198e80e770f53e023709",
+    "wiktionaryLicenseUrl": "https://fr.wiktionary.org/wiki/Wiktionnaire:Licence"
+  },
+  "sourceVersion": "kaikki-frwiktionary-2026-12-18",
+  "topAmbiguousExamples": [
+    [
+      "idjma",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "idjmaa",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "idjmaâ",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "idjmâ",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "idjmâa",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "ijma",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "ijmaa",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "ijmaâ",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "ijmâ",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "ijmâa",
+      [
+        "idjma",
+        "idjmaa",
+        "idjmaâ",
+        "idjmâ",
+        "idjmâa",
+        "ijma",
+        "ijmaa",
+        "ijmaâ",
+        "ijmâ",
+        "ijmâa"
+      ]
+    ],
+    [
+      "salaberrien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "salaberrienne",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "valcampiste",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "salaberrienne",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "campivalencien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "campivalensien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "campivalentien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "campivallencien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "campivallensien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "madelinien",
+      [
+        "capien",
+        "capon",
+        "cappon",
+        "capéen",
+        "capétien",
+        "carpon",
+        "madelinien",
+        "madelinienne",
+        "madelinois"
+      ]
+    ],
+    [
+      "valleycampien",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ],
+    [
+      "valleyfieldois",
+      [
+        "campivalencien",
+        "campivalensien",
+        "campivalentien",
+        "campivallencien",
+        "campivallensien",
+        "salaberrien",
+        "valcampiste",
+        "valleycampien",
+        "valleyfieldois"
+      ]
+    ]
+  ],
+  "totalAnalyses": 1672628,
+  "totalCompressedBytes": 9934661,
+  "totalFeatureCodes": 2254377,
+  "totalSurfaces": 1455423,
+  "totalUncompressedBytes": 88047472,
+  "version": "kaikki-frwiktionary-2026-12-18-forms-v1"
+}

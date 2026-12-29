@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "version": "tatoeba-en-11068x10-2026-12-26",
+  "language": "en",
+  "generatedAt": "2026-12-29T02:03:31+00:00",
+  "license": {
+    "tatoebaText": "CC BY 2.0 FR (some sentences also CC0); source/translation authors and URLs are included",
+    "tatoebaUrl": "https://tatoeba.org/en/downloads",
+    "tatoebaLicenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+    "wordSelection": "ECDICT (MIT) filtered word list; see public/wordlists/ATTRIBUTION.md"
+  },
+  "selection": {
+    "rule": "English ECDICT top 10,000 alpha-only headwords by frq plus all alpha-only gk/cet4/cet6/ky exam words; source ECDICT",
+    "targetWords": 11068,
+    "englishSource": "eng_sentences_detailed.tsv.bz2",
+    "translationSource": "cmn_sentences_detailed.tsv.bz2; existing links only, no API",
+    "maxExamplesPerWord": 10,
+    "ordering": "Chinese-translated candidates first (score +100), then tag/proofread/length and deterministic tie-break; fills remaining slots with valid candidates without Chinese when needed",
+    "wordFormMatching": "surface forms from public/forms/en, including base forms and ECDICT past/past-participle/plural/third-person/comparative/superlative forms",
+    "groupContaminationFilter": "not applied at build time; per-target pool; runtime filters group peers"
+  },
+  "source": {
+    "name": "Tatoeba official weekly export",
+    "retrievedDate": "2026-12-28",
+    "files": {
+      "eng_sentences_detailed.tsv.bz2": {
+        "bytes": 35065217,
+        "sha256": "5f86db739866d0b2950a3fe91bf8d1070843f5c1f9eaf8378eeb84c8877782f4"
+      },
+      "cmn_sentences_detailed.tsv.bz2": {
+        "bytes": 1732541,
+        "sha256": "75c63bf363f524c806fb4a62f25f7764fba047140cb52f8d4a54ed3443111ca3"
+      },
+      "links.tar.bz2": {
+        "bytes": 151397481,
+        "sha256": "da511513c95de6f2764e02c4d205df3ba7d233c85fca8bc38cb30aca2cc1e105"
+      },
+      "tags.tar.bz2": {
+        "bytes": 4924989,
+        "sha256": "3c5fce6c42b26272c64f462fe51940db89211d4dc1cfc5ee303e6e3f75f40829"
+      }
+    }
+  },
+  "stats": {
+    "targetWords": 11068,
+    "wordsWithAtLeastOneExample": 10911,
+    "wordsWithAtLeastOneExamplePct": 98.58,
+    "wordsWithTenExamples": 8245,
+    "wordsWithTenExamplesPct": 74.49,
+    "storedExamples": 95823,
+    "averageStoredExamplesPerWord": 8.658,
+    "averageStoredExamplesAmongCoveredWords": 8.782,
+    "availabilityBeforeCap": 6010821,
+    "averageCandidatesBeforeCapPerWord": 543.081,
+    "candidatesWithChineseBeforeCap": 170587,
+    "chineseExamples": 9387,
+    "chineseExamplePct": 9.8,
+    "wordsWithAtLeastOneChineseExample": 6025,
+    "englishEngCmnPairs": 78269,
+    "sourceCleanSentencesScanned": 731671,
+    "examplesDistribution": {
+      "0": 157,
+      "1": 221,
+      "2": 303,
+      "3": 339,
+      "4": 327,
+      "5": 310,
+      "6": 314,
+      "7": 299,
+      "8": 283,
+      "9": 270,
+      "10": 8245
+    },
+    "englishSentencesWithCmnLink": 72874
+  },
+  "shards": {
+    "a": {
+      "file": "a.json.gz",
+      "words": 750,
+      "examples": 6489,
+      "uncompressedBytes": 1467711,
+      "compressedBytes": 313664,
+      "sha256": "0bbe62e6ab83fe30454c274ba04f90e6dd88df6ec6dae414cbce0ab0f81c8a42"
+    },
+    "b": {
+      "file": "b.json.gz",
+      "words": 575,
+      "examples": 5082,
+      "uncompressedBytes": 1141679,
+      "compressedBytes": 244113,
+      "sha256": "55e431ca635cea1248cd3aea613ae1d82000d68ae28a752d01b9703cb2365caf"
+    },
+    "c": {
+      "file": "c.json.gz",
+      "words": 1101,
+      "examples": 9640,
+      "uncompressedBytes": 2166892,
+      "compressedBytes": 461986,
+      "sha256": "4c974bfd7d82a5ed4d2d5ffb45f812155009fe6af318c600e47f118a7a3d4c4a"
+    },
+    "d": {
+      "file": "d.json.gz",
+      "words": 680,
+      "examples": 5933,
+      "uncompressedBytes": 1332194,
+      "compressedBytes": 281960,
+      "sha256": "088eeede0e9df3ea147c71d20ef56dade9443e9dd465f96697af3a8e6c19f45c"
+    },
+    "e": {
+      "file": "e.json.gz",
+      "words": 513,
+      "examples": 4422,
+      "uncompressedBytes": 1012430,
+      "compressedBytes": 220716,
+      "sha256": "f9e0ac3af4cbac6d9d1bf73a21483e15700148016d566f4bcfade34c8d8ffb51"
+    },
+    "f": {
+      "file": "f.json.gz",
+      "words": 522,
+      "examples": 4625,
+      "uncompressedBytes": 1040438,
+      "compressedBytes": 220570,
+      "sha256": "67eee9aaef6dec8e0853a6755b2446f85f41273221bd228237ff72937e8a4d83"
+    },
+    "g": {
+      "file": "g.json.gz",
+      "words": 322,
+      "examples": 2816,
+      "uncompressedBytes": 626614,
+      "compressedBytes": 135567,
+      "sha256": "1054850023f1821ad6c619f765546a77911cdf20f6b021e64f4b4b3163a466a2"
+    },
+    "h": {
+      "file": "h.json.gz",
+      "words": 374,
+      "examples": 3325,
+      "uncompressedBytes": 750678,
+      "compressedBytes": 163027,
+      "sha256": "d9e06fdd63302e9569eea86208f7d712e1a3e93a92373bc84a978e681406d1a4"
+    },
+    "i": {
+      "file": "i.json.gz",
+      "words": 520,
+      "examples": 4362,
+      "uncompressedBytes": 985883,
+      "compressedBytes": 212018,
+      "sha256": "8de5edd86a75c233132d3d8b34cb8717d6f3a40e8a864b15fa5a735037d38b0c"
+    },
+    "j": {
+      "file": "j.json.gz",
+      "words": 78,
+      "examples": 693,
+      "uncompressedBytes": 155064,
+      "compressedBytes": 34024,
+      "sha256": "966789f403dec0bd149e36b1af5c6e8d66a72f70d633fd7c346d31ac7328e7a9"
+    },
+    "k": {
+      "file": "k.json.gz",
+      "words": 57,
+      "examples": 520,
+      "uncompressedBytes": 118476,
+      "compressedBytes": 26011,
+      "sha256": "573faabf6b1586106628e23cf17be11bf2e29a8ca21bc2cb9a8edad51313b498"
+    },
+    "l": {
+      "file": "l.json.gz",
+      "words": 337,
+      "examples": 2883,
+      "uncompressedBytes": 653462,
+      "compressedBytes": 142407,
+      "sha256": "46870b8cdc8be8bdc032097128d3567f074741224e5a4c1a0feb4aacbfe82a23"
+    },
+    "m": {
+      "file": "m.json.gz",
+      "words": 550,
+      "examples": 4815,
+      "uncompressedBytes": 1080016,
+      "compressedBytes": 234922,
+      "sha256": "d8e8fbcc540e7e594c08feb8ea9785594d5c31cb8cc5e7b8386fe2a4d632d1f6"
+    },
+    "n": {
+      "file": "n.json.gz",
+      "words": 221,
+      "examples": 1829,
+      "uncompressedBytes": 414442,
+      "compressedBytes": 90266,
+      "sha256": "4c76789277843f29fe58e0aadfec9abb4a14381c8f3f7ca887156b1184cc75fc"
+    },
+    "o": {
+      "file": "o.json.gz",
+      "words": 286,
+      "examples": 2421,
+      "uncompressedBytes": 549838,
+      "compressedBytes": 120415,
+      "sha256": "afd6be8d1a4850fe946478cdf2e344e3563c7901d6ab8ada54043bca54e4c8f4"
+    },
+    "p": {
+      "file": "p.json.gz",
+      "words": 897,
+      "examples": 7554,
+      "uncompressedBytes": 1708385,
+      "compressedBytes": 368515,
+      "sha256": "36b5a46fdcad8722b8f8fa8c68977662632e606219253a583560797249192901"
+    },
+    "q": {
+      "file": "q.json.gz",
+      "words": 46,
+      "examples": 377,
+      "uncompressedBytes": 84404,
+      "compressedBytes": 18750,
+      "sha256": "6ac4e0d50e7f93c8414afa7cdb52055bde9e4ae73ec6a3202ad91a99300e00ef"
+    },
+    "r": {
+      "file": "r.json.gz",
+      "words": 662,
+      "examples": 5560,
+      "uncompressedBytes": 1240942,
+      "compressedBytes": 265135,
+      "sha256": "a5da029ed8e3ca09f577f5ff9d4e00f4b6726cf09bed1879edc30f96c2dc0c40"
+    },
+    "s": {
+      "file": "s.json.gz",
+      "words": 1275,
+      "examples": 11157,
+      "uncompressedBytes": 2514047,
+      "compressedBytes": 535610,
+      "sha256": "7b6555990f1951ad7077676b6f816f3f1c0c737c0653efaca5230230165be7ce"
+    },
+    "t": {
+      "file": "t.json.gz",
+      "words": 565,
+      "examples": 4914,
+      "uncompressedBytes": 1118786,
+      "compressedBytes": 242668,
+      "sha256": "5267543c4c8fe10b9ff3e69e52dffb61da67fcfd29f638a5b2e0c02da38d728f"
+    },
+    "u": {
+      "file": "u.json.gz",
+      "words": 208,
+      "examples": 1789,
+      "uncompressedBytes": 400297,
+      "compressedBytes": 87013,
+      "sha256": "d407a6d1487ec27a045fc2ac20c6907e9465240699a3d1e0419f704df6f06014"
+    },
+    "v": {
+      "file": "v.json.gz",
+      "words": 189,
+      "examples": 1580,
+      "uncompressedBytes": 351183,
+      "compressedBytes": 77790,
+      "sha256": "130b3e28b4153826de47a44af74fc847bb00d0b7570e0cf1dbfb4ae044d9e5d4"
+    },
+    "w": {
+      "file": "w.json.gz",
+      "words": 290,
+      "examples": 2611,
+      "uncompressedBytes": 596227,
+      "compressedBytes": 128479,
+      "sha256": "75e2c3469658bc055ca60e62427b14d9f5797bf232a7af0aadf981896c408b59"
+    },
+    "x": {
+      "file": "x.json.gz",
+      "words": 1,
+      "examples": 1,
+      "uncompressedBytes": 319,
+      "compressedBytes": 251,
+      "sha256": "7bdae5543a30cc84ad6b9cb2fbb3d695e3d3af167f2b3eff23a115130f411f9c"
+    },
+    "y": {
+      "file": "y.json.gz",
+      "words": 35,
+      "examples": 324,
+      "uncompressedBytes": 75304,
+      "compressedBytes": 17477,
+      "sha256": "40a4060c55b5e24203bf2335c4e7ac715a06c182ace887c01af60621d8ff72cc"
+    },
+    "z": {
+      "file": "z.json.gz",
+      "words": 14,
+      "examples": 101,
+      "uncompressedBytes": 22055,
+      "compressedBytes": 5437,
+      "sha256": "73055c76ec1e1c5e2392e68c9236820cf28c4ccfaec5d0432d31a4c705f95b2b"
+    }
+  },
+  "sizes": {
+    "shardCompressedBytes": 4648791,
+    "shardUncompressedBytes": 21607766,
+    "shardFiles": 26
+  }
+}

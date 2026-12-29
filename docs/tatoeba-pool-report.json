@@ -1,0 +1,2319 @@
+{
+  "manifest": {
+    "schemaVersion": 1,
+    "version": "tatoeba-fr-10000x10-2026-12-26",
+    "language": "fr",
+    "generatedAt": "2026-12-29T00:48:08+00:00",
+    "license": {
+      "compiledDatabase": "CC BY-SA 4.0 (word selection/ranking derived from Lexique 4.15); Tatoeba sentence text/translations remain CC BY 2.0 FR",
+      "tatoebaText": "CC BY 2.0 FR (some sentences also CC0); per-sentence source author and URL are included",
+      "tatoebaUrl": "https://tatoeba.org/en/downloads",
+      "tatoebaLicenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "lexique": "Lexique 4.15, CC BY-SA 4.0; used only for lemma frequency ranking",
+      "lexiqueUrl": "http://www.lexique.org/"
+    },
+    "selection": {
+      "rule": "Top 10,000 single-token content lemmas by Lexique 4.15 12_FreqLemme; Kaikki primary POS in nom/verbe/adjectif; matching form-index POS entry; Lexique cgram includes NOM/VER/ADJ; length >= 2 letters.",
+      "targetWords": 10000,
+      "eligibleContentLemmas": 49175,
+      "cutoffLexiqueFreqLemme": 1.26,
+      "nextRank": {
+        "rank": 10001,
+        "lemma": "abstrait",
+        "freqLemme": 1.259
+      },
+      "posCounts": {
+        "verbe": 2191,
+        "nom": 5570,
+        "adjectif": 2239
+      },
+      "excludedScope": "Function-word lemmas whose primary POS is not noun/verb/adjective (articles, pronouns, prepositions, adverbs, etc.) are not in this 10,000-word content pool."
+    },
+    "sentenceSelection": {
+      "rule": "8–15 whitespace words; exactly one occurrence of the target lemma via public/forms/fr; a clean English translation is required; source/translation negative tags excluded; at most 10 per lemma; Chinese only when already in Tatoeba.",
+      "englishRequired": true,
+      "chinese": "existing Tatoeba cmn only; no API/machine translation",
+      "score": "prefer proofread tags (OK), non-quote/proverb sources, existing Chinese translation, List 907, sentence <=12 words; deterministic seeded tie-break; seed 20261228",
+      "maxExamplesPerWord": 10,
+      "groupContaminationFilter": "not applied globally; this is a per-lemma pool. A sentence can be a valid example for multiple target lemmas and contain other common words.",
+      "translationCountPerLanguage": "at most one best translation per language; English present, Chinese optional"
+    },
+    "source": {
+      "name": "Tatoeba official weekly export",
+      "retrievedDate": "2026-12-28",
+      "updateCadence": "weekly, Saturday 06:30 UTC (page description); export Last-Modified 2026-12-26",
+      "files": {
+        "fra_sentences_detailed.tsv.bz2": {
+          "bytes": 14993108,
+          "sha256": "7888d4195085d25702cd2a0124e614a25ea5d6f33d449fa28b3c765f27dc4fb3"
+        },
+        "eng_sentences_detailed.tsv.bz2": {
+          "bytes": 35065217,
+          "sha256": "5f86db739866d0b2950a3fe91bf8d1070843f5c1f9eaf8378eeb84c8877782f4"
+        },
+        "cmn_sentences_detailed.tsv.bz2": {
+          "bytes": 1732541,
+          "sha256": "75c63bf363f524c806fb4a62f25f7764fba047140cb52f8d4a54ed3443111ca3"
+        },
+        "links.tar.bz2": {
+          "bytes": 151397481,
+          "sha256": "da511513c95de6f2764e02c4d205df3ba7d233c85fca8bc38cb30aca2cc1e105"
+        },
+        "tags.tar.bz2": {
+          "bytes": 4924989,
+          "sha256": "3c5fce6c42b26272c64f462fe51940db89211d4dc1cfc5ee303e6e3f75f40829"
+        }
+      },
+      "lexiqueArchive": ".cache/Lexique415.zip",
+      "urlTemplate": "https://tatoeba.org/en/sentences/show/{id}"
+    },
+    "fields": {
+      "words": "object keyed by lemma",
+      "examples": "at most 10 per word; source {id,text,author,url,tags}; translations.eng and optional translations.cmn {id,text,author,url,tags}; author may be null when the export has no username",
+      "author": "Tatoeba display username from the detailed export; null for missing \\N",
+      "tags": "Tatoeba user tags; negative-tag filtering already applied; tags are sparse and not a proofreading guarantee"
+    },
+    "stats": {
+      "targetWords": 10000,
+      "wordsWithAtLeastOneExample": 8738,
+      "wordsWithAtLeastOneExamplePct": 87.38,
+      "wordsWithTenExamples": 4208,
+      "wordsWithTenExamplesPct": 42.08,
+      "storedExamples": 59095,
+      "averageStoredExamplesPerWord": 5.91,
+      "averageStoredExamplesAmongCoveredWords": 6.763,
+      "availabilityBeforeCapTotal": 759219,
+      "averageCandidatesBeforeCapPerWord": 75.922,
+      "examplesDistribution": {
+        "0": 1262,
+        "1": 1004,
+        "2": 781,
+        "3": 666,
+        "4": 521,
+        "5": 419,
+        "6": 380,
+        "7": 291,
+        "8": 257,
+        "9": 211,
+        "10": 4208
+      },
+      "englishExamples": 59095,
+      "chineseExamples": 6079,
+      "chineseExamplePct": 10.29,
+      "uniqueSentenceIds": 35960,
+      "eligibleContentLemmas": 49175,
+      "cutoffLexiqueFreqLemme": 1.26,
+      "nextLexiqueFreqLemme": 1.259,
+      "eligibleFrequencyMassPctCoveredByTop10000": 98.41,
+      "posCounts": {
+        "verbe": 2191,
+        "nom": 5570,
+        "adjectif": 2239
+      }
+    },
+    "coverage": {
+      "eval100": {
+        "words": 100,
+        "inPack": 99,
+        "inPackPct": 99.0,
+        "withAtLeastOneCandidate": 99,
+        "withAtLeastOneCandidatePct": 99.0,
+        "withStoredExample": 98,
+        "withStoredExamplePct": 98.0,
+        "details": [
+          {
+            "word": "accompagner",
+            "inPack": true,
+            "candidateCountBeforeCap": 58,
+            "storedExamples": 10
+          },
+          {
+            "word": "accord",
+            "inPack": true,
+            "candidateCountBeforeCap": 329,
+            "storedExamples": 10
+          },
+          {
+            "word": "affaire",
+            "inPack": true,
+            "candidateCountBeforeCap": 380,
+            "storedExamples": 10
+          },
+          {
+            "word": "aigu",
+            "inPack": true,
+            "candidateCountBeforeCap": 13,
+            "storedExamples": 10
+          },
+          {
+            "word": "asseoir",
+            "inPack": true,
+            "candidateCountBeforeCap": 342,
+            "storedExamples": 10
+          },
+          {
+            "word": "atomique",
+            "inPack": true,
+            "candidateCountBeforeCap": 16,
+            "storedExamples": 10
+          },
+          {
+            "word": "autre",
+            "inPack": true,
+            "candidateCountBeforeCap": 1847,
+            "storedExamples": 10
+          },
+          {
+            "word": "balader",
+            "inPack": true,
+            "candidateCountBeforeCap": 18,
+            "storedExamples": 10
+          },
+          {
+            "word": "bière",
+            "inPack": true,
+            "candidateCountBeforeCap": 168,
+            "storedExamples": 10
+          },
+          {
+            "word": "bloc",
+            "inPack": true,
+            "candidateCountBeforeCap": 9,
+            "storedExamples": 9
+          },
+          {
+            "word": "bébé",
+            "inPack": true,
+            "candidateCountBeforeCap": 182,
+            "storedExamples": 10
+          },
+          {
+            "word": "cible",
+            "inPack": true,
+            "candidateCountBeforeCap": 13,
+            "storedExamples": 10
+          },
+          {
+            "word": "classé",
+            "inPack": true,
+            "candidateCountBeforeCap": 11,
+            "storedExamples": 10
+          },
+          {
+            "word": "constant",
+            "inPack": true,
+            "candidateCountBeforeCap": 18,
+            "storedExamples": 10
+          },
+          {
+            "word": "continue",
+            "inPack": true,
+            "candidateCountBeforeCap": 69,
+            "storedExamples": 10
+          },
+          {
+            "word": "couler",
+            "inPack": true,
+            "candidateCountBeforeCap": 62,
+            "storedExamples": 10
+          },
+          {
+            "word": "couloir",
+            "inPack": true,
+            "candidateCountBeforeCap": 27,
+            "storedExamples": 10
+          },
+          {
+            "word": "craindre",
+            "inPack": true,
+            "candidateCountBeforeCap": 155,
+            "storedExamples": 10
+          },
+          {
+            "word": "dent",
+            "inPack": true,
+            "candidateCountBeforeCap": 145,
+            "storedExamples": 10
+          },
+          {
+            "word": "dessin",
+            "inPack": true,
+            "candidateCountBeforeCap": 34,
+            "storedExamples": 10
+          },
+          {
+            "word": "disponible",
+            "inPack": false,
+            "candidateCountBeforeCap": 47,
+            "storedExamples": 0
+          },
+          {
+            "word": "draguer",
+            "inPack": true,
+            "candidateCountBeforeCap": 5,
+            "storedExamples": 5
+          },
+          {
+            "word": "déclencher",
+            "inPack": true,
+            "candidateCountBeforeCap": 36,
+            "storedExamples": 10
+          },
+          {
+            "word": "dégueu",
+            "inPack": true,
+            "candidateCountBeforeCap": 0,
+            "storedExamples": 0
+          },
+          {
+            "word": "dérouler",
+            "inPack": true,
+            "candidateCountBeforeCap": 49,
+            "storedExamples": 10
+          },
+          {
+            "word": "détective",
+            "inPack": true,
+            "candidateCountBeforeCap": 18,
+            "storedExamples": 10
+          },
+          {
+            "word": "effacer",
+            "inPack": true,
+            "candidateCountBeforeCap": 14,
+            "storedExamples": 10
+          },
+          {
+            "word": "embarquer",
+            "inPack": true,
+            "candidateCountBeforeCap": 7,
+            "storedExamples": 7
+          },
+          {
+            "word": "empêcher",
+            "inPack": true,
+            "candidateCountBeforeCap": 200,
+            "storedExamples": 10
+          },
+          {
+            "word": "enfer",
+            "inPack": true,
+            "candidateCountBeforeCap": 29,
+            "storedExamples": 10
+          },
+          {
+            "word": "estimer",
+            "inPack": true,
+            "candidateCountBeforeCap": 43,
+            "storedExamples": 10
+          },
+          {
+            "word": "favori",
+            "inPack": true,
+            "candidateCountBeforeCap": 34,
+            "storedExamples": 10
+          },
+          {
+            "word": "femme",
+            "inPack": true,
+            "candidateCountBeforeCap": 1863,
+            "storedExamples": 10
+          },
+          {
+            "word": "feu",
+            "inPack": true,
+            "candidateCountBeforeCap": 352,
+            "storedExamples": 10
+          },
+          {
+            "word": "ficher",
+            "inPack": true,
+            "candidateCountBeforeCap": 117,
+            "storedExamples": 10
+          },
+          {
+            "word": "fin",
+            "inPack": true,
+            "candidateCountBeforeCap": 380,
+            "storedExamples": 10
+          },
+          {
+            "word": "foule",
+            "inPack": true,
+            "candidateCountBeforeCap": 68,
+            "storedExamples": 10
+          },
+          {
+            "word": "gai",
+            "inPack": true,
+            "candidateCountBeforeCap": 8,
+            "storedExamples": 8
+          },
+          {
+            "word": "griller",
+            "inPack": true,
+            "candidateCountBeforeCap": 32,
+            "storedExamples": 10
+          },
+          {
+            "word": "gêner",
+            "inPack": true,
+            "candidateCountBeforeCap": 34,
+            "storedExamples": 10
+          },
+          {
+            "word": "histoire",
+            "inPack": true,
+            "candidateCountBeforeCap": 364,
+            "storedExamples": 10
+          },
+          {
+            "word": "horreur",
+            "inPack": true,
+            "candidateCountBeforeCap": 28,
+            "storedExamples": 10
+          },
+          {
+            "word": "impressionner",
+            "inPack": true,
+            "candidateCountBeforeCap": 42,
+            "storedExamples": 10
+          },
+          {
+            "word": "incapable",
+            "inPack": true,
+            "candidateCountBeforeCap": 74,
+            "storedExamples": 10
+          },
+          {
+            "word": "inconnu",
+            "inPack": true,
+            "candidateCountBeforeCap": 40,
+            "storedExamples": 10
+          },
+          {
+            "word": "infirmier",
+            "inPack": true,
+            "candidateCountBeforeCap": 35,
+            "storedExamples": 10
+          },
+          {
+            "word": "injecter",
+            "inPack": true,
+            "candidateCountBeforeCap": 7,
+            "storedExamples": 7
+          },
+          {
+            "word": "inventer",
+            "inPack": true,
+            "candidateCountBeforeCap": 58,
+            "storedExamples": 10
+          },
+          {
+            "word": "maximal",
+            "inPack": true,
+            "candidateCountBeforeCap": 5,
+            "storedExamples": 5
+          },
+          {
+            "word": "même",
+            "inPack": true,
+            "candidateCountBeforeCap": 1817,
+            "storedExamples": 10
+          },
+          {
+            "word": "naze",
+            "inPack": true,
+            "candidateCountBeforeCap": 2,
+            "storedExamples": 2
+          },
+          {
+            "word": "numéro",
+            "inPack": true,
+            "candidateCountBeforeCap": 182,
+            "storedExamples": 10
+          },
+          {
+            "word": "obtenir",
+            "inPack": true,
+            "candidateCountBeforeCap": 253,
+            "storedExamples": 10
+          },
+          {
+            "word": "officier",
+            "inPack": true,
+            "candidateCountBeforeCap": 19,
+            "storedExamples": 10
+          },
+          {
+            "word": "offrir",
+            "inPack": true,
+            "candidateCountBeforeCap": 284,
+            "storedExamples": 10
+          },
+          {
+            "word": "opportunité",
+            "inPack": true,
+            "candidateCountBeforeCap": 31,
+            "storedExamples": 10
+          },
+          {
+            "word": "ordure",
+            "inPack": true,
+            "candidateCountBeforeCap": 15,
+            "storedExamples": 10
+          },
+          {
+            "word": "oreille",
+            "inPack": true,
+            "candidateCountBeforeCap": 116,
+            "storedExamples": 10
+          },
+          {
+            "word": "particulier",
+            "inPack": true,
+            "candidateCountBeforeCap": 78,
+            "storedExamples": 10
+          },
+          {
+            "word": "passage",
+            "inPack": true,
+            "candidateCountBeforeCap": 51,
+            "storedExamples": 10
+          },
+          {
+            "word": "patron",
+            "inPack": true,
+            "candidateCountBeforeCap": 141,
+            "storedExamples": 10
+          },
+          {
+            "word": "piger",
+            "inPack": true,
+            "candidateCountBeforeCap": 27,
+            "storedExamples": 10
+          },
+          {
+            "word": "plage",
+            "inPack": true,
+            "candidateCountBeforeCap": 198,
+            "storedExamples": 10
+          },
+          {
+            "word": "poids",
+            "inPack": true,
+            "candidateCountBeforeCap": 141,
+            "storedExamples": 10
+          },
+          {
+            "word": "poignarder",
+            "inPack": true,
+            "candidateCountBeforeCap": 11,
+            "storedExamples": 10
+          },
+          {
+            "word": "poil",
+            "inPack": true,
+            "candidateCountBeforeCap": 30,
+            "storedExamples": 10
+          },
+          {
+            "word": "pont",
+            "inPack": true,
+            "candidateCountBeforeCap": 127,
+            "storedExamples": 10
+          },
+          {
+            "word": "poster",
+            "inPack": true,
+            "candidateCountBeforeCap": 273,
+            "storedExamples": 10
+          },
+          {
+            "word": "pot",
+            "inPack": true,
+            "candidateCountBeforeCap": 50,
+            "storedExamples": 10
+          },
+          {
+            "word": "potentiel",
+            "inPack": true,
+            "candidateCountBeforeCap": 10,
+            "storedExamples": 10
+          },
+          {
+            "word": "pourvoir",
+            "inPack": true,
+            "candidateCountBeforeCap": 25,
+            "storedExamples": 10
+          },
+          {
+            "word": "prisonnier",
+            "inPack": true,
+            "candidateCountBeforeCap": 26,
+            "storedExamples": 10
+          },
+          {
+            "word": "professionnel",
+            "inPack": true,
+            "candidateCountBeforeCap": 39,
+            "storedExamples": 10
+          },
+          {
+            "word": "préserver",
+            "inPack": true,
+            "candidateCountBeforeCap": 19,
+            "storedExamples": 10
+          },
+          {
+            "word": "radio",
+            "inPack": true,
+            "candidateCountBeforeCap": 98,
+            "storedExamples": 10
+          },
+          {
+            "word": "ramasser",
+            "inPack": true,
+            "candidateCountBeforeCap": 33,
+            "storedExamples": 10
+          },
+          {
+            "word": "raté",
+            "inPack": true,
+            "candidateCountBeforeCap": 55,
+            "storedExamples": 10
+          },
+          {
+            "word": "redoutable",
+            "inPack": true,
+            "candidateCountBeforeCap": 3,
+            "storedExamples": 3
+          },
+          {
+            "word": "remplir",
+            "inPack": true,
+            "candidateCountBeforeCap": 94,
+            "storedExamples": 10
+          },
+          {
+            "word": "reposer",
+            "inPack": true,
+            "candidateCountBeforeCap": 99,
+            "storedExamples": 10
+          },
+          {
+            "word": "restant",
+            "inPack": true,
+            "candidateCountBeforeCap": 11,
+            "storedExamples": 10
+          },
+          {
+            "word": "riche",
+            "inPack": true,
+            "candidateCountBeforeCap": 246,
+            "storedExamples": 10
+          },
+          {
+            "word": "répandre",
+            "inPack": true,
+            "candidateCountBeforeCap": 48,
+            "storedExamples": 10
+          },
+          {
+            "word": "résoudre",
+            "inPack": true,
+            "candidateCountBeforeCap": 215,
+            "storedExamples": 10
+          },
+          {
+            "word": "révolutionnaire",
+            "inPack": true,
+            "candidateCountBeforeCap": 3,
+            "storedExamples": 3
+          },
+          {
+            "word": "sauvage",
+            "inPack": true,
+            "candidateCountBeforeCap": 44,
+            "storedExamples": 10
+          },
+          {
+            "word": "scientifique",
+            "inPack": true,
+            "candidateCountBeforeCap": 107,
+            "storedExamples": 10
+          },
+          {
+            "word": "souhaiter",
+            "inPack": true,
+            "candidateCountBeforeCap": 258,
+            "storedExamples": 10
+          },
+          {
+            "word": "spécifique",
+            "inPack": true,
+            "candidateCountBeforeCap": 8,
+            "storedExamples": 8
+          },
+          {
+            "word": "studio",
+            "inPack": true,
+            "candidateCountBeforeCap": 4,
+            "storedExamples": 4
+          },
+          {
+            "word": "suivant",
+            "inPack": true,
+            "candidateCountBeforeCap": 93,
+            "storedExamples": 10
+          },
+          {
+            "word": "tas",
+            "inPack": true,
+            "candidateCountBeforeCap": 39,
+            "storedExamples": 10
+          },
+          {
+            "word": "terme",
+            "inPack": true,
+            "candidateCountBeforeCap": 91,
+            "storedExamples": 10
+          },
+          {
+            "word": "vain",
+            "inPack": true,
+            "candidateCountBeforeCap": 51,
+            "storedExamples": 10
+          },
+          {
+            "word": "verser",
+            "inPack": true,
+            "candidateCountBeforeCap": 78,
+            "storedExamples": 10
+          },
+          {
+            "word": "version",
+            "inPack": true,
+            "candidateCountBeforeCap": 35,
+            "storedExamples": 10
+          },
+          {
+            "word": "viande",
+            "inPack": true,
+            "candidateCountBeforeCap": 142,
+            "storedExamples": 10
+          },
+          {
+            "word": "vitesse",
+            "inPack": true,
+            "candidateCountBeforeCap": 86,
+            "storedExamples": 10
+          },
+          {
+            "word": "volant",
+            "inPack": true,
+            "candidateCountBeforeCap": 32,
+            "storedExamples": 10
+          },
+          {
+            "word": "épouvantable",
+            "inPack": true,
+            "candidateCountBeforeCap": 8,
+            "storedExamples": 8
+          }
+        ]
+      },
+      "previousSampled32": {
+        "words": 32,
+        "inPack": 32,
+        "inPackPct": 100.0,
+        "withAtLeastOneCandidate": 32,
+        "withAtLeastOneCandidatePct": 100.0,
+        "withStoredExample": 32,
+        "withStoredExamplePct": 100.0,
+        "details": [
+          {
+            "word": "arbre",
+            "inPack": true,
+            "candidateCountBeforeCap": 308,
+            "storedExamples": 10
+          },
+          {
+            "word": "bonheur",
+            "inPack": true,
+            "candidateCountBeforeCap": 95,
+            "storedExamples": 10
+          },
+          {
+            "word": "bouton",
+            "inPack": true,
+            "candidateCountBeforeCap": 82,
+            "storedExamples": 10
+          },
+          {
+            "word": "café",
+            "inPack": true,
+            "candidateCountBeforeCap": 450,
+            "storedExamples": 10
+          },
+          {
+            "word": "clair",
+            "inPack": true,
+            "candidateCountBeforeCap": 126,
+            "storedExamples": 10
+          },
+          {
+            "word": "compte",
+            "inPack": true,
+            "candidateCountBeforeCap": 345,
+            "storedExamples": 10
+          },
+          {
+            "word": "connaître",
+            "inPack": true,
+            "candidateCountBeforeCap": 992,
+            "storedExamples": 10
+          },
+          {
+            "word": "curieux",
+            "inPack": true,
+            "candidateCountBeforeCap": 26,
+            "storedExamples": 10
+          },
+          {
+            "word": "drôle",
+            "inPack": true,
+            "candidateCountBeforeCap": 66,
+            "storedExamples": 10
+          },
+          {
+            "word": "fermer",
+            "inPack": true,
+            "candidateCountBeforeCap": 469,
+            "storedExamples": 10
+          },
+          {
+            "word": "habiter",
+            "inPack": true,
+            "candidateCountBeforeCap": 187,
+            "storedExamples": 10
+          },
+          {
+            "word": "jardin",
+            "inPack": true,
+            "candidateCountBeforeCap": 233,
+            "storedExamples": 10
+          },
+          {
+            "word": "laisser",
+            "inPack": true,
+            "candidateCountBeforeCap": 1176,
+            "storedExamples": 10
+          },
+          {
+            "word": "lent",
+            "inPack": true,
+            "candidateCountBeforeCap": 38,
+            "storedExamples": 10
+          },
+          {
+            "word": "lumière",
+            "inPack": true,
+            "candidateCountBeforeCap": 232,
+            "storedExamples": 10
+          },
+          {
+            "word": "neige",
+            "inPack": true,
+            "candidateCountBeforeCap": 226,
+            "storedExamples": 10
+          },
+          {
+            "word": "ordre",
+            "inPack": true,
+            "candidateCountBeforeCap": 103,
+            "storedExamples": 10
+          },
+          {
+            "word": "premier",
+            "inPack": true,
+            "candidateCountBeforeCap": 881,
+            "storedExamples": 10
+          },
+          {
+            "word": "propre",
+            "inPack": true,
+            "candidateCountBeforeCap": 342,
+            "storedExamples": 10
+          },
+          {
+            "word": "regarder",
+            "inPack": true,
+            "candidateCountBeforeCap": 853,
+            "storedExamples": 10
+          },
+          {
+            "word": "route",
+            "inPack": true,
+            "candidateCountBeforeCap": 276,
+            "storedExamples": 10
+          },
+          {
+            "word": "réussir",
+            "inPack": true,
+            "candidateCountBeforeCap": 326,
+            "storedExamples": 10
+          },
+          {
+            "word": "service",
+            "inPack": true,
+            "candidateCountBeforeCap": 123,
+            "storedExamples": 10
+          },
+          {
+            "word": "simple",
+            "inPack": true,
+            "candidateCountBeforeCap": 154,
+            "storedExamples": 10
+          },
+          {
+            "word": "soirée",
+            "inPack": true,
+            "candidateCountBeforeCap": 145,
+            "storedExamples": 10
+          },
+          {
+            "word": "souris",
+            "inPack": true,
+            "candidateCountBeforeCap": 75,
+            "storedExamples": 10
+          },
+          {
+            "word": "travailler",
+            "inPack": true,
+            "candidateCountBeforeCap": 801,
+            "storedExamples": 10
+          },
+          {
+            "word": "utile",
+            "inPack": true,
+            "candidateCountBeforeCap": 78,
+            "storedExamples": 10
+          },
+          {
+            "word": "venir",
+            "inPack": true,
+            "candidateCountBeforeCap": 2218,
+            "storedExamples": 10
+          },
+          {
+            "word": "village",
+            "inPack": true,
+            "candidateCountBeforeCap": 150,
+            "storedExamples": 10
+          },
+          {
+            "word": "voiture",
+            "inPack": true,
+            "candidateCountBeforeCap": 1225,
+            "storedExamples": 10
+          },
+          {
+            "word": "être",
+            "inPack": true,
+            "candidateCountBeforeCap": 45109,
+            "storedExamples": 10
+          }
+        ],
+        "wordsList": [
+          "arbre",
+          "bonheur",
+          "bouton",
+          "café",
+          "clair",
+          "compte",
+          "connaître",
+          "curieux",
+          "drôle",
+          "fermer",
+          "habiter",
+          "jardin",
+          "laisser",
+          "lent",
+          "lumière",
+          "neige",
+          "ordre",
+          "premier",
+          "propre",
+          "regarder",
+          "route",
+          "réussir",
+          "service",
+          "simple",
+          "soirée",
+          "souris",
+          "travailler",
+          "utile",
+          "venir",
+          "village",
+          "voiture",
+          "être"
+        ]
+      },
+      "focus8": {
+        "words": 8,
+        "inPack": 8,
+        "inPackPct": 100.0,
+        "withAtLeastOneCandidate": 8,
+        "withAtLeastOneCandidatePct": 100.0,
+        "withStoredExample": 8,
+        "withStoredExamplePct": 100.0,
+        "details": [
+          {
+            "word": "confiance",
+            "inPack": true,
+            "candidateCountBeforeCap": 265,
+            "storedExamples": 10
+          },
+          {
+            "word": "courage",
+            "inPack": true,
+            "candidateCountBeforeCap": 66,
+            "storedExamples": 10
+          },
+          {
+            "word": "dévouement",
+            "inPack": true,
+            "candidateCountBeforeCap": 1,
+            "storedExamples": 1
+          },
+          {
+            "word": "gentillesse",
+            "inPack": true,
+            "candidateCountBeforeCap": 37,
+            "storedExamples": 10
+          },
+          {
+            "word": "honnêteté",
+            "inPack": true,
+            "candidateCountBeforeCap": 23,
+            "storedExamples": 10
+          },
+          {
+            "word": "jalousie",
+            "inPack": true,
+            "candidateCountBeforeCap": 11,
+            "storedExamples": 10
+          },
+          {
+            "word": "patience",
+            "inPack": true,
+            "candidateCountBeforeCap": 49,
+            "storedExamples": 10
+          },
+          {
+            "word": "responsabilité",
+            "inPack": true,
+            "candidateCountBeforeCap": 65,
+            "storedExamples": 10
+          }
+        ],
+        "wordsList": [
+          "responsabilité",
+          "dévouement",
+          "patience",
+          "gentillesse",
+          "jalousie",
+          "honnêteté",
+          "confiance",
+          "courage"
+        ]
+      },
+      "previous32AndFocus8": {
+        "words": 40,
+        "inPack": 40,
+        "inPackPct": 100.0,
+        "withAtLeastOneCandidate": 40,
+        "withAtLeastOneCandidatePct": 100.0,
+        "withStoredExample": 40,
+        "withStoredExamplePct": 100.0,
+        "details": [
+          {
+            "word": "arbre",
+            "inPack": true,
+            "candidateCountBeforeCap": 308,
+            "storedExamples": 10
+          },
+          {
+            "word": "bonheur",
+            "inPack": true,
+            "candidateCountBeforeCap": 95,
+            "storedExamples": 10
+          },
+          {
+            "word": "bouton",
+            "inPack": true,
+            "candidateCountBeforeCap": 82,
+            "storedExamples": 10
+          },
+          {
+            "word": "café",
+            "inPack": true,
+            "candidateCountBeforeCap": 450,
+            "storedExamples": 10
+          },
+          {
+            "word": "clair",
+            "inPack": true,
+            "candidateCountBeforeCap": 126,
+            "storedExamples": 10
+          },
+          {
+            "word": "compte",
+            "inPack": true,
+            "candidateCountBeforeCap": 345,
+            "storedExamples": 10
+          },
+          {
+            "word": "confiance",
+            "inPack": true,
+            "candidateCountBeforeCap": 265,
+            "storedExamples": 10
+          },
+          {
+            "word": "connaître",
+            "inPack": true,
+            "candidateCountBeforeCap": 992,
+            "storedExamples": 10
+          },
+          {
+            "word": "courage",
+            "inPack": true,
+            "candidateCountBeforeCap": 66,
+            "storedExamples": 10
+          },
+          {
+            "word": "curieux",
+            "inPack": true,
+            "candidateCountBeforeCap": 26,
+            "storedExamples": 10
+          },
+          {
+            "word": "drôle",
+            "inPack": true,
+            "candidateCountBeforeCap": 66,
+            "storedExamples": 10
+          },
+          {
+            "word": "dévouement",
+            "inPack": true,
+            "candidateCountBeforeCap": 1,
+            "storedExamples": 1
+          },
+          {
+            "word": "fermer",
+            "inPack": true,
+            "candidateCountBeforeCap": 469,
+            "storedExamples": 10
+          },
+          {
+            "word": "gentillesse",
+            "inPack": true,
+            "candidateCountBeforeCap": 37,
+            "storedExamples": 10
+          },
+          {
+            "word": "habiter",
+            "inPack": true,
+            "candidateCountBeforeCap": 187,
+            "storedExamples": 10
+          },
+          {
+            "word": "honnêteté",
+            "inPack": true,
+            "candidateCountBeforeCap": 23,
+            "storedExamples": 10
+          },
+          {
+            "word": "jalousie",
+            "inPack": true,
+            "candidateCountBeforeCap": 11,
+            "storedExamples": 10
+          },
+          {
+            "word": "jardin",
+            "inPack": true,
+            "candidateCountBeforeCap": 233,
+            "storedExamples": 10
+          },
+          {
+            "word": "laisser",
+            "inPack": true,
+            "candidateCountBeforeCap": 1176,
+            "storedExamples": 10
+          },
+          {
+            "word": "lent",
+            "inPack": true,
+            "candidateCountBeforeCap": 38,
+            "storedExamples": 10
+          },
+          {
+            "word": "lumière",
+            "inPack": true,
+            "candidateCountBeforeCap": 232,
+            "storedExamples": 10
+          },
+          {
+            "word": "neige",
+            "inPack": true,
+            "candidateCountBeforeCap": 226,
+            "storedExamples": 10
+          },
+          {
+            "word": "ordre",
+            "inPack": true,
+            "candidateCountBeforeCap": 103,
+            "storedExamples": 10
+          },
+          {
+            "word": "patience",
+            "inPack": true,
+            "candidateCountBeforeCap": 49,
+            "storedExamples": 10
+          },
+          {
+            "word": "premier",
+            "inPack": true,
+            "candidateCountBeforeCap": 881,
+            "storedExamples": 10
+          },
+          {
+            "word": "propre",
+            "inPack": true,
+            "candidateCountBeforeCap": 342,
+            "storedExamples": 10
+          },
+          {
+            "word": "regarder",
+            "inPack": true,
+            "candidateCountBeforeCap": 853,
+            "storedExamples": 10
+          },
+          {
+            "word": "responsabilité",
+            "inPack": true,
+            "candidateCountBeforeCap": 65,
+            "storedExamples": 10
+          },
+          {
+            "word": "route",
+            "inPack": true,
+            "candidateCountBeforeCap": 276,
+            "storedExamples": 10
+          },
+          {
+            "word": "réussir",
+            "inPack": true,
+            "candidateCountBeforeCap": 326,
+            "storedExamples": 10
+          },
+          {
+            "word": "service",
+            "inPack": true,
+            "candidateCountBeforeCap": 123,
+            "storedExamples": 10
+          },
+          {
+            "word": "simple",
+            "inPack": true,
+            "candidateCountBeforeCap": 154,
+            "storedExamples": 10
+          },
+          {
+            "word": "soirée",
+            "inPack": true,
+            "candidateCountBeforeCap": 145,
+            "storedExamples": 10
+          },
+          {
+            "word": "souris",
+            "inPack": true,
+            "candidateCountBeforeCap": 75,
+            "storedExamples": 10
+          },
+          {
+            "word": "travailler",
+            "inPack": true,
+            "candidateCountBeforeCap": 801,
+            "storedExamples": 10
+          },
+          {
+            "word": "utile",
+            "inPack": true,
+            "candidateCountBeforeCap": 78,
+            "storedExamples": 10
+          },
+          {
+            "word": "venir",
+            "inPack": true,
+            "candidateCountBeforeCap": 2218,
+            "storedExamples": 10
+          },
+          {
+            "word": "village",
+            "inPack": true,
+            "candidateCountBeforeCap": 150,
+            "storedExamples": 10
+          },
+          {
+            "word": "voiture",
+            "inPack": true,
+            "candidateCountBeforeCap": 1225,
+            "storedExamples": 10
+          },
+          {
+            "word": "être",
+            "inPack": true,
+            "candidateCountBeforeCap": 45109,
+            "storedExamples": 10
+          }
+        ]
+      }
+    },
+    "shards": {
+      "a": {
+        "file": "a.json.gz",
+        "words": 772,
+        "examples": 4756,
+        "uncompressedBytes": 1903005,
+        "compressedBytes": 420738,
+        "sha256": "4bb237f562d8ca7c383bfc34ea207c304695f1fa17de73ca368e9cb61453a57f"
+      },
+      "b": {
+        "file": "b.json.gz",
+        "words": 513,
+        "examples": 2696,
+        "uncompressedBytes": 1058706,
+        "compressedBytes": 233078,
+        "sha256": "cc7d51d0d58625cf4780eb0374a1aedc3ca390fd0bb110e16d831939742a5172"
+      },
+      "c": {
+        "file": "c.json.gz",
+        "words": 1226,
+        "examples": 7496,
+        "uncompressedBytes": 2975600,
+        "compressedBytes": 653263,
+        "sha256": "8fff0558b7269e32b109d606d65bc7d2730821471ac6dd54bde14d477dfe6c85"
+      },
+      "d": {
+        "file": "d.json.gz",
+        "words": 702,
+        "examples": 3944,
+        "uncompressedBytes": 1582447,
+        "compressedBytes": 347860,
+        "sha256": "d8e368a1e2f63020ed321021d24adf6fa9a36ca593db276b8713a2f689fd1333"
+      },
+      "e": {
+        "file": "e.json.gz",
+        "words": 694,
+        "examples": 4495,
+        "uncompressedBytes": 1793538,
+        "compressedBytes": 398462,
+        "sha256": "7c9349d563c856905c90fc636e4ff62f7214a331c0359445881b74ca6e3c38dc"
+      },
+      "f": {
+        "file": "f.json.gz",
+        "words": 457,
+        "examples": 2734,
+        "uncompressedBytes": 1080769,
+        "compressedBytes": 236254,
+        "sha256": "815ed749dc3df1b3f898aa192a16dfd8e8f459b73a0fbdd9a543eb17fb8b537c"
+      },
+      "g": {
+        "file": "g.json.gz",
+        "words": 307,
+        "examples": 1645,
+        "uncompressedBytes": 650756,
+        "compressedBytes": 142685,
+        "sha256": "a348c24872513291b9eef2d0a8d5d3f71cfe05f1187d0d624efb3ac5dc1965c3"
+      },
+      "h": {
+        "file": "h.json.gz",
+        "words": 206,
+        "examples": 1110,
+        "uncompressedBytes": 442658,
+        "compressedBytes": 97479,
+        "sha256": "ec6491688c90d8582398f621968bbd3e4f805440bc73ae8543ab2e8fa5c39468"
+      },
+      "i": {
+        "file": "i.json.gz",
+        "words": 480,
+        "examples": 2537,
+        "uncompressedBytes": 1026776,
+        "compressedBytes": 227071,
+        "sha256": "0c6a1207bf7e0beeb896b727b39b4e764514c131ec74be4e9dbe6aa2f39013a8"
+      },
+      "j": {
+        "file": "j.json.gz",
+        "words": 92,
+        "examples": 645,
+        "uncompressedBytes": 256750,
+        "compressedBytes": 57123,
+        "sha256": "25c6cf551b844551e44e1d96432a5367439b99599d8189fcdef2095cbd713818"
+      },
+      "k": {
+        "file": "k.json.gz",
+        "words": 24,
+        "examples": 72,
+        "uncompressedBytes": 28731,
+        "compressedBytes": 7205,
+        "sha256": "abdc2b0b1bf9f62e3079ded200ddc428ecea6e37fd750279da4c934ec89c49a2"
+      },
+      "l": {
+        "file": "l.json.gz",
+        "words": 243,
+        "examples": 1438,
+        "uncompressedBytes": 567874,
+        "compressedBytes": 124629,
+        "sha256": "8544baeedf6124f04ff86ca772aec40f22dbf96f7e3561bd0a99de5134959f3d"
+      },
+      "m": {
+        "file": "m.json.gz",
+        "words": 600,
+        "examples": 3513,
+        "uncompressedBytes": 1401537,
+        "compressedBytes": 311940,
+        "sha256": "9be3732f9d5828f43495c0e40aed022d2e03d5ba1bc1db1868675334673ca8a5"
+      },
+      "n": {
+        "file": "n.json.gz",
+        "words": 157,
+        "examples": 966,
+        "uncompressedBytes": 382144,
+        "compressedBytes": 83945,
+        "sha256": "f9776b535db0dbaa87bc1a812a6bc515f5e54bea8ac49ecf705bd565dbb7e922"
+      },
+      "o": {
+        "file": "o.json.gz",
+        "words": 178,
+        "examples": 1149,
+        "uncompressedBytes": 460399,
+        "compressedBytes": 103105,
+        "sha256": "da78aa8d95d247f3dbac4a3f689ebcc6e023a5657dfa5530e6971222d7ab5787"
+      },
+      "p": {
+        "file": "p.json.gz",
+        "words": 974,
+        "examples": 6099,
+        "uncompressedBytes": 2435723,
+        "compressedBytes": 532235,
+        "sha256": "e09be400eb3d0499a63f288c7cc4b02153b2f38cd9993fbbfcebba1dc95fe3b8"
+      },
+      "q": {
+        "file": "q.json.gz",
+        "words": 35,
+        "examples": 252,
+        "uncompressedBytes": 101205,
+        "compressedBytes": 21976,
+        "sha256": "559fcba317e4cef5299fa563a6df6e08435b31b451fbdb78c8c29815174c8796"
+      },
+      "r": {
+        "file": "r.json.gz",
+        "words": 759,
+        "examples": 4365,
+        "uncompressedBytes": 1726773,
+        "compressedBytes": 376922,
+        "sha256": "2b12943473543b464bacf29a979e20355cc02a6bfc5f1a63c13fd8e7085dd8f3"
+      },
+      "s": {
+        "file": "s.json.gz",
+        "words": 721,
+        "examples": 4163,
+        "uncompressedBytes": 1662935,
+        "compressedBytes": 367334,
+        "sha256": "4d8243c340305e98d66d47bfd3821349ef012cc38be6d3c906361edfc7a20d1e"
+      },
+      "t": {
+        "file": "t.json.gz",
+        "words": 510,
+        "examples": 2882,
+        "uncompressedBytes": 1140428,
+        "compressedBytes": 248603,
+        "sha256": "ae908aed92f469ab1cbc8c3adbe29f21a84e01f6c7a21cbdeb383822c2994a10"
+      },
+      "u": {
+        "file": "u.json.gz",
+        "words": 38,
+        "examples": 268,
+        "uncompressedBytes": 112493,
+        "compressedBytes": 25612,
+        "sha256": "b3979d9a163c5d6f3087c6059edd9b918a3a3d439171d20a46d9e4c0f049d372"
+      },
+      "v": {
+        "file": "v.json.gz",
+        "words": 282,
+        "examples": 1763,
+        "uncompressedBytes": 702113,
+        "compressedBytes": 155237,
+        "sha256": "b6f8235ead33b9e4834e5a3b893f7c24663631fdb1aca274d555a3314307cf6e"
+      },
+      "w": {
+        "file": "w.json.gz",
+        "words": 7,
+        "examples": 16,
+        "uncompressedBytes": 6685,
+        "compressedBytes": 1966,
+        "sha256": "830bb5ea2f31feb250766270923eed29e0fadb3ffd43736ea5e51a9df89d7eff"
+      },
+      "y": {
+        "file": "y.json.gz",
+        "words": 11,
+        "examples": 46,
+        "uncompressedBytes": 17589,
+        "compressedBytes": 4511,
+        "sha256": "b351e201f044f5a0e8bf136d716bb82b111c32c60997bdb66c2a6753984f4440"
+      },
+      "z": {
+        "file": "z.json.gz",
+        "words": 12,
+        "examples": 45,
+        "uncompressedBytes": 17778,
+        "compressedBytes": 4453,
+        "sha256": "cb7e133bfe187794131bfd489110c465ea7a1c6f0884d93db2272036f34ba03c"
+      }
+    },
+    "sizes": {
+      "shardCompressedBytes": 5183686,
+      "shardUncompressedBytes": 23535412,
+      "shardFiles": 25
+    }
+  },
+  "eval100": {
+    "metadata": {
+      "kind": "provided-original-or-supplied",
+      "path": "lfm-original-100-words.txt",
+      "words": 100
+    },
+    "coverage": {
+      "words": 100,
+      "inPack": 99,
+      "inPackPct": 99.0,
+      "withAtLeastOneCandidate": 99,
+      "withAtLeastOneCandidatePct": 99.0,
+      "withStoredExample": 98,
+      "withStoredExamplePct": 98.0,
+      "details": [
+        {
+          "word": "accompagner",
+          "inPack": true,
+          "candidateCountBeforeCap": 58,
+          "storedExamples": 10
+        },
+        {
+          "word": "accord",
+          "inPack": true,
+          "candidateCountBeforeCap": 329,
+          "storedExamples": 10
+        },
+        {
+          "word": "affaire",
+          "inPack": true,
+          "candidateCountBeforeCap": 380,
+          "storedExamples": 10
+        },
+        {
+          "word": "aigu",
+          "inPack": true,
+          "candidateCountBeforeCap": 13,
+          "storedExamples": 10
+        },
+        {
+          "word": "asseoir",
+          "inPack": true,
+          "candidateCountBeforeCap": 342,
+          "storedExamples": 10
+        },
+        {
+          "word": "atomique",
+          "inPack": true,
+          "candidateCountBeforeCap": 16,
+          "storedExamples": 10
+        },
+        {
+          "word": "autre",
+          "inPack": true,
+          "candidateCountBeforeCap": 1847,
+          "storedExamples": 10
+        },
+        {
+          "word": "balader",
+          "inPack": true,
+          "candidateCountBeforeCap": 18,
+          "storedExamples": 10
+        },
+        {
+          "word": "bière",
+          "inPack": true,
+          "candidateCountBeforeCap": 168,
+          "storedExamples": 10
+        },
+        {
+          "word": "bloc",
+          "inPack": true,
+          "candidateCountBeforeCap": 9,
+          "storedExamples": 9
+        },
+        {
+          "word": "bébé",
+          "inPack": true,
+          "candidateCountBeforeCap": 182,
+          "storedExamples": 10
+        },
+        {
+          "word": "cible",
+          "inPack": true,
+          "candidateCountBeforeCap": 13,
+          "storedExamples": 10
+        },
+        {
+          "word": "classé",
+          "inPack": true,
+          "candidateCountBeforeCap": 11,
+          "storedExamples": 10
+        },
+        {
+          "word": "constant",
+          "inPack": true,
+          "candidateCountBeforeCap": 18,
+          "storedExamples": 10
+        },
+        {
+          "word": "continue",
+          "inPack": true,
+          "candidateCountBeforeCap": 69,
+          "storedExamples": 10
+        },
+        {
+          "word": "couler",
+          "inPack": true,
+          "candidateCountBeforeCap": 62,
+          "storedExamples": 10
+        },
+        {
+          "word": "couloir",
+          "inPack": true,
+          "candidateCountBeforeCap": 27,
+          "storedExamples": 10
+        },
+        {
+          "word": "craindre",
+          "inPack": true,
+          "candidateCountBeforeCap": 155,
+          "storedExamples": 10
+        },
+        {
+          "word": "dent",
+          "inPack": true,
+          "candidateCountBeforeCap": 145,
+          "storedExamples": 10
+        },
+        {
+          "word": "dessin",
+          "inPack": true,
+          "candidateCountBeforeCap": 34,
+          "storedExamples": 10
+        },
+        {
+          "word": "disponible",
+          "inPack": false,
+          "candidateCountBeforeCap": 47,
+          "storedExamples": 0
+        },
+        {
+          "word": "draguer",
+          "inPack": true,
+          "candidateCountBeforeCap": 5,
+          "storedExamples": 5
+        },
+        {
+          "word": "déclencher",
+          "inPack": true,
+          "candidateCountBeforeCap": 36,
+          "storedExamples": 10
+        },
+        {
+          "word": "dégueu",
+          "inPack": true,
+          "candidateCountBeforeCap": 0,
+          "storedExamples": 0
+        },
+        {
+          "word": "dérouler",
+          "inPack": true,
+          "candidateCountBeforeCap": 49,
+          "storedExamples": 10
+        },
+        {
+          "word": "détective",
+          "inPack": true,
+          "candidateCountBeforeCap": 18,
+          "storedExamples": 10
+        },
+        {
+          "word": "effacer",
+          "inPack": true,
+          "candidateCountBeforeCap": 14,
+          "storedExamples": 10
+        },
+        {
+          "word": "embarquer",
+          "inPack": true,
+          "candidateCountBeforeCap": 7,
+          "storedExamples": 7
+        },
+        {
+          "word": "empêcher",
+          "inPack": true,
+          "candidateCountBeforeCap": 200,
+          "storedExamples": 10
+        },
+        {
+          "word": "enfer",
+          "inPack": true,
+          "candidateCountBeforeCap": 29,
+          "storedExamples": 10
+        },
+        {
+          "word": "estimer",
+          "inPack": true,
+          "candidateCountBeforeCap": 43,
+          "storedExamples": 10
+        },
+        {
+          "word": "favori",
+          "inPack": true,
+          "candidateCountBeforeCap": 34,
+          "storedExamples": 10
+        },
+        {
+          "word": "femme",
+          "inPack": true,
+          "candidateCountBeforeCap": 1863,
+          "storedExamples": 10
+        },
+        {
+          "word": "feu",
+          "inPack": true,
+          "candidateCountBeforeCap": 352,
+          "storedExamples": 10
+        },
+        {
+          "word": "ficher",
+          "inPack": true,
+          "candidateCountBeforeCap": 117,
+          "storedExamples": 10
+        },
+        {
+          "word": "fin",
+          "inPack": true,
+          "candidateCountBeforeCap": 380,
+          "storedExamples": 10
+        },
+        {
+          "word": "foule",
+          "inPack": true,
+          "candidateCountBeforeCap": 68,
+          "storedExamples": 10
+        },
+        {
+          "word": "gai",
+          "inPack": true,
+          "candidateCountBeforeCap": 8,
+          "storedExamples": 8
+        },
+        {
+          "word": "griller",
+          "inPack": true,
+          "candidateCountBeforeCap": 32,
+          "storedExamples": 10
+        },
+        {
+          "word": "gêner",
+          "inPack": true,
+          "candidateCountBeforeCap": 34,
+          "storedExamples": 10
+        },
+        {
+          "word": "histoire",
+          "inPack": true,
+          "candidateCountBeforeCap": 364,
+          "storedExamples": 10
+        },
+        {
+          "word": "horreur",
+          "inPack": true,
+          "candidateCountBeforeCap": 28,
+          "storedExamples": 10
+        },
+        {
+          "word": "impressionner",
+          "inPack": true,
+          "candidateCountBeforeCap": 42,
+          "storedExamples": 10
+        },
+        {
+          "word": "incapable",
+          "inPack": true,
+          "candidateCountBeforeCap": 74,
+          "storedExamples": 10
+        },
+        {
+          "word": "inconnu",
+          "inPack": true,
+          "candidateCountBeforeCap": 40,
+          "storedExamples": 10
+        },
+        {
+          "word": "infirmier",
+          "inPack": true,
+          "candidateCountBeforeCap": 35,
+          "storedExamples": 10
+        },
+        {
+          "word": "injecter",
+          "inPack": true,
+          "candidateCountBeforeCap": 7,
+          "storedExamples": 7
+        },
+        {
+          "word": "inventer",
+          "inPack": true,
+          "candidateCountBeforeCap": 58,
+          "storedExamples": 10
+        },
+        {
+          "word": "maximal",
+          "inPack": true,
+          "candidateCountBeforeCap": 5,
+          "storedExamples": 5
+        },
+        {
+          "word": "même",
+          "inPack": true,
+          "candidateCountBeforeCap": 1817,
+          "storedExamples": 10
+        },
+        {
+          "word": "naze",
+          "inPack": true,
+          "candidateCountBeforeCap": 2,
+          "storedExamples": 2
+        },
+        {
+          "word": "numéro",
+          "inPack": true,
+          "candidateCountBeforeCap": 182,
+          "storedExamples": 10
+        },
+        {
+          "word": "obtenir",
+          "inPack": true,
+          "candidateCountBeforeCap": 253,
+          "storedExamples": 10
+        },
+        {
+          "word": "officier",
+          "inPack": true,
+          "candidateCountBeforeCap": 19,
+          "storedExamples": 10
+        },
+        {
+          "word": "offrir",
+          "inPack": true,
+          "candidateCountBeforeCap": 284,
+          "storedExamples": 10
+        },
+        {
+          "word": "opportunité",
+          "inPack": true,
+          "candidateCountBeforeCap": 31,
+          "storedExamples": 10
+        },
+        {
+          "word": "ordure",
+          "inPack": true,
+          "candidateCountBeforeCap": 15,
+          "storedExamples": 10
+        },
+        {
+          "word": "oreille",
+          "inPack": true,
+          "candidateCountBeforeCap": 116,
+          "storedExamples": 10
+        },
+        {
+          "word": "particulier",
+          "inPack": true,
+          "candidateCountBeforeCap": 78,
+          "storedExamples": 10
+        },
+        {
+          "word": "passage",
+          "inPack": true,
+          "candidateCountBeforeCap": 51,
+          "storedExamples": 10
+        },
+        {
+          "word": "patron",
+          "inPack": true,
+          "candidateCountBeforeCap": 141,
+          "storedExamples": 10
+        },
+        {
+          "word": "piger",
+          "inPack": true,
+          "candidateCountBeforeCap": 27,
+          "storedExamples": 10
+        },
+        {
+          "word": "plage",
+          "inPack": true,
+          "candidateCountBeforeCap": 198,
+          "storedExamples": 10
+        },
+        {
+          "word": "poids",
+          "inPack": true,
+          "candidateCountBeforeCap": 141,
+          "storedExamples": 10
+        },
+        {
+          "word": "poignarder",
+          "inPack": true,
+          "candidateCountBeforeCap": 11,
+          "storedExamples": 10
+        },
+        {
+          "word": "poil",
+          "inPack": true,
+          "candidateCountBeforeCap": 30,
+          "storedExamples": 10
+        },
+        {
+          "word": "pont",
+          "inPack": true,
+          "candidateCountBeforeCap": 127,
+          "storedExamples": 10
+        },
+        {
+          "word": "poster",
+          "inPack": true,
+          "candidateCountBeforeCap": 273,
+          "storedExamples": 10
+        },
+        {
+          "word": "pot",
+          "inPack": true,
+          "candidateCountBeforeCap": 50,
+          "storedExamples": 10
+        },
+        {
+          "word": "potentiel",
+          "inPack": true,
+          "candidateCountBeforeCap": 10,
+          "storedExamples": 10
+        },
+        {
+          "word": "pourvoir",
+          "inPack": true,
+          "candidateCountBeforeCap": 25,
+          "storedExamples": 10
+        },
+        {
+          "word": "prisonnier",
+          "inPack": true,
+          "candidateCountBeforeCap": 26,
+          "storedExamples": 10
+        },
+        {
+          "word": "professionnel",
+          "inPack": true,
+          "candidateCountBeforeCap": 39,
+          "storedExamples": 10
+        },
+        {
+          "word": "préserver",
+          "inPack": true,
+          "candidateCountBeforeCap": 19,
+          "storedExamples": 10
+        },
+        {
+          "word": "radio",
+          "inPack": true,
+          "candidateCountBeforeCap": 98,
+          "storedExamples": 10
+        },
+        {
+          "word": "ramasser",
+          "inPack": true,
+          "candidateCountBeforeCap": 33,
+          "storedExamples": 10
+        },
+        {
+          "word": "raté",
+          "inPack": true,
+          "candidateCountBeforeCap": 55,
+          "storedExamples": 10
+        },
+        {
+          "word": "redoutable",
+          "inPack": true,
+          "candidateCountBeforeCap": 3,
+          "storedExamples": 3
+        },
+        {
+          "word": "remplir",
+          "inPack": true,
+          "candidateCountBeforeCap": 94,
+          "storedExamples": 10
+        },
+        {
+          "word": "reposer",
+          "inPack": true,
+          "candidateCountBeforeCap": 99,
+          "storedExamples": 10
+        },
+        {
+          "word": "restant",
+          "inPack": true,
+          "candidateCountBeforeCap": 11,
+          "storedExamples": 10
+        },
+        {
+          "word": "riche",
+          "inPack": true,
+          "candidateCountBeforeCap": 246,
+          "storedExamples": 10
+        },
+        {
+          "word": "répandre",
+          "inPack": true,
+          "candidateCountBeforeCap": 48,
+          "storedExamples": 10
+        },
+        {
+          "word": "résoudre",
+          "inPack": true,
+          "candidateCountBeforeCap": 215,
+          "storedExamples": 10
+        },
+        {
+          "word": "révolutionnaire",
+          "inPack": true,
+          "candidateCountBeforeCap": 3,
+          "storedExamples": 3
+        },
+        {
+          "word": "sauvage",
+          "inPack": true,
+          "candidateCountBeforeCap": 44,
+          "storedExamples": 10
+        },
+        {
+          "word": "scientifique",
+          "inPack": true,
+          "candidateCountBeforeCap": 107,
+          "storedExamples": 10
+        },
+        {
+          "word": "souhaiter",
+          "inPack": true,
+          "candidateCountBeforeCap": 258,
+          "storedExamples": 10
+        },
+        {
+          "word": "spécifique",
+          "inPack": true,
+          "candidateCountBeforeCap": 8,
+          "storedExamples": 8
+        },
+        {
+          "word": "studio",
+          "inPack": true,
+          "candidateCountBeforeCap": 4,
+          "storedExamples": 4
+        },
+        {
+          "word": "suivant",
+          "inPack": true,
+          "candidateCountBeforeCap": 93,
+          "storedExamples": 10
+        },
+        {
+          "word": "tas",
+          "inPack": true,
+          "candidateCountBeforeCap": 39,
+          "storedExamples": 10
+        },
+        {
+          "word": "terme",
+          "inPack": true,
+          "candidateCountBeforeCap": 91,
+          "storedExamples": 10
+        },
+        {
+          "word": "vain",
+          "inPack": true,
+          "candidateCountBeforeCap": 51,
+          "storedExamples": 10
+        },
+        {
+          "word": "verser",
+          "inPack": true,
+          "candidateCountBeforeCap": 78,
+          "storedExamples": 10
+        },
+        {
+          "word": "version",
+          "inPack": true,
+          "candidateCountBeforeCap": 35,
+          "storedExamples": 10
+        },
+        {
+          "word": "viande",
+          "inPack": true,
+          "candidateCountBeforeCap": 142,
+          "storedExamples": 10
+        },
+        {
+          "word": "vitesse",
+          "inPack": true,
+          "candidateCountBeforeCap": 86,
+          "storedExamples": 10
+        },
+        {
+          "word": "volant",
+          "inPack": true,
+          "candidateCountBeforeCap": 32,
+          "storedExamples": 10
+        },
+        {
+          "word": "épouvantable",
+          "inPack": true,
+          "candidateCountBeforeCap": 8,
+          "storedExamples": 8
+        }
+      ]
+    }
+  },
+  "shards": {
+    "a": {
+      "file": "a.json.gz",
+      "words": 772,
+      "examples": 4756,
+      "uncompressedBytes": 1903005,
+      "compressedBytes": 420738,
+      "sha256": "4bb237f562d8ca7c383bfc34ea207c304695f1fa17de73ca368e9cb61453a57f"
+    },
+    "b": {
+      "file": "b.json.gz",
+      "words": 513,
+      "examples": 2696,
+      "uncompressedBytes": 1058706,
+      "compressedBytes": 233078,
+      "sha256": "cc7d51d0d58625cf4780eb0374a1aedc3ca390fd0bb110e16d831939742a5172"
+    },
+    "c": {
+      "file": "c.json.gz",
+      "words": 1226,
+      "examples": 7496,
+      "uncompressedBytes": 2975600,
+      "compressedBytes": 653263,
+      "sha256": "8fff0558b7269e32b109d606d65bc7d2730821471ac6dd54bde14d477dfe6c85"
+    },
+    "d": {
+      "file": "d.json.gz",
+      "words": 702,
+      "examples": 3944,
+      "uncompressedBytes": 1582447,
+      "compressedBytes": 347860,
+      "sha256": "d8e368a1e2f63020ed321021d24adf6fa9a36ca593db276b8713a2f689fd1333"
+    },
+    "e": {
+      "file": "e.json.gz",
+      "words": 694,
+      "examples": 4495,
+      "uncompressedBytes": 1793538,
+      "compressedBytes": 398462,
+      "sha256": "7c9349d563c856905c90fc636e4ff62f7214a331c0359445881b74ca6e3c38dc"
+    },
+    "f": {
+      "file": "f.json.gz",
+      "words": 457,
+      "examples": 2734,
+      "uncompressedBytes": 1080769,
+      "compressedBytes": 236254,
+      "sha256": "815ed749dc3df1b3f898aa192a16dfd8e8f459b73a0fbdd9a543eb17fb8b537c"
+    },
+    "g": {
+      "file": "g.json.gz",
+      "words": 307,
+      "examples": 1645,
+      "uncompressedBytes": 650756,
+      "compressedBytes": 142685,
+      "sha256": "a348c24872513291b9eef2d0a8d5d3f71cfe05f1187d0d624efb3ac5dc1965c3"
+    },
+    "h": {
+      "file": "h.json.gz",
+      "words": 206,
+      "examples": 1110,
+      "uncompressedBytes": 442658,
+      "compressedBytes": 97479,
+      "sha256": "ec6491688c90d8582398f621968bbd3e4f805440bc73ae8543ab2e8fa5c39468"
+    },
+    "i": {
+      "file": "i.json.gz",
+      "words": 480,
+      "examples": 2537,
+      "uncompressedBytes": 1026776,
+      "compressedBytes": 227071,
+      "sha256": "0c6a1207bf7e0beeb896b727b39b4e764514c131ec74be4e9dbe6aa2f39013a8"
+    },
+    "j": {
+      "file": "j.json.gz",
+      "words": 92,
+      "examples": 645,
+      "uncompressedBytes": 256750,
+      "compressedBytes": 57123,
+      "sha256": "25c6cf551b844551e44e1d96432a5367439b99599d8189fcdef2095cbd713818"
+    },
+    "k": {
+      "file": "k.json.gz",
+      "words": 24,
+      "examples": 72,
+      "uncompressedBytes": 28731,
+      "compressedBytes": 7205,
+      "sha256": "abdc2b0b1bf9f62e3079ded200ddc428ecea6e37fd750279da4c934ec89c49a2"
+    },
+    "l": {
+      "file": "l.json.gz",
+      "words": 243,
+      "examples": 1438,
+      "uncompressedBytes": 567874,
+      "compressedBytes": 124629,
+      "sha256": "8544baeedf6124f04ff86ca772aec40f22dbf96f7e3561bd0a99de5134959f3d"
+    },
+    "m": {
+      "file": "m.json.gz",
+      "words": 600,
+      "examples": 3513,
+      "uncompressedBytes": 1401537,
+      "compressedBytes": 311940,
+      "sha256": "9be3732f9d5828f43495c0e40aed022d2e03d5ba1bc1db1868675334673ca8a5"
+    },
+    "n": {
+      "file": "n.json.gz",
+      "words": 157,
+      "examples": 966,
+      "uncompressedBytes": 382144,
+      "compressedBytes": 83945,
+      "sha256": "f9776b535db0dbaa87bc1a812a6bc515f5e54bea8ac49ecf705bd565dbb7e922"
+    },
+    "o": {
+      "file": "o.json.gz",
+      "words": 178,
+      "examples": 1149,
+      "uncompressedBytes": 460399,
+      "compressedBytes": 103105,
+      "sha256": "da78aa8d95d247f3dbac4a3f689ebcc6e023a5657dfa5530e6971222d7ab5787"
+    },
+    "p": {
+      "file": "p.json.gz",
+      "words": 974,
+      "examples": 6099,
+      "uncompressedBytes": 2435723,
+      "compressedBytes": 532235,
+      "sha256": "e09be400eb3d0499a63f288c7cc4b02153b2f38cd9993fbbfcebba1dc95fe3b8"
+    },
+    "q": {
+      "file": "q.json.gz",
+      "words": 35,
+      "examples": 252,
+      "uncompressedBytes": 101205,
+      "compressedBytes": 21976,
+      "sha256": "559fcba317e4cef5299fa563a6df6e08435b31b451fbdb78c8c29815174c8796"
+    },
+    "r": {
+      "file": "r.json.gz",
+      "words": 759,
+      "examples": 4365,
+      "uncompressedBytes": 1726773,
+      "compressedBytes": 376922,
+      "sha256": "2b12943473543b464bacf29a979e20355cc02a6bfc5f1a63c13fd8e7085dd8f3"
+    },
+    "s": {
+      "file": "s.json.gz",
+      "words": 721,
+      "examples": 4163,
+      "uncompressedBytes": 1662935,
+      "compressedBytes": 367334,
+      "sha256": "4d8243c340305e98d66d47bfd3821349ef012cc38be6d3c906361edfc7a20d1e"
+    },
+    "t": {
+      "file": "t.json.gz",
+      "words": 510,
+      "examples": 2882,
+      "uncompressedBytes": 1140428,
+      "compressedBytes": 248603,
+      "sha256": "ae908aed92f469ab1cbc8c3adbe29f21a84e01f6c7a21cbdeb383822c2994a10"
+    },
+    "u": {
+      "file": "u.json.gz",
+      "words": 38,
+      "examples": 268,
+      "uncompressedBytes": 112493,
+      "compressedBytes": 25612,
+      "sha256": "b3979d9a163c5d6f3087c6059edd9b918a3a3d439171d20a46d9e4c0f049d372"
+    },
+    "v": {
+      "file": "v.json.gz",
+      "words": 282,
+      "examples": 1763,
+      "uncompressedBytes": 702113,
+      "compressedBytes": 155237,
+      "sha256": "b6f8235ead33b9e4834e5a3b893f7c24663631fdb1aca274d555a3314307cf6e"
+    },
+    "w": {
+      "file": "w.json.gz",
+      "words": 7,
+      "examples": 16,
+      "uncompressedBytes": 6685,
+      "compressedBytes": 1966,
+      "sha256": "830bb5ea2f31feb250766270923eed29e0fadb3ffd43736ea5e51a9df89d7eff"
+    },
+    "y": {
+      "file": "y.json.gz",
+      "words": 11,
+      "examples": 46,
+      "uncompressedBytes": 17589,
+      "compressedBytes": 4511,
+      "sha256": "b351e201f044f5a0e8bf136d716bb82b111c32c60997bdb66c2a6753984f4440"
+    },
+    "z": {
+      "file": "z.json.gz",
+      "words": 12,
+      "examples": 45,
+      "uncompressedBytes": 17778,
+      "compressedBytes": 4453,
+      "sha256": "cb7e133bfe187794131bfd489110c465ea7a1c6f0884d93db2272036f34ba03c"
+    }
+  },
+  "published": {
+    "manifestBytes": 41074,
+    "attributionBytes": 2016,
+    "totalBytes": 5226776
+  },
+  "generatedAt": "2026-12-29T00:48:08+00:00",
+  "durationSeconds": 44.7
+}

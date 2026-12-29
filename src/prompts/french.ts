@@ -1,45 +1,32 @@
-export function frenchPrompt(word: string, simple: boolean, target: string): string {
-    if (simple) return `You teach French vocabulary. Target word: "${word}".
-Write ONE short, natural French sentence with "${word}" exactly once.
-Keep "${word}" exactly as written. Never conjugate it or replace it with a synonym.
+export function frenchPrompt(word: string, simple: boolean, target: string, definition = ""): string {
+    const userMeaning = definition.trim()
+        ? `\nUser-supplied meaning for this target (use this sense; do not rewrite, expand or quote it as an answer): ${JSON.stringify(definition)}\n`
+        : ""
+    if (simple) return `You teach French vocabulary. Target lemma: "${word}".${userMeaning}
+Write ONE short, natural French sentence using exactly ONE form of this French word lemma: either "${word}" itself, or one correctly inflected/agreed form of it (for example a conjugated verb, or a feminine/plural noun or adjective).
+Do not use two different forms of the same lemma. Keep the chosen form exactly as written and never replace it with a synonym.
 Use 8 to 15 words, A2-B1 grammar and everyday vocabulary.
-Give a clear clue to the meaning through a concrete action or contrast.
-For an infinitive, use "je vais", "nous devons" or "il faut" before "${word}".
+Show the meaning through a concrete, observable action or behavior, not through an abstract definition.
 Translate the entire sentence into ${target}.
-The French sentence must contain the exact word "${word}".
 Return only valid JSON: {"sentence":"French sentence","translation":"${target === "English" ? "English translation" : "简体中文翻译"}"}.
 /no_think`
     return `
 You are an experienced French teacher creating
 vocabulary exercises for B1-B2 university students.
 
-Target word: "${word}"
+Target lemma: "${word}"
+${userMeaning}
 
 Write ONE natural French sentence.
 
-STRICT REQUIREMENTS:
-- The sentence MUST contain "${word}" exactly once.
-- Preserve the EXACT spelling of the target word.
-- NEVER conjugate the target verb.
-- NEVER change gender or number of the target word.
-- If the target is an infinitive, keep it infinitive.
-- Use grammatical structures that allow infinitives,
-  such as "pour", "il faut", "devoir", "pouvoir",
-  "vouloir", or "afin de".
-
-Example for "réussir":
-
-WRONG:
-"Il a réussi son examen."
-
-CORRECT:
-"Pour réussir son examen, il doit réviser
-régulièrement et faire beaucoup d'exercices."
-
-Additional requirements:
+REQUIREMENTS:
+- Use exactly ONE form of the target lemma: either "${word}" itself or one correctly inflected/agreed form of it (for example a conjugated verb, or a feminine/plural noun or adjective).
+- Do not repeat the lemma under another form.
+- Keep the chosen form exactly as written; never replace it with a synonym.
+- A verb may be conjugated naturally in a simple tense; a noun or adjective may agree in gender and number when the sentence requires it.
+- Show the meaning through a concrete, observable action or behavior rather than an abstract definition.
 - Write between 12 and 22 words.
 - Provide meaningful contextual clues.
-- Avoid vague or generic sentences.
 - Respect French grammar and elision.
 - Translate the entire sentence into natural ${target}.
 - Return only valid JSON.
@@ -50,9 +37,7 @@ Output format:
     "translation": "Natural ${target} translation"
 }
 
-Before responding, verify that "${word}"
-appears exactly once without modification.
-
+Before responding, verify that exactly one form of the target lemma appears, and that it is used correctly.
 Generate a sentence for "${word}".
 
 /no_think

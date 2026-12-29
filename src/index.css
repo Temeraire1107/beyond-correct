@@ -79,3 +79,13 @@ h1{font-size:24px;max-width:76%}.metrics{grid-template-columns:1fr 1fr}.row{flex
 .cache-info summary{color:var(--accent);font-size:14px;cursor:pointer;padding:7px 0}
 .cache-info details small{margin-bottom:6px}
 .cache-info button.link{color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.definition{background:var(--tint);border-radius:9px;padding:8px 11px;color:var(--ink)}
+.example-credit{font-size:12px;line-height:1.6}
+.example-credit a{color:var(--accent)}
+.exam-banks{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0 6px;color:var(--muted);font-size:13px}
+.exam-banks .bank-chip{background:var(--tint);border-radius:8px;padding:5px 9px;margin:0}
+.exam-save{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0;padding:12px;background:var(--tint);border-radius:12px;font-size:14px}
+.exam-save>div{flex:1;min-width:145px}
+.exam-save small{display:block;margin-top:4px}
+.exam-save button{width:auto;margin:0;padding:8px 10px;font-size:14px}
+header strong small{font-weight:400;font-size:11px;color:var(--muted)}

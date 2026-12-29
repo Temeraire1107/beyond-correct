@@ -1,0 +1,574 @@
+{
+  "status": "completed",
+  "startedAt": "2026-12-28T20:23:20.484Z",
+  "completedAt": "2026-12-28T20:24:10.311Z",
+  "environment": {
+    "runtime": "Node v26.15.1",
+    "platform": "win32",
+    "architecture": "x64",
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct-ONNX",
+    "dtype": "q4",
+    "device": "cpu",
+    "note": "This is a CPU q4 substitute validation, NOT the browser WebGPU q4f16 lfm-test.html run. Sampling is stochastic; results are not bit-reproducible."
+  },
+  "modelLoadMs": 17325,
+  "maxRetries": 5,
+  "sampling": {
+    "do_sample": true,
+    "temperature": [
+      0.55,
+      0.55,
+      0.55,
+      0.75,
+      0.75,
+      0.75
+    ],
+    "top_p": 0.9,
+    "top_k": 40,
+    "max_new_tokens": 56
+  },
+  "strategy": "Optional dictionary expressions: collocations are hints only; other verbs may be conjugated. Hard gate: exact target token once; 8–15 whitespace words; one complete sentence; basic French clue list; no common English leakage.",
+  "validationGate": "Target token exactly once; 8–15 whitespace words; one sentence with final punctuation; basic French clue list; no common English leakage. Dictionary expressions are NOT required and are not checked. This gate does NOT prove grammar or semantic quality.",
+  "wordSets": {
+    "benchmarkEight": [
+      "responsabilité",
+      "dévouement",
+      "patience",
+      "gentillesse",
+      "jalousie",
+      "honnêteté",
+      "confiance",
+      "courage"
+    ],
+    "seededSampleSubset": [
+      "jardin",
+      "neige",
+      "réussir",
+      "habiter",
+      "propre",
+      "clair",
+      "être",
+      "café"
+    ]
+  },
+  "results": [
+    {
+      "word": "responsabilité",
+      "category": "nom féminin",
+      "glossShown": null,
+      "expressionsShown": [
+        "responsabilité sociale",
+        "degré de responsabilité",
+        "responsabilité morale"
+      ],
+      "prompt": "Mot : responsabilité\nCatégorie : nom féminin\nExpressions utiles (facultatif) : responsabilité sociale ; degré de responsabilité ; responsabilité morale\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « responsabilité », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 2318,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2318,
+          "raw": "La responsabilité pesait sur ses épaules lors du service communautaire.",
+          "sentence": "La responsabilité pesait sur ses épaules lors du service communautaire.",
+          "blankSentence": "La _____ pesait sur ses épaules lors du service communautaire.",
+          "words": 10,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "dévouement",
+      "category": "nom masculin",
+      "glossShown": "Fait de s’investir pleinement dans une action, souvent au profit des autres.",
+      "expressionsShown": [],
+      "prompt": "Mot : dévouement\nCatégorie : nom masculin\nSens : Fait de s’investir pleinement dans une action, souvent au profit des autres.\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « dévouement », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1424,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1424,
+          "raw": "Le bénévole démontra son dévouement en organisant des événements bénévoles pour la communauté.",
+          "sentence": "Le bénévole démontra son dévouement en organisant des événements bénévoles pour la communauté.",
+          "blankSentence": "Le bénévole démontra son _____ en organisant des événements bénévoles pour la communauté.",
+          "words": 13,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "patience",
+      "category": "nom féminin",
+      "glossShown": null,
+      "expressionsShown": [
+        "prendre patience",
+        "prendre son mal en patience",
+        "jeu de patience"
+      ],
+      "prompt": "Mot : patience\nCatégorie : nom féminin\nExpressions utiles (facultatif) : prendre patience ; prendre son mal en patience ; jeu de patience\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « patience », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1176,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1176,
+          "raw": "La patience fut nécessaire pour résoudre cette énigme.",
+          "sentence": "La patience fut nécessaire pour résoudre cette énigme.",
+          "blankSentence": "La _____ fut nécessaire pour résoudre cette énigme.",
+          "words": 8,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "gentillesse",
+      "category": "nom féminin",
+      "glossShown": "Agrément accompagné de délicatesse.",
+      "expressionsShown": [],
+      "prompt": "Mot : gentillesse\nCatégorie : nom féminin\nSens : Agrément accompagné de délicatesse.\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « gentillesse », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1206,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1206,
+          "raw": "Dans un petit café, la gentillesse accompagnait chaque mot échangé.",
+          "sentence": "Dans un petit café, la gentillesse accompagnait chaque mot échangé.",
+          "blankSentence": "Dans un petit café, la _____ accompagnait chaque mot échangé.",
+          "words": 10,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "jalousie",
+      "category": "nom féminin",
+      "glossShown": null,
+      "expressionsShown": [
+        "vert de jalousie",
+        "délire de jalousie"
+      ],
+      "prompt": "Mot : jalousie\nCatégorie : nom féminin\nExpressions utiles (facultatif) : vert de jalousie ; délire de jalousie\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « jalousie », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1429,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1429,
+          "raw": "La jalousie s’exprime quand on sent perdre sa place dans un groupe.",
+          "sentence": "La jalousie s’exprime quand on sent perdre sa place dans un groupe.",
+          "blankSentence": "La _____ s’exprime quand on sent perdre sa place dans un groupe.",
+          "words": 12,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "honnêteté",
+      "category": "nom féminin",
+      "glossShown": "État moral constitué par l’instinct ou l’habitude de la vertu, de la probité.",
+      "expressionsShown": [
+        "honnêteté intellectuelle"
+      ],
+      "prompt": "Mot : honnêteté\nCatégorie : nom féminin\nSens : État moral constitué par l’instinct ou l’habitude de la vertu, de la probité.\nExpressions utiles (facultatif) : honnêteté intellectuelle\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « honnêteté », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1523,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1523,
+          "raw": "Dans le bureau, le collègue incarne l'honnêteté avec son travail rigoureux.",
+          "sentence": "Dans le bureau, le collègue incarne l'honnêteté avec son travail rigoureux.",
+          "blankSentence": "Dans le bureau, le collègue incarne l'_____ avec son travail rigoureux.",
+          "words": 11,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "confiance",
+      "category": "nom féminin",
+      "glossShown": "Sentiment de sécurité vis-à-vis de quelqu’un ou quelque chose.",
+      "expressionsShown": [
+        "faire confiance",
+        "homme de confiance",
+        "question de confiance"
+      ],
+      "prompt": "Mot : confiance\nCatégorie : nom féminin\nSens : Sentiment de sécurité vis-à-vis de quelqu’un ou quelque chose.\nExpressions utiles (facultatif) : faire confiance ; homme de confiance ; question de confiance\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « confiance », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1589,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1589,
+          "raw": "Dans un moment de doute, le sentiment de confiance s’affermit en lui.",
+          "sentence": "Dans un moment de doute, le sentiment de confiance s’affermit en lui.",
+          "blankSentence": "Dans un moment de doute, le sentiment de _____ s’affermit en lui.",
+          "words": 12,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "courage",
+      "category": "nom masculin",
+      "glossShown": null,
+      "expressionsShown": [
+        "bon courage",
+        "prendre courage",
+        "trouver le courage"
+      ],
+      "prompt": "Mot : courage\nCatégorie : nom masculin\nExpressions utiles (facultatif) : bon courage ; prendre courage ; trouver le courage\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « courage », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1417,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1417,
+          "raw": "Le courage guidait le jeune dans le passage inquiétant.",
+          "sentence": "Le courage guidait le jeune dans le passage inquiétant.",
+          "blankSentence": "Le _____ guidait le jeune dans le passage inquiétant.",
+          "words": 9,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "jardin",
+      "category": "nom masculin",
+      "glossShown": null,
+      "expressionsShown": [
+        "jardin d’enfants",
+        "donner le jardin",
+        "côté jardin"
+      ],
+      "prompt": "Mot : jardin\nCatégorie : nom masculin\nExpressions utiles (facultatif) : jardin d’enfants ; donner le jardin ; côté jardin\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « jardin », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1680,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1680,
+          "raw": "Le jardin est le lieu où l'on cultive les fleurs et les légumes.",
+          "sentence": "Le jardin est le lieu où l'on cultive les fleurs et les légumes.",
+          "blankSentence": "Le _____ est le lieu où l'on cultive les fleurs et les légumes.",
+          "words": 13,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "neige",
+      "category": "nom féminin",
+      "glossShown": null,
+      "expressionsShown": [
+        "bonne femme de neige",
+        "ligne de neige",
+        "classe de neige"
+      ],
+      "prompt": "Mot : neige\nCatégorie : nom féminin\nExpressions utiles (facultatif) : bonne femme de neige ; ligne de neige ; classe de neige\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « neige », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1770,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1770,
+          "raw": "La neige couvrait le sentier, rendant la randonnée difficile.",
+          "sentence": "La neige couvrait le sentier, rendant la randonnée difficile.",
+          "blankSentence": "La _____ couvrait le sentier, rendant la randonnée difficile.",
+          "words": 9,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "réussir",
+      "category": "verbe transitif et intransitif",
+      "glossShown": "Avoir une bonne ou une mauvaise issue.",
+      "expressionsShown": [],
+      "prompt": "Mot : réussir\nCatégorie : verbe transitif et intransitif\nSens : Avoir une bonne ou une mauvaise issue.\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « réussir », sans le modifier.\nEmploie le verbe cible à l’infinitif, sans le conjuguer, dans une phrase complète avec un sujet et un verbe conjugué.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 2618,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1170,
+          "raw": "Elle sait réussir chaque défi qu’elle affronte.",
+          "sentence": "Elle sait réussir chaque défi qu’elle affronte.",
+          "blankSentence": "Elle sait _____ chaque défi qu’elle affronte.",
+          "words": 7,
+          "reasons": [
+            "longueur_7"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 1448,
+          "raw": "Réussir à gérer les tâches quotidiennes demande beaucoup de persévérance.",
+          "sentence": "Réussir à gérer les tâches quotidiennes demande beaucoup de persévérance.",
+          "blankSentence": "_____ à gérer les tâches quotidiennes demande beaucoup de persévérance.",
+          "words": 10,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 1,
+      "firstPass": false,
+      "finalPass": true
+    },
+    {
+      "word": "habiter",
+      "category": "verbe transitif et intransitif",
+      "glossShown": "Faire sa demeure, son séjour quelque part ; y vivre d’habitude.",
+      "expressionsShown": [],
+      "prompt": "Mot : habiter\nCatégorie : verbe transitif et intransitif\nSens : Faire sa demeure, son séjour quelque part ; y vivre d’habitude.\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « habiter », sans le modifier.\nEmploie le verbe cible à l’infinitif, sans le conjuguer, dans une phrase complète avec un sujet et un verbe conjugué.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 7618,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1134,
+          "raw": "Je m’habite confortablement dans mon appartement quotidien.",
+          "sentence": "Je m’habite confortablement dans mon appartement quotidien.",
+          "blankSentence": "Je m’habite confortablement dans mon appartement quotidien.",
+          "words": 7,
+          "reasons": [
+            "cible_0_fois",
+            "longueur_7"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 1125,
+          "raw": "Elle habite souvent près d’un parc près de son travail.",
+          "sentence": "Elle habite souvent près d’un parc près de son travail.",
+          "blankSentence": "Elle habite souvent près d’un parc près de son travail.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 1265,
+          "raw": "Elle habite souvent près d’un parc pour vivre tranquillement.",
+          "sentence": "Elle habite souvent près d’un parc pour vivre tranquillement.",
+          "blankSentence": "Elle habite souvent près d’un parc pour vivre tranquillement.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 1296,
+          "raw": "Elle habite régulièrement près de la mer pour vivre son enfance.",
+          "sentence": "Elle habite régulièrement près de la mer pour vivre son enfance.",
+          "blankSentence": "Elle habite régulièrement près de la mer pour vivre son enfance.",
+          "words": 11,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 1276,
+          "raw": "Je m'habite dans un petit appartement près du parc.",
+          "sentence": "Je m'habite dans un petit appartement près du parc.",
+          "blankSentence": "Je m'habite dans un petit appartement près du parc.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 1522,
+          "raw": "Je m’habite souvent dans ce petit appartement.",
+          "sentence": "Je m’habite souvent dans ce petit appartement.",
+          "blankSentence": "Je m’habite souvent dans ce petit appartement.",
+          "words": 7,
+          "reasons": [
+            "cible_0_fois",
+            "longueur_7"
+          ],
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false
+    },
+    {
+      "word": "propre",
+      "category": "adjectif",
+      "glossShown": "Qui est particulier à une personne ou à une chose (exclusivement ou non).",
+      "expressionsShown": [],
+      "prompt": "Mot : propre\nCatégorie : adjectif\nSens : Qui est particulier à une personne ou à une chose (exclusivement ou non).\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « propre », sans le modifier.\nEmploie le mot cible comme un adjectif se rapportant clairement à un nom.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 962,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 962,
+          "raw": "Une personne très propre a toujours soigné son espace.",
+          "sentence": "Une personne très propre a toujours soigné son espace.",
+          "blankSentence": "Une personne très _____ a toujours soigné son espace.",
+          "words": 9,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "clair",
+      "category": "adjectif",
+      "glossShown": "Qui a l’éclat du jour, de la lumière.",
+      "expressionsShown": [],
+      "prompt": "Mot : clair\nCatégorie : adjectif\nSens : Qui a l’éclat du jour, de la lumière.\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « clair », sans le modifier.\nEmploie le mot cible comme un adjectif se rapportant clairement à un nom.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 2468,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1020,
+          "raw": "La lumière claire illumine la pièce sans un doute.",
+          "sentence": "La lumière claire illumine la pièce sans un doute.",
+          "blankSentence": "La lumière claire illumine la pièce sans un doute.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 1448,
+          "raw": "Un client souri, son sourire est clair, montrant sa confiance dans l’entreprise.",
+          "sentence": "Un client souri, son sourire est clair, montrant sa confiance dans l’entreprise.",
+          "blankSentence": "Un client souri, son sourire est _____, montrant sa confiance dans l’entreprise.",
+          "words": 12,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 1,
+      "firstPass": false,
+      "finalPass": true
+    },
+    {
+      "word": "être",
+      "category": "verbe intransitif",
+      "glossShown": "Définir un état, une caractéristique du sujet.",
+      "expressionsShown": [],
+      "prompt": "Mot : être\nCatégorie : verbe intransitif\nSens : Définir un état, une caractéristique du sujet.\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « être », sans le modifier.\nEmploie le verbe cible à l’infinitif, sans le conjuguer, dans une phrase complète avec un sujet et un verbe conjugué.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1254,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1254,
+          "raw": "Être tranquille, je me sens à moi-même dans cette situation.",
+          "sentence": "Être tranquille, je me sens à moi-même dans cette situation.",
+          "blankSentence": "_____ tranquille, je me sens à moi-même dans cette situation.",
+          "words": 10,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    },
+    {
+      "word": "café",
+      "category": "nom masculin",
+      "glossShown": "Graines de caféier, ou poudre formée de ces grains torréfiés et moulus.",
+      "expressionsShown": [
+        "garçon de café",
+        "service à café",
+        "café fort"
+      ],
+      "prompt": "Mot : café\nCatégorie : nom masculin\nSens : Graines de caféier, ou poudre formée de ces grains torréfiés et moulus.\nExpressions utiles (facultatif) : garçon de café ; service à café ; café fort\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot « café », sans le modifier.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec ») ; ces petits mots ne modifient pas le mot cible.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; ne change jamais le mot cible.\nDécris une situation concrète de la vie quotidienne.\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 1449,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1449,
+          "raw": "Le café était servi dans une petite terrasse du matin.",
+          "sentence": "Le café était servi dans une petite terrasse du matin.",
+          "blankSentence": "Le _____ était servi dans une petite terrasse du matin.",
+          "words": 10,
+          "reasons": [],
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true
+    }
+  ],
+  "summary": {
+    "words": 16,
+    "firstPass": 13,
+    "firstPassPct": 81.25,
+    "finalPass": 15,
+    "finalPassPct": 93.75,
+    "passedAfterRetry": 2,
+    "totalAttempts": 23,
+    "firstPassBySet": {
+      "benchmarkEight": {
+        "passed": 8,
+        "total": 8
+      },
+      "seededSampleSubset": {
+        "passed": 5,
+        "total": 8
+      }
+    },
+    "finalPassBySet": {
+      "benchmarkEight": {
+        "passed": 8,
+        "total": 8
+      },
+      "seededSampleSubset": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  }
+}

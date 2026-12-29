@@ -1,0 +1,1300 @@
+{
+  "generatedAt": "2026-12-28T20:00:27.445Z",
+  "note": "Dictionary/coverage and local file-backed lookup timing only. No model was run by this script; generation pass rates and grammar/semantic quality are not claimed here.",
+  "sampling": {
+    "seed": 20261228,
+    "method": "Mulberry32 seeded Fisher-Yates shuffle of a curated common-word pool, 8 words per category; fixed eight user words are reported separately.",
+    "pools": {
+      "noms": [
+        "maison",
+        "école",
+        "enfant",
+        "voiture",
+        "jardin",
+        "musique",
+        "boulanger",
+        "fenêtre",
+        "fromage",
+        "oiseau",
+        "médecin",
+        "bonheur",
+        "rivière",
+        "cadeau",
+        "voyage",
+        "cuisine",
+        "montagne",
+        "chien",
+        "chat",
+        "table",
+        "chaise",
+        "pain",
+        "eau",
+        "ville",
+        "village",
+        "matin",
+        "soirée",
+        "famille",
+        "ami",
+        "soleil",
+        "pluie",
+        "neige",
+        "route",
+        "pont",
+        "arbre",
+        "fleur",
+        "couleur",
+        "silence"
+      ],
+      "verbes": [
+        "manger",
+        "courir",
+        "écrire",
+        "comprendre",
+        "choisir",
+        "réussir",
+        "devenir",
+        "prendre",
+        "laisser",
+        "ouvrir",
+        "fermer",
+        "parler",
+        "regarder",
+        "écouter",
+        "travailler",
+        "habiter",
+        "voyager",
+        "acheter",
+        "donner",
+        "trouver",
+        "aimer",
+        "finir",
+        "partir",
+        "venir",
+        "voir",
+        "dire",
+        "faire",
+        "boire",
+        "dormir",
+        "lire",
+        "tenir",
+        "mettre",
+        "connaître",
+        "vivre",
+        "croire",
+        "attendre"
+      ],
+      "adjectifs": [
+        "heureux",
+        "petit",
+        "rapide",
+        "difficile",
+        "ancien",
+        "rouge",
+        "gentil",
+        "calme",
+        "nouveau",
+        "content",
+        "triste",
+        "grand",
+        "beau",
+        "jeune",
+        "vieux",
+        "facile",
+        "lent",
+        "fort",
+        "faible",
+        "propre",
+        "chaud",
+        "froid",
+        "clair",
+        "sombre",
+        "pauvre",
+        "riche",
+        "simple",
+        "utile",
+        "important",
+        "possible",
+        "premier",
+        "dernier",
+        "bon",
+        "mauvais",
+        "joli",
+        "drôle",
+        "sérieux",
+        "curieux"
+      ],
+      "polysemiques": [
+        "livre",
+        "tour",
+        "souris",
+        "feuille",
+        "glace",
+        "banque",
+        "voler",
+        "lumière",
+        "temps",
+        "pièce",
+        "café",
+        "langue",
+        "carte",
+        "note",
+        "avocat",
+        "pouvoir",
+        "devoir",
+        "être",
+        "avoir",
+        "faire",
+        "compte",
+        "somme",
+        "cher",
+        "manche",
+        "bouton",
+        "orange",
+        "rose",
+        "mousse",
+        "poste",
+        "bureau",
+        "ordre",
+        "service",
+        "clé"
+      ]
+    },
+    "selected": {
+      "noms": [
+        "jardin",
+        "neige",
+        "route",
+        "village",
+        "arbre",
+        "bonheur",
+        "soirée",
+        "voiture"
+      ],
+      "verbes": [
+        "réussir",
+        "habiter",
+        "fermer",
+        "regarder",
+        "travailler",
+        "connaître",
+        "venir",
+        "laisser"
+      ],
+      "adjectifs": [
+        "propre",
+        "clair",
+        "premier",
+        "utile",
+        "curieux",
+        "simple",
+        "drôle",
+        "lent"
+      ],
+      "polysemiques": [
+        "être",
+        "café",
+        "souris",
+        "bouton",
+        "ordre",
+        "compte",
+        "lumière",
+        "service"
+      ]
+    }
+  },
+  "summary": {
+    "benchmarkEight": {
+      "requestedWords": 8,
+      "hitWords": 8,
+      "hitRatePct": 100,
+      "entries": 11,
+      "wordsWithPos": 8,
+      "posCoveragePct": 100,
+      "entriesWithPosPct": 100,
+      "positions": [
+        "interjection",
+        "nom"
+      ],
+      "posCounts": {
+        "nom": 10,
+        "interjection": 1
+      },
+      "nounEntries": 10,
+      "nounEntriesWithGender": 10,
+      "nounGenderCoveragePct": 100,
+      "entriesWithExpressions": 7,
+      "expressionEntryCoveragePct": 63.64,
+      "wordsWithExpressions": 6,
+      "expressionWordCoveragePct": 75,
+      "entriesWithGloss": 7,
+      "glossEntryCoveragePct": 63.64
+    },
+    "sampledByCategory": {
+      "noms": {
+        "requestedWords": 8,
+        "hitWords": 8,
+        "hitRatePct": 100,
+        "entries": 8,
+        "wordsWithPos": 8,
+        "posCoveragePct": 100,
+        "entriesWithPosPct": 100,
+        "positions": [
+          "nom"
+        ],
+        "posCounts": {
+          "nom": 8
+        },
+        "nounEntries": 8,
+        "nounEntriesWithGender": 8,
+        "nounGenderCoveragePct": 100,
+        "entriesWithExpressions": 8,
+        "expressionEntryCoveragePct": 100,
+        "wordsWithExpressions": 8,
+        "expressionWordCoveragePct": 100,
+        "entriesWithGloss": 4,
+        "glossEntryCoveragePct": 50
+      },
+      "verbes": {
+        "requestedWords": 8,
+        "hitWords": 8,
+        "hitRatePct": 100,
+        "entries": 9,
+        "wordsWithPos": 8,
+        "posCoveragePct": 100,
+        "entriesWithPosPct": 100,
+        "positions": [
+          "nom",
+          "verbe"
+        ],
+        "posCounts": {
+          "verbe": 8,
+          "nom": 1
+        },
+        "nounEntries": 1,
+        "nounEntriesWithGender": 1,
+        "nounGenderCoveragePct": 100,
+        "entriesWithExpressions": 0,
+        "expressionEntryCoveragePct": 0,
+        "wordsWithExpressions": 0,
+        "expressionWordCoveragePct": 0,
+        "entriesWithGloss": 6,
+        "glossEntryCoveragePct": 66.67
+      },
+      "adjectifs": {
+        "requestedWords": 8,
+        "hitWords": 8,
+        "hitRatePct": 100,
+        "entries": 20,
+        "wordsWithPos": 8,
+        "posCoveragePct": 100,
+        "entriesWithPosPct": 100,
+        "positions": [
+          "adjectif",
+          "adverbe",
+          "nom"
+        ],
+        "posCounts": {
+          "adjectif": 8,
+          "nom": 10,
+          "adverbe": 2
+        },
+        "nounEntries": 10,
+        "nounEntriesWithGender": 10,
+        "nounGenderCoveragePct": 100,
+        "entriesWithExpressions": 5,
+        "expressionEntryCoveragePct": 25,
+        "wordsWithExpressions": 5,
+        "expressionWordCoveragePct": 62.5,
+        "entriesWithGloss": 16,
+        "glossEntryCoveragePct": 80
+      },
+      "polysemiques": {
+        "requestedWords": 8,
+        "hitWords": 8,
+        "hitRatePct": 100,
+        "entries": 13,
+        "wordsWithPos": 8,
+        "posCoveragePct": 100,
+        "entriesWithPosPct": 100,
+        "positions": [
+          "adjectif",
+          "interjection",
+          "nom",
+          "verbe"
+        ],
+        "posCounts": {
+          "verbe": 1,
+          "nom": 9,
+          "adjectif": 2,
+          "interjection": 1
+        },
+        "nounEntries": 9,
+        "nounEntriesWithGender": 9,
+        "nounGenderCoveragePct": 100,
+        "entriesWithExpressions": 8,
+        "expressionEntryCoveragePct": 61.54,
+        "wordsWithExpressions": 8,
+        "expressionWordCoveragePct": 100,
+        "entriesWithGloss": 10,
+        "glossEntryCoveragePct": 76.92
+      }
+    },
+    "sampledAll": {
+      "requestedWords": 32,
+      "hitWords": 32,
+      "hitRatePct": 100,
+      "entries": 50,
+      "wordsWithPos": 32,
+      "posCoveragePct": 100,
+      "entriesWithPosPct": 100,
+      "positions": [
+        "adjectif",
+        "adverbe",
+        "interjection",
+        "nom",
+        "verbe"
+      ],
+      "posCounts": {
+        "nom": 28,
+        "verbe": 9,
+        "adjectif": 10,
+        "adverbe": 2,
+        "interjection": 1
+      },
+      "nounEntries": 28,
+      "nounEntriesWithGender": 28,
+      "nounGenderCoveragePct": 100,
+      "entriesWithExpressions": 21,
+      "expressionEntryCoveragePct": 42,
+      "wordsWithExpressions": 21,
+      "expressionWordCoveragePct": 65.63,
+      "entriesWithGloss": 36,
+      "glossEntryCoveragePct": 72
+    },
+    "allFirstPass": {
+      "requestedWords": 40,
+      "hitWords": 40,
+      "hitRatePct": 100,
+      "entries": 61,
+      "wordsWithPos": 40,
+      "posCoveragePct": 100,
+      "entriesWithPosPct": 100,
+      "positions": [
+        "adjectif",
+        "adverbe",
+        "interjection",
+        "nom",
+        "verbe"
+      ],
+      "posCounts": {
+        "nom": 38,
+        "interjection": 2,
+        "verbe": 9,
+        "adjectif": 10,
+        "adverbe": 2
+      },
+      "nounEntries": 38,
+      "nounEntriesWithGender": 38,
+      "nounGenderCoveragePct": 100,
+      "entriesWithExpressions": 28,
+      "expressionEntryCoveragePct": 45.9,
+      "wordsWithExpressions": 27,
+      "expressionWordCoveragePct": 67.5,
+      "entriesWithGloss": 43,
+      "glossEntryCoveragePct": 70.49
+    }
+  },
+  "timingMs": {
+    "environment": "Node v26.15.1; Windows; injected in-process file fetcher; no browser/network",
+    "firstPassSharedInstance": {
+      "total": 964.995,
+      "mean": 24.125,
+      "median": 7.228,
+      "p95": 109.442,
+      "max": 113.819
+    },
+    "warmSharedInstance": {
+      "mean": 0.003,
+      "median": 0.003,
+      "p95": 0.006
+    },
+    "freshInstanceSingleColdLookup": {
+      "runsMs": [
+        29.642,
+        31.588,
+        43.547,
+        21.198,
+        22.423
+      ],
+      "medianMs": 29.642
+    }
+  },
+  "sizes": {
+    "rawKaikkiGzipBytes": 755477046,
+    "rawKaikkiGzipMiB": 720.48,
+    "rawKaikkiGzipSha256": "ae220d95994abb63b7d74746af3cf17533c1286ddb8e51dc743b699b3bc66951",
+    "publishedShardGzipBytes": 9190529,
+    "publishedShardGzipMB": 9.19,
+    "publishedShardUncompressedBytes": 57850114,
+    "manifestBytes": 7589,
+    "attributionBytes": 2603,
+    "totalPublishedBytesIncludingManifestAndAttribution": 9200721
+  },
+  "rankingSource": {
+    "archiveSha256": "4919964adc4e45ef17c93bdc816152bc8f0857e4c29654299b517e366fd93166",
+    "archiveUrl": "https://www.lexique.org/databases/Lexique/Lexique415.zip",
+    "frequencyField": "10_FreqMot",
+    "homepage": "https://www.lexique.org/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "name": "Lexique",
+    "rowsRead": 189863,
+    "usedFor": "Ordering only: shortlist among expressions already attested by Kaikki; no frequency value or Lexique-only lexeme is published.",
+    "version": "4.15"
+  },
+  "dictionaryCoverage": {
+    "adjectiveEntries": 75277,
+    "adjectiveEntriesWithAgreement": 66717,
+    "entriesWithExpressions": 12134,
+    "entriesWithExpressionsPct": 3.01,
+    "entriesWithGloss": 271387,
+    "entriesWithGlossPct": 67.39,
+    "expressionsIncluded": 35843,
+    "nounEntries": 265724,
+    "nounEntriesWithExpressions": 12134,
+    "nounEntriesWithExpressionsPct": 4.57,
+    "nounEntriesWithGender": 262221,
+    "nounEntriesWithPlural": 222494,
+    "nounEntriesWithSingular": 224534,
+    "nounGenderPct": 98.68,
+    "nounPluralPct": 83.73,
+    "nounSingularPct": 84.5,
+    "verbEntries": 50380,
+    "verbEntriesWithAuxiliary": 35790,
+    "verbEntriesWithUsage": 39562
+  },
+  "benchmarkEight": [
+    {
+      "word": "responsabilité",
+      "hit": true,
+      "lookupMs": 42.754,
+      "summary": {
+        "entries": 1,
+        "pos": [
+          "nom"
+        ],
+        "genders": [
+          "féminin"
+        ],
+        "expressions": [
+          "responsabilité sociale",
+          "degré de responsabilité",
+          "responsabilité morale",
+          "responsabilité civile"
+        ],
+        "gloss": null
+      }
+    },
+    {
+      "word": "dévouement",
+      "hit": true,
+      "lookupMs": 27.548,
+      "summary": {
+        "entries": 1,
+        "pos": [
+          "nom"
+        ],
+        "genders": [
+          "masculin"
+        ],
+        "expressions": [],
+        "gloss": "Fait de s’investir pleinement dans une action, souvent au profit des autres."
+      }
+    },
+    {
+      "word": "patience",
+      "hit": true,
+      "lookupMs": 49.794,
+      "summary": {
+        "entries": 2,
+        "pos": [
+          "nom",
+          "nom"
+        ],
+        "genders": [
+          "féminin",
+          "féminin"
+        ],
+        "expressions": [
+          "prendre patience",
+          "prendre son mal en patience",
+          "jeu de patience",
+          "perdre patience",
+          "patience d’ange",
+          "déployer des trésors de patience",
+          "patience rosée",
+          "patience d’Abyssinie"
+        ],
+        "gloss": null
+      }
+    },
+    {
+      "word": "gentillesse",
+      "hit": true,
+      "lookupMs": 29.864,
+      "summary": {
+        "entries": 1,
+        "pos": [
+          "nom"
+        ],
+        "genders": [
+          "féminin"
+        ],
+        "expressions": [],
+        "gloss": "Agrément accompagné de délicatesse."
+      }
+    },
+    {
+      "word": "jalousie",
+      "hit": true,
+      "lookupMs": 5.389,
+      "summary": {
+        "entries": 2,
+        "pos": [
+          "nom",
+          "nom"
+        ],
+        "genders": [
+          "féminin",
+          "féminin"
+        ],
+        "expressions": [
+          "vert de jalousie",
+          "délire de jalousie"
+        ],
+        "gloss": null
+      }
+    },
+    {
+      "word": "honnêteté",
+      "hit": true,
+      "lookupMs": 12.863,
+      "summary": {
+        "entries": 1,
+        "pos": [
+          "nom"
+        ],
+        "genders": [
+          "féminin"
+        ],
+        "expressions": [
+          "honnêteté intellectuelle"
+        ],
+        "gloss": "État moral constitué par l’instinct ou l’habitude de la vertu, de la probité."
+      }
+    },
+    {
+      "word": "confiance",
+      "hit": true,
+      "lookupMs": 51.62,
+      "summary": {
+        "entries": 1,
+        "pos": [
+          "nom"
+        ],
+        "genders": [
+          "féminin"
+        ],
+        "expressions": [
+          "faire confiance",
+          "homme de confiance",
+          "question de confiance",
+          "mettre en confiance",
+          "garçon de confiance",
+          "mise en confiance"
+        ],
+        "gloss": "Sentiment de sécurité vis-à-vis de quelqu’un ou quelque chose."
+      }
+    },
+    {
+      "word": "courage",
+      "hit": true,
+      "lookupMs": 0.039,
+      "summary": {
+        "entries": 2,
+        "pos": [
+          "nom",
+          "interjection"
+        ],
+        "genders": [
+          "masculin"
+        ],
+        "expressions": [
+          "bon courage",
+          "prendre courage",
+          "trouver le courage",
+          "mère courage",
+          "prendre son courage à deux mains",
+          "perdre courage"
+        ],
+        "gloss": null
+      }
+    }
+  ],
+  "sampledWords": {
+    "noms": [
+      {
+        "word": "jardin",
+        "hit": true,
+        "lookupMs": 0.375,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "jardin d’enfants",
+            "donner le jardin",
+            "côté jardin",
+            "jardin d’eau",
+            "jardin de rue",
+            "jardin secret"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "neige",
+        "hit": true,
+        "lookupMs": 35.828,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "féminin"
+          ],
+          "expressions": [
+            "bonne femme de neige",
+            "ligne de neige",
+            "classe de neige",
+            "neige rouge",
+            "blanc comme neige",
+            "herbe à neige"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "route",
+        "hit": true,
+        "lookupMs": 0.034,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "féminin"
+          ],
+          "expressions": [
+            "pas de route",
+            "faire route",
+            "faire la route",
+            "prendre la route",
+            "mal de la route",
+            "mettre en route"
+          ],
+          "gloss": "Voie praticable par les voitures en dehors des agglomérations."
+        }
+      },
+      {
+        "word": "village",
+        "hit": true,
+        "lookupMs": 46.109,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "place de village",
+            "idiot du village",
+            "garder l’église au milieu du village",
+            "coq de village",
+            "coq du village",
+            "village global"
+          ],
+          "gloss": "Groupe d’habitations rurales."
+        }
+      },
+      {
+        "word": "arbre",
+        "hit": true,
+        "lookupMs": 113.819,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "arbre de vie",
+            "arbre d’argent",
+            "arbre du passé",
+            "arbre d’amour",
+            "arbre à la main",
+            "arbre à café"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "bonheur",
+        "hit": true,
+        "lookupMs": 20.655,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "avoir le bonheur de",
+            "trouver son bonheur",
+            "arriver bonheur",
+            "pays du bonheur",
+            "porter bonheur",
+            "dents du bonheur"
+          ],
+          "gloss": "État heureux causé par une complète satisfaction."
+        }
+      },
+      {
+        "word": "soirée",
+        "hit": true,
+        "lookupMs": 0.076,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "féminin"
+          ],
+          "expressions": [
+            "bonne soirée",
+            "capitaine de soirée",
+            "tenue de soirée",
+            "soirée câlin",
+            "soirée pyjama",
+            "soirée mousse"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "voiture",
+        "hit": true,
+        "lookupMs": 0.005,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "féminin"
+          ],
+          "expressions": [
+            "petite voiture",
+            "voiture de police",
+            "voiture de place",
+            "voiture de sécurité",
+            "voiture de prêt",
+            "voiture de service"
+          ],
+          "gloss": "Véhicule consistant en une caisse montée sur des roues."
+        }
+      }
+    ],
+    "verbes": [
+      {
+        "word": "réussir",
+        "hit": true,
+        "lookupMs": 0.383,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": "Avoir une bonne ou une mauvaise issue."
+        }
+      },
+      {
+        "word": "habiter",
+        "hit": true,
+        "lookupMs": 0.063,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "verbe",
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [],
+          "gloss": "Faire sa demeure, son séjour quelque part ; y vivre d’habitude."
+        }
+      },
+      {
+        "word": "fermer",
+        "hit": true,
+        "lookupMs": 51.84,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": "Clore ce qui était ouvert, par une porte, un couvercle, une trappe, etc."
+        }
+      },
+      {
+        "word": "regarder",
+        "hit": true,
+        "lookupMs": 0.033,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": "Porter ses regards sur quelque chose ou quelqu’un."
+        }
+      },
+      {
+        "word": "travailler",
+        "hit": true,
+        "lookupMs": 57.452,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": null
+        }
+      },
+      {
+        "word": "connaître",
+        "hit": true,
+        "lookupMs": 0.036,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": null
+        }
+      },
+      {
+        "word": "venir",
+        "hit": true,
+        "lookupMs": 0.005,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": "Se rendre sur le lieu où se trouve celui qui parle ou dont on parle."
+        }
+      },
+      {
+        "word": "laisser",
+        "hit": true,
+        "lookupMs": 41.348,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "verbe"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": "Quitter quelqu’un ou quelque chose."
+        }
+      }
+    ],
+    "adjectifs": [
+      {
+        "word": "propre",
+        "hit": true,
+        "lookupMs": 0.399,
+        "summary": {
+          "entries": 3,
+          "pos": [
+            "adjectif",
+            "nom",
+            "nom"
+          ],
+          "genders": [
+            "masculin",
+            "masculin"
+          ],
+          "expressions": [
+            "propre du temps",
+            "propre naissant",
+            "au propre"
+          ],
+          "gloss": "Qui est particulier à une personne ou à une chose (exclusivement ou non)."
+        }
+      },
+      {
+        "word": "clair",
+        "hit": true,
+        "lookupMs": 0.051,
+        "summary": {
+          "entries": 4,
+          "pos": [
+            "adjectif",
+            "nom",
+            "nom",
+            "adverbe"
+          ],
+          "genders": [
+            "masculin",
+            "masculin"
+          ],
+          "expressions": [
+            "mettre au clair",
+            "tirer au clair",
+            "clair de lune",
+            "sabre au clair"
+          ],
+          "gloss": "Qui a l’éclat du jour, de la lumière."
+        }
+      },
+      {
+        "word": "premier",
+        "hit": true,
+        "lookupMs": 0.031,
+        "summary": {
+          "entries": 3,
+          "pos": [
+            "adjectif",
+            "nom",
+            "adverbe"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "jeune premier"
+          ],
+          "gloss": "Adjectif numéral ordinal correspondant au nombre 1."
+        }
+      },
+      {
+        "word": "utile",
+        "hit": true,
+        "lookupMs": 25.4,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "adjectif",
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "joindre l’utile à l’agréable"
+          ],
+          "gloss": "Qui est profitable ou avantageux ; qui sert à quelque chose."
+        }
+      },
+      {
+        "word": "curieux",
+        "hit": true,
+        "lookupMs": 0.031,
+        "summary": {
+          "entries": 3,
+          "pos": [
+            "adjectif",
+            "nom",
+            "nom"
+          ],
+          "genders": [
+            "masculin",
+            "masculin"
+          ],
+          "expressions": [],
+          "gloss": null
+        }
+      },
+      {
+        "word": "simple",
+        "hit": true,
+        "lookupMs": 109.442,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "adjectif",
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "simple d’esprit",
+            "simple messieurs",
+            "simple dames",
+            "simple mixte",
+            "du simple au double"
+          ],
+          "gloss": "Qui n’est pas composé."
+        }
+      },
+      {
+        "word": "drôle",
+        "hit": true,
+        "lookupMs": 0.116,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "adjectif",
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [],
+          "gloss": "Comique ; marrant ; rigolo."
+        }
+      },
+      {
+        "word": "lent",
+        "hit": true,
+        "lookupMs": 15.684,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "adjectif"
+          ],
+          "genders": [],
+          "expressions": [],
+          "gloss": null
+        }
+      }
+    ],
+    "polysemiques": [
+      {
+        "word": "être",
+        "hit": true,
+        "lookupMs": 72.735,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "verbe",
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "être vivant",
+            "être humain",
+            "Être suprême"
+          ],
+          "gloss": "Définir un état, une caractéristique du sujet."
+        }
+      },
+      {
+        "word": "café",
+        "hit": true,
+        "lookupMs": 0.036,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "nom",
+            "adjectif"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "garçon de café",
+            "service à café",
+            "café fort",
+            "fort de café",
+            "café cru",
+            "café en plein air"
+          ],
+          "gloss": "Graines de caféier, ou poudre formée de ces grains torréfiés et moulus."
+        }
+      },
+      {
+        "word": "souris",
+        "hit": true,
+        "lookupMs": 62.642,
+        "summary": {
+          "entries": 3,
+          "pos": [
+            "nom",
+            "adjectif",
+            "nom"
+          ],
+          "genders": [
+            "féminin",
+            "masculin"
+          ],
+          "expressions": [
+            "souris du soir",
+            "petite souris",
+            "souris de terre",
+            "souris d’eau",
+            "souris du Nouveau-Monde",
+            "souris d’hôtel"
+          ],
+          "gloss": "Petit rongeur de la famille des muridés."
+        }
+      },
+      {
+        "word": "bouton",
+        "hit": true,
+        "lookupMs": 81.385,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "bouton d’argent",
+            "bouton de porte",
+            "donner le bouton",
+            "bouton de fin",
+            "bouton de feu",
+            "bouton d’or"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "ordre",
+        "hit": true,
+        "lookupMs": 9.067,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "faire de l’ordre",
+            "ordre du jour",
+            "ordre des choses",
+            "ordre de genre",
+            "mettre bon ordre",
+            "mettre de l’ordre"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "compte",
+        "hit": true,
+        "lookupMs": 0.034,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "tout compte fait",
+            "avoir son compte",
+            "prendre en compte",
+            "trouver son compte",
+            "rester en compte",
+            "rester pour compte"
+          ],
+          "gloss": null
+        }
+      },
+      {
+        "word": "lumière",
+        "hit": true,
+        "lookupMs": 0.006,
+        "summary": {
+          "entries": 1,
+          "pos": [
+            "nom"
+          ],
+          "genders": [
+            "féminin"
+          ],
+          "expressions": [
+            "ne pas être une lumière",
+            "faire la lumière sur",
+            "voir la lumière",
+            "enfants de lumière",
+            "mettre en lumière",
+            "ville lumière"
+          ],
+          "gloss": "Radiation électromagnétique qui peut produire une sensation visuelle."
+        }
+      },
+      {
+        "word": "service",
+        "hit": true,
+        "lookupMs": 0.004,
+        "summary": {
+          "entries": 2,
+          "pos": [
+            "nom",
+            "interjection"
+          ],
+          "genders": [
+            "masculin"
+          ],
+          "expressions": [
+            "service fait",
+            "femme de service",
+            "fille de service",
+            "mettre en service",
+            "porte de service",
+            "service de place"
+          ],
+          "gloss": "Action de servir une personne ou une collectivité."
+        }
+      }
+    ]
+  }
+}

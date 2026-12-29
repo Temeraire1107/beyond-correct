@@ -1,0 +1,88 @@
+{
+  "manifest": {
+    "schemaVersion": 1,
+    "version": "ecdict-en-2026-12-28-v1",
+    "language": "en",
+    "generatedAt": "2026-12-29T02:00:29+00:00",
+    "source": {
+      "name": "ECDICT",
+      "url": "https://github.com/skywind3000/ECDICT",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/skywind3000/ECDICT/blob/master/LICENSE",
+      "csvSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc"
+    },
+    "lists": {
+      "gaokao": {
+        "title": {
+          "zh": "高考英语",
+          "en": "Gaokao English"
+        },
+        "tag": "gk",
+        "file": "gaokao.json.gz",
+        "count": 3674,
+        "uncompressedBytes": 445027,
+        "compressedBytes": 148105,
+        "sha256": "7bc1a244c93892e1532259df2c9a940468bcc80e6019a533ba02885d6eb6d92c"
+      },
+      "cet4": {
+        "title": {
+          "zh": "大学英语四级",
+          "en": "CET-4"
+        },
+        "tag": "cet4",
+        "file": "cet4.json.gz",
+        "count": 3837,
+        "uncompressedBytes": 468388,
+        "compressedBytes": 154045,
+        "sha256": "f6428ab10407d6dd4a9132b99427076a812421df79f13e6da1901f1b49ae10bb"
+      },
+      "cet6": {
+        "title": {
+          "zh": "大学英语六级",
+          "en": "CET-6"
+        },
+        "tag": "cet6",
+        "file": "cet6.json.gz",
+        "count": 5396,
+        "uncompressedBytes": 646585,
+        "compressedBytes": 208892,
+        "sha256": "737324d2351a424e8b55b38f91ab267d849d442d84f8bbb2bc49ea4558f79634"
+      },
+      "kaoyan": {
+        "title": {
+          "zh": "考研英语",
+          "en": "Postgraduate entrance exam"
+        },
+        "tag": "ky",
+        "file": "kaoyan.json.gz",
+        "count": 4801,
+        "uncompressedBytes": 582354,
+        "compressedBytes": 191210,
+        "sha256": "5928e79bc016a1eaffdc7a290b3e52b6588c51c3d27074c8961c487c9647ab29"
+      }
+    }
+  },
+  "lists": {
+    "gaokao": {
+      "tag": "gk",
+      "count": 3674,
+      "bytes": 148105
+    },
+    "cet4": {
+      "tag": "cet4",
+      "count": 3837,
+      "bytes": 154045
+    },
+    "cet6": {
+      "tag": "cet6",
+      "count": 5396,
+      "bytes": 208892
+    },
+    "kaoyan": {
+      "tag": "ky",
+      "count": 4801,
+      "bytes": 191210
+    }
+  },
+  "generatedAt": "2026-12-29T02:00:29+00:00"
+}

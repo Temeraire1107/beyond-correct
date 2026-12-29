@@ -1,0 +1,273 @@
+{
+  "manifest": {
+    "schemaVersion": 1,
+    "version": "ecdict-en-forms-2026-12-28-v1",
+    "language": "en",
+    "generatedAt": "2026-12-29T02:00:29+00:00",
+    "source": {
+      "name": "ECDICT",
+      "url": "https://github.com/skywind3000/ECDICT",
+      "license": "MIT",
+      "csvSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+      "csvBytes": 66009548,
+      "note": "Forms extracted from ECDICT exchange; base forms added only for the selected 11k vocabulary."
+    },
+    "features": {
+      "base": "base form",
+      "past": "past tense",
+      "past.participle": "past participle",
+      "pres.part": "present participle / gerund",
+      "3sg": "third-person singular",
+      "s-form": "plural or -s form",
+      "comparative": "comparative",
+      "superlative": "superlative"
+    },
+    "stats": {
+      "surfaces": 61837,
+      "analyses": 63168,
+      "featureCodes": 75609,
+      "lemmas": 37442,
+      "targetWords": 11068,
+      "targetWordsWithBase": 11068,
+      "unresolvedReverseCodes": 0,
+      "wordsWithoutExchangeInEcdict": 2329,
+      "wordsWithoutExchangeExamples": [
+        "a",
+        "able",
+        "aboard",
+        "about",
+        "above",
+        "abroad",
+        "abrupt",
+        "abruptly",
+        "abs",
+        "absolutely",
+        "abundant",
+        "abusive",
+        "academia",
+        "academically",
+        "acceptable",
+        "accessary",
+        "accessible",
+        "accidentally",
+        "accordance",
+        "accordingly"
+      ]
+    },
+    "shards": {
+      "a": {
+        "file": "a.json.gz",
+        "surfaces": 3577,
+        "analyses": 3648,
+        "uncompressedBytes": 142344,
+        "compressedBytes": 25048,
+        "sha256": "1347a1e1397276c52549836bb79df9e5f7493c91afba20e1abe9834ad003e5a4"
+      },
+      "b": {
+        "file": "b.json.gz",
+        "surfaces": 3821,
+        "analyses": 3926,
+        "uncompressedBytes": 149215,
+        "compressedBytes": 26070,
+        "sha256": "cb2d816d80d9ebed8a1f1a3c99919aa01f1543413b3517b3bb25c775e61a0769"
+      },
+      "c": {
+        "file": "c.json.gz",
+        "surfaces": 6184,
+        "analyses": 6331,
+        "uncompressedBytes": 251996,
+        "compressedBytes": 42306,
+        "sha256": "e07013448b3e9d6ca80684dfbeb63d471d951a76e49efee4e4a96e722328570a"
+      },
+      "d": {
+        "file": "d.json.gz",
+        "surfaces": 4075,
+        "analyses": 4174,
+        "uncompressedBytes": 166981,
+        "compressedBytes": 28277,
+        "sha256": "1e22a5452469589166e5e0b03ad0dcf7ef3b103895a9dfdb56fdb1322b9908f6"
+      },
+      "e": {
+        "file": "e.json.gz",
+        "surfaces": 2581,
+        "analyses": 2637,
+        "uncompressedBytes": 104651,
+        "compressedBytes": 18248,
+        "sha256": "7f5cd2901286cb9d951b054c0e59216d047613df26ef8c5cf159afde7e0934af"
+      },
+      "f": {
+        "file": "f.json.gz",
+        "surfaces": 2728,
+        "analyses": 2820,
+        "uncompressedBytes": 106784,
+        "compressedBytes": 18595,
+        "sha256": "dc4d8a84789f783bc789b08647422e59b5e2fa62135fb3ce6c483df2f22d8a7d"
+      },
+      "g": {
+        "file": "g.json.gz",
+        "surfaces": 2072,
+        "analyses": 2111,
+        "uncompressedBytes": 78878,
+        "compressedBytes": 14072,
+        "sha256": "4b4ea9b1860b5df6936db35531aaa954edbe3323737e9b498a6b48cc88a39e75"
+      },
+      "h": {
+        "file": "h.json.gz",
+        "surfaces": 2231,
+        "analyses": 2263,
+        "uncompressedBytes": 86456,
+        "compressedBytes": 15362,
+        "sha256": "fd9a4ef6f1e34192a14200ace1806cbe88caa11f2f0346c49484e032cf4d7a32"
+      },
+      "i": {
+        "file": "i.json.gz",
+        "surfaces": 2311,
+        "analyses": 2353,
+        "uncompressedBytes": 96844,
+        "compressedBytes": 16272,
+        "sha256": "e13aafecc5505015f4d70c4ee06caf3521ffdb89c5c4cafc3a29fe635f5b90b9"
+      },
+      "j": {
+        "file": "j.json.gz",
+        "surfaces": 532,
+        "analyses": 537,
+        "uncompressedBytes": 19839,
+        "compressedBytes": 3668,
+        "sha256": "948139583c174df8dc2fbcde11da495d1900cd007811d49fa99cb0dab63c9447"
+      },
+      "k": {
+        "file": "k.json.gz",
+        "surfaces": 531,
+        "analyses": 535,
+        "uncompressedBytes": 19269,
+        "compressedBytes": 3734,
+        "sha256": "7c61b972fc72a929a342445bacf59f2d79ed7b4cb7d1b3f8deb04cab4f3c31ca"
+      },
+      "l": {
+        "file": "l.json.gz",
+        "surfaces": 1888,
+        "analyses": 1938,
+        "uncompressedBytes": 71389,
+        "compressedBytes": 12811,
+        "sha256": "bb25cfa168ba2b836a94939d0e5a60135575049802f8eea81b4376af343f12bd"
+      },
+      "m": {
+        "file": "m.json.gz",
+        "surfaces": 3251,
+        "analyses": 3306,
+        "uncompressedBytes": 128634,
+        "compressedBytes": 22359,
+        "sha256": "979df4f22df1ec306e4c1ba6856dc1a2d3b40c2fadb3889ab638f34a4825afa7"
+      },
+      "n": {
+        "file": "n.json.gz",
+        "surfaces": 1080,
+        "analyses": 1092,
+        "uncompressedBytes": 41092,
+        "compressedBytes": 7611,
+        "sha256": "c4c2f91ff515fd7a796fc1b68041f93e03afca69242cb7de59d76a67412efaac"
+      },
+      "o": {
+        "file": "o.json.gz",
+        "surfaces": 1716,
+        "analyses": 1743,
+        "uncompressedBytes": 69136,
+        "compressedBytes": 12147,
+        "sha256": "f21af46d357189dd92b11ca6bcee5ac535d064de77c7fd38a400b74698917950"
+      },
+      "p": {
+        "file": "p.json.gz",
+        "surfaces": 4845,
+        "analyses": 4939,
+        "uncompressedBytes": 194620,
+        "compressedBytes": 33110,
+        "sha256": "71b82ae59b8b1192f431be40c3731668cd3ed767e741bf4e5d9b90aed1c2b1fc"
+      },
+      "q": {
+        "file": "q.json.gz",
+        "surfaces": 287,
+        "analyses": 291,
+        "uncompressedBytes": 11350,
+        "compressedBytes": 2037,
+        "sha256": "0740de6916d3931be8c28efd79989ff2249f1175d6520d6e308f13939b6cf5cb"
+      },
+      "r": {
+        "file": "r.json.gz",
+        "surfaces": 3974,
+        "analyses": 4071,
+        "uncompressedBytes": 163161,
+        "compressedBytes": 27380,
+        "sha256": "92f1c57aa131a2197d00669a790d15cee2fdf47e8b54774d8d46c4bd78135c62"
+      },
+      "s": {
+        "file": "s.json.gz",
+        "surfaces": 7118,
+        "analyses": 7282,
+        "uncompressedBytes": 283450,
+        "compressedBytes": 48719,
+        "sha256": "4814ea97a5b9d3f9ffbdbba4db779cc86e6fcb605c6ac7495696a9c5ece97182"
+      },
+      "t": {
+        "file": "t.json.gz",
+        "surfaces": 3047,
+        "analyses": 3103,
+        "uncompressedBytes": 118421,
+        "compressedBytes": 20900,
+        "sha256": "abfb08381d14e762bde60085ba4cb4e6230efa3afffb6ead4202e5b2ce332bf9"
+      },
+      "u": {
+        "file": "u.json.gz",
+        "surfaces": 1124,
+        "analyses": 1144,
+        "uncompressedBytes": 46035,
+        "compressedBytes": 8386,
+        "sha256": "22b53ea410a8e50365d71f5c971941c1a471982279b1933be5a5bbdd8dd02320"
+      },
+      "v": {
+        "file": "v.json.gz",
+        "surfaces": 916,
+        "analyses": 926,
+        "uncompressedBytes": 34835,
+        "compressedBytes": 6205,
+        "sha256": "4dee6bbc6795cf703cd72cfda8067b2a54b8341f674db24d4de03ea7e09d838b"
+      },
+      "w": {
+        "file": "w.json.gz",
+        "surfaces": 1618,
+        "analyses": 1663,
+        "uncompressedBytes": 61779,
+        "compressedBytes": 10888,
+        "sha256": "425475a67046c88e7de04b232661a04a19b27cd28c6e58b34c88d3c99da46df3"
+      },
+      "x": {
+        "file": "x.json.gz",
+        "surfaces": 19,
+        "analyses": 19,
+        "uncompressedBytes": 731,
+        "compressedBytes": 245,
+        "sha256": "a22a86d1bea4d454083c330e39a74eb8fb965825db3ebeb635c6ac7a3c08afe7"
+      },
+      "y": {
+        "file": "y.json.gz",
+        "surfaces": 200,
+        "analyses": 201,
+        "uncompressedBytes": 7012,
+        "compressedBytes": 1394,
+        "sha256": "27539a16e26b52b93fc3cc04e5b681d14f74a3e59f50c4a531448db9457a6c78"
+      },
+      "z": {
+        "file": "z.json.gz",
+        "surfaces": 111,
+        "analyses": 115,
+        "uncompressedBytes": 4002,
+        "compressedBytes": 909,
+        "sha256": "c8423ac5af59c0217b81a2e1cffc8196ec8c66e286fe727441dc2bbcf6dfb82e"
+      }
+    },
+    "sizes": {
+      "shardCompressedBytes": 426753,
+      "shardUncompressedBytes": 2458904
+    }
+  },
+  "durationSeconds": 3.3
+}

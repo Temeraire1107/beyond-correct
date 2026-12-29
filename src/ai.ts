@@ -1,6 +1,10 @@
 import { ui, chinese } from "./language"
 import { preferModelScope } from "./modelSource"
 import { frenchPrompt } from './prompts/french'
+import { describeFrenchFormAnalyses, findFrenchFormMatches, type FrenchFormMatchResult } from './forms'
+import { describeEnglishFormAnalyses, findEnglishFormMatches, normalizeEnglishForm, type EnglishFormMatchResult } from './englishForms'
+import { matchesEnglishGloss, plausibleEnglishPart, tryEnglishTatoebaQuestion } from './englishExamples'
+import { isFrenchLemmaForm, supportsDefinitionEvidence, supportsFrenchInflection, tryTatoebaQuestion } from './examples'
 import type { PracticeLanguage, Question } from './types'
 
 const params = new URLSearchParams(location.search)
@@ -75,15 +79,19 @@ export const providers = {
 }
 export type Provider = keyof typeof providers
 export type ApiConfig = { provider: Provider, key: string, model: string }
+export class NoPoolExample extends Error {}
 export class GenerationError extends Error {}
 
-function promptFor(word: string, language: PracticeLanguage, simple = false) {
-    if (language === "fr") return frenchPrompt(word, simple, ui("English", "Simplified Chinese"))
+function promptFor(word: string, language: PracticeLanguage, simple = false, definition = "") {
+    if (language === "fr") return frenchPrompt(word, simple, ui("English", "Simplified Chinese"), definition)
+    const meaningHint = definition.trim()
+        ? `\nThe learner supplied this original definition for the target sense (respect its meaning; do not rewrite it): ${JSON.stringify(definition)}\n`
+        : ""
     return `Create one English vocabulary exercise.
-Write a natural English sentence of 8 to 15 words. Use the exact target "${word}" once.
-Keep the original spelling and form. Do not leave a blank. Use simple everyday language.
-Use the word in its usual part of speech. Use the present tense.
-For example, "Can I borrow your pen to write down this address?" uses "borrow" unchanged.
+Write a natural English sentence of 8 to 15 words. Use exactly ONE correct form of "${word}" once: either the base form or one correctly inflected form (plural, past tense, past participle, third-person singular, etc.). Do not use two different forms of the same lemma. Do not leave a blank. Use simple everyday language.
+Follow the requested sense and part of speech when supplied. When translating into Chinese, include the requested Chinese sense verbatim where possible. Use a natural tense for the sentence.
+${meaningHint}
+For example, "She borrowed my pen to write down the address." uses "borrowed" as the past form of "borrow".
 Show the meaning through a concrete action, contrast or consequence.
 ${ui("Explain the meaning of the sentence in simpler English without repeating the original sentence.", "Translate the entire sentence into natural Simplified Chinese.")}
 Return only valid JSON: {"sentence":"English sentence","translation":"${ui("Simple English explanation","简体中文翻译")}"}.
@@ -91,7 +99,7 @@ Target: "${word}"
 /no_think`
 }
 
-async function apiText(word: string, api: ApiConfig, language: PracticeLanguage) {
+async function apiText(word: string, api: ApiConfig, language: PracticeLanguage, definition = "") {
     const response = await fetch(providers[api.provider].url, {
         method: "POST",
         redirect: "error",
@@ -104,7 +112,7 @@ async function apiText(word: string, api: ApiConfig, language: PracticeLanguage)
         body: JSON.stringify({
             model: api.model,
             ...(api.provider === "DeepSeek" ? { thinking: { type: "disabled" } } : {}),
-            messages: [{ role: "user", content: promptFor(word, language).replace("/no_think", "") }],
+            messages: [{ role: "user", content: promptFor(word, language, false, definition).replace("/no_think", "") }],
             response_format: { type: "json_object" }
         })
     }).catch(() => { throw new GenerationError(ui(`${api.provider} request failed. Check your connection and browser permissions.`, `${api.provider} 请求失败，请检查网络连接和浏览器权限。`)) })
@@ -113,10 +121,10 @@ async function apiText(word: string, api: ApiConfig, language: PracticeLanguage)
     return data.choices?.[0]?.message?.content
 }
 
-async function localText(word: string, language: PracticeLanguage) {
-    const model = await loadModel()
+async function localText(word: string, language: PracticeLanguage, definition = "", report?: (message: string) => void, size?: LocalSize) {
+    const model = await loadModel(report, size)
 
-    const prompt = promptFor(word, language, modelSize === "1.7B")
+    const prompt = promptFor(word, language, modelSize === "1.7B", definition)
 
     const messages = [
         {
@@ -142,8 +150,68 @@ async function localText(word: string, language: PracticeLanguage) {
     return text
 }
 
-export async function generateQuestion(word: string, id: number, api?: ApiConfig, language: PracticeLanguage = "fr"): Promise<Question> {
-    const text = api ? await apiText(word, api, language) : await localText(word, language)
+export interface QuestionContext {
+    localSize?: LocalSize
+    poolOnly?: boolean
+    dictionaryEntry?: boolean
+    partOfSpeech?: string
+    /** Learner-supplied definition, shown verbatim and used only as a sense hint. */
+    definition?: string
+    /** Pool sentence IDs already used by earlier questions in the same exercise group. */
+    usedExampleIds?: ReadonlySet<number>
+    /** Optional callback for local-model loading progress. */
+    report?: (message: string) => void
+}
+
+export async function generateQuestion(
+    word: string,
+    id: number,
+    api?: ApiConfig,
+    language: PracticeLanguage = "fr",
+    groupWords: string[] = [word],
+    context: QuestionContext = {},
+): Promise<Question> {
+    const definition = context.definition?.trim() ? context.definition : undefined
+
+    // Try the French pool before loading a model or calling the API.
+    if (language === "fr") {
+        try {
+            const exampleQuestion = await tryTatoebaQuestion({
+                word, id, definition, groupWords,
+                translationLanguage: chinese ? "zh" : "en",
+                usedSentenceIds: context.usedExampleIds,
+            })
+            if (exampleQuestion) return exampleQuestion
+        } catch (error) {
+            if (context.poolOnly) throw error
+            console.warn("French example pool unavailable; using model generation", error)
+        }
+    }
+
+    // Chinese-interface English practice (the default for Chinese UI) uses the
+    // English pool with its existing Chinese translations. Other UI modes keep
+    // the model's simpler-English explanation behaviour.
+    if (language === "en" && (chinese || context.poolOnly)) {
+        try {
+            const exampleQuestion = await tryEnglishTatoebaQuestion({
+                partOfSpeech: context.partOfSpeech, dictionaryEntry: context.dictionaryEntry,
+                word, id, definition, groupWords,
+                translationLanguage: chinese ? "zh" : "en",
+                usedSentenceIds: context.usedExampleIds,
+            })
+            if (exampleQuestion) return exampleQuestion
+        } catch (error) {
+            if (context.poolOnly) throw error
+            console.warn("English example pool unavailable; using model generation", error)
+        }
+    }
+
+    if (context.poolOnly) throw new NoPoolExample(word)
+    const hint = language === "en" && context.partOfSpeech
+        ? [context.partOfSpeech, definition].filter(Boolean).join(" ") : definition
+    const text = api
+        ? await apiText(word, api, language, hint ?? "")
+        : await localText(word, language, hint ?? "", context.report, context.localSize)
     if (typeof text !== "string") {
       throw new Error("AI output is not a string")
   }
@@ -168,26 +236,93 @@ export async function generateQuestion(word: string, id: number, api?: ApiConfig
         data.translation.trim() === data.sentence.trim()) {
         throw new Error("Unexpected sentence or translation language")
     }
-    const escapedWord = word.replace(
-        /[.*+?^${}()|[\]\\]/g,
-        '\\$&'
-    )
+    let blankSentence: string | undefined
+    let answerForm: string | undefined
+    let answerFormLabel: string | undefined
 
-    const pattern = new RegExp(
-        `(?<!\\p{L})${escapedWord}(?!\\p{L})`,
-        "giu"
-    )
-
-    const matches = data.sentence.match(pattern)
-
-    if (!matches || matches.length !== 1) {
-        throw new Error("Target word missing or repeated")
+    if (language === "fr") {
+        let resolved: FrenchFormMatchResult | undefined
+        try {
+            resolved = await findFrenchFormMatches(data.sentence, word, groupWords)
+        } catch (error) {
+            // Keep the formal flow usable if the optional form index cannot be
+            // fetched; the exact-lemma fallback below handles that case.
+            console.warn("French form index unavailable; using exact-lemma fallback", error)
+        }
+        if (resolved?.matches.length) {
+            if (resolved.matches.length !== 1) {
+                throw new Error("Target word missing or repeated")
+            }
+            const match = resolved.matches[0]
+            if (match.ambiguousWithGroup.length) {
+                throw new Error("Target form is ambiguous within this exercise group")
+            }
+            if (match.competingLemmas.length && !isFrenchLemmaForm(word, match.text) &&
+                !supportsFrenchInflection(word, definition, [data.translation])) {
+                throw new Error("Ambiguous French inflection without matching definition")
+            }
+            blankSentence = data.sentence.slice(0, match.start) + "_____" + data.sentence.slice(match.end)
+            answerForm = match.text
+            answerFormLabel = describeFrenchFormAnalyses(match.analyses)
+        }
+    } else if (language === "en") {
+        if (chinese && definition && !context.dictionaryEntry && /[\u3400-\u9fff]/u.test(definition) &&
+            !matchesEnglishGloss(definition, data.translation)) {
+            throw new Error("English translation does not match the requested gloss")
+        }
+        let resolved: EnglishFormMatchResult | undefined
+        try {
+            resolved = await findEnglishFormMatches(data.sentence, word, groupWords)
+        } catch (error) {
+            console.warn("English form index unavailable; using exact-lemma fallback", error)
+        }
+        if (resolved?.matches.length) {
+            if (resolved.matches.length !== 1) {
+                throw new Error("Target word missing or repeated")
+            }
+            const match = resolved.matches[0]
+            if (match.ambiguousWithGroup.length) {
+                throw new Error("Target form is ambiguous within this exercise group")
+            }
+            if (!plausibleEnglishPart(context.partOfSpeech, data.sentence, match.start, match.end)) {
+                throw new Error("English part of speech conflicts with context")
+            }
+            if (match.competingLemmas.length &&
+                normalizeEnglishForm(match.text) !== normalizeEnglishForm(word) &&
+                !supportsDefinitionEvidence(word, definition, [data.sentence, data.translation])) {
+                throw new Error("Ambiguous English inflection without matching definition")
+            }
+            blankSentence = data.sentence.slice(0, match.start) + "_____" + data.sentence.slice(match.end)
+            answerForm = match.text
+            answerFormLabel = describeEnglishFormAnalyses(match.analyses)
+        }
     }
 
-    const blankSentence = data.sentence.replace(
-        pattern,
-        "_____"
-    )
+    if (blankSentence === undefined) {
+        const escapedWord = word.replace(
+            /[.*+?^${}()|[\]\\]/g,
+            '\\$&'
+        )
+
+        const pattern = new RegExp(
+            `(?<!\\p{L})${escapedWord}(?!\\p{L})`,
+            "giu"
+        )
+
+        const matches = data.sentence.match(pattern)
+
+        if (!matches || matches.length !== 1) {
+            throw new Error("Target word missing or repeated")
+        }
+
+        blankSentence = data.sentence.replace(
+            pattern,
+            "_____"
+        )
+    }
+    if (blankSentence === undefined) {
+        throw new Error("Target word missing or repeated")
+    }
 
     return {
         id: id,
@@ -195,6 +330,9 @@ export async function generateQuestion(word: string, id: number, api?: ApiConfig
         sentence: blankSentence,
         answer: word,
         translation: data.translation,
-        language
+        language,
+        ...(definition ? { definition } : {}),
+        answerForm,
+        answerFormLabel
     }
 }

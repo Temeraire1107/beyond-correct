@@ -1,4 +1,5 @@
 import { ui } from "../language"
+import type { QuizDraft } from "../examProgress"
 import { useState } from "react"
 import type {
     Question,
@@ -12,20 +13,23 @@ import { gradeQuiz } from "../grading"
 interface QuizProps {
     questions: Question[]
     masteredWords: Set<string>
+    draft?: QuizDraft
+    onDraft: (draft: QuizDraft) => void
+    submitted: boolean
     onComplete: (result: QuizResult) => void
 }
 
 export default function Quiz({
     questions,
     masteredWords,
-    onComplete
+    draft, onDraft, submitted, onComplete
 }: QuizProps) {
 
     const [wordBank] = useState(() =>
-        buildWordBank(questions, masteredWords)
+        draft?.wordBank ?? buildWordBank(questions, masteredWords)
     )
     const [answers, setAnswers] = useState<UserAnswer[]>(
-        () => questions.map(q => ({
+        () => draft?.answers ?? questions.map(q => ({
             questionId: q.id,
             answer: "",
             guessed: false
@@ -33,26 +37,26 @@ export default function Quiz({
     )
 
     const [result, setResult] =
-        useState<QuizResult | null>(null)
+        useState<QuizResult | null>(() => submitted ? gradeQuiz(questions, answers) : null)
 
     function updateAnswer(id: number, value: string) {
-        setAnswers(previous =>
-            previous.map(a =>
-                a.questionId === id
-                    ? { ...a, answer: value }
-                    : a
-            )
+        const next = answers.map(a =>
+            a.questionId === id
+                ? { ...a, answer: value }
+                : a
         )
+        setAnswers(next)
+        onDraft({ answers: next, wordBank })
     }
 
     function toggleGuess(id: number) {
-        setAnswers(previous =>
-            previous.map(a =>
-                a.questionId === id
-                    ? { ...a, guessed: !a.guessed }
-                    : a
-            )
+        const next = answers.map(a =>
+            a.questionId === id
+                ? { ...a, guessed: !a.guessed }
+                : a
         )
+        setAnswers(next)
+        onDraft({ answers: next, wordBank })
     }
 
     function handleSubmit() {
@@ -60,6 +64,7 @@ export default function Quiz({
 
         const score = gradeQuiz(questions, answers)
 
+        onDraft({ answers, wordBank })
         setResult(score)
 
         onComplete(score)
@@ -76,6 +81,8 @@ export default function Quiz({
 
                 const isCorrect =
                     current.answer === question.answer
+                const formDiffers = question.answerForm
+                    && question.answerForm.toLocaleLowerCase() !== question.answer.toLocaleLowerCase()
 
                 return (
                     <div className="panel question" key={question.id}>
@@ -138,11 +145,39 @@ export default function Quiz({
 
                                 <p>
                                     {ui("Answer:", "正确答案：")} {question.answer}
+                                    {formDiffers && <> → <strong lang={question.language}>{question.answerForm}</strong></>}
                                 </p>
 
-                                <p>
-                                    {ui(question.language === "en" ? "Meaning:" : "Translation:", "中文翻译：")} <span>{question.translation}</span>
-                                </p>
+                                {question.answerForm && question.answerFormLabel && (
+                                    <p>
+                                        {ui("Form in the sentence:", "句中词形：")} <span lang={question.language}>{question.answerForm}</span>
+                                        <small> · {question.answerFormLabel}</small>
+                                    </p>
+                                )}
+
+                                {question.translation && (
+                                    <p>
+                                        {ui(question.language === "en" ? "Meaning:" : "Translation:", "中文翻译：")} <span>{question.translation}</span>
+                                    </p>
+                                )}
+
+                                {question.definition && (
+                                    <p className="definition">
+                                        {ui("Your original definition:", "你的原始释义：")} <span>{question.definition}</span>
+                                    </p>
+                                )}
+
+                                {question.exampleAttribution && (
+                                    <p className="example-credit">
+                                        {ui("Example source:", "例句来源：")} <a href={question.exampleAttribution.sourceUrl} target="_blank" rel="noreferrer">Tatoeba #{question.exampleAttribution.sourceId}</a>
+                                        {question.exampleAttribution.sourceAuthor && <> · {question.exampleAttribution.sourceAuthor}</>}
+                                        {question.exampleAttribution.translationId && (
+                                            <> · {ui("translation", "译文")} <a href={question.exampleAttribution.translationUrl} target="_blank" rel="noreferrer">#{question.exampleAttribution.translationId}</a>
+                                                {question.exampleAttribution.translationAuthor && <> ({question.exampleAttribution.translationAuthor})</>}</>
+                                        )}
+                                        <> · <a href={question.exampleAttribution.licenseUrl} target="_blank" rel="noreferrer">{question.exampleAttribution.license}</a></>
+                                    </p>
+                                )}
                             </div>
                         )}
 

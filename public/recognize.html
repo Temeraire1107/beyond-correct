@@ -29,12 +29,17 @@ async function readPdf(file, force) {
         const page = await doc.getPage(i)
         let text = ""
         if (!force) {
-            let y
+            let y, endX
             for (const item of (await page.getTextContent()).items) {
                 if (!item.str) continue
-                if (y !== undefined && Math.abs(y - item.transform[5]) > 3) text += "\n"
+                const itemY = item.transform[5]
+                const itemX = item.transform[4]
+                if (y !== undefined && Math.abs(itemY - y) > 3) text += "\n"
+                else if (endX !== undefined && itemX - endX > 1.5 && !text.endsWith("\n")) text += " "
                 y = item.transform[5]
-                text += item.str + (item.hasEOL ? "\n" : "")
+                text += item.str
+                endX = itemX + (item.width || 0)
+                if (item.hasEOL) { text += "\n"; y = undefined; endX = undefined }
             }
         }
         if (!/[a-zÀ-ÿ]/i.test(text)) {

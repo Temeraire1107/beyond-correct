@@ -1,0 +1,723 @@
+{
+  "note": "The previously mentioned 100-word list was not present in the workspace; this is a new deterministic 100-word sample, not claimed to be the original list.",
+  "metadata": {
+    "kind": "generated-fallback",
+    "reason": "The previously mentioned 100-word list was not present in the workspace; this is a new deterministic 100-word sample, not claimed to be the original list.",
+    "seed": 20261228,
+    "pool": "the first 10,000 eligible content lemmas, before the 5,000-word cutoff",
+    "words": 100
+  },
+  "words": [
+    "abbé",
+    "addition",
+    "admettre",
+    "adversaire",
+    "altérer",
+    "amasser",
+    "antidote",
+    "arnaquer",
+    "atterrir",
+    "bingo",
+    "blaguer",
+    "blessé",
+    "bordel",
+    "bougie",
+    "brûlant",
+    "brûlure",
+    "but",
+    "californien",
+    "chagriner",
+    "charlatan",
+    "chiot",
+    "clientèle",
+    "contagieux",
+    "contravention",
+    "crevé",
+    "cristal",
+    "croyant",
+    "curé",
+    "différent",
+    "distorsion",
+    "docile",
+    "déchiffrer",
+    "décimer",
+    "délirer",
+    "démocratique",
+    "démolition",
+    "démêler",
+    "enculé",
+    "entaille",
+    "exceptionnel",
+    "faction",
+    "fiche",
+    "filtrer",
+    "foret",
+    "formation",
+    "fresque",
+    "fricoter",
+    "frimeur",
+    "gala",
+    "glander",
+    "gracieux",
+    "gradin",
+    "grillé",
+    "génital",
+    "habitude",
+    "hangar",
+    "hideux",
+    "historique",
+    "identique",
+    "industrie",
+    "infection",
+    "ingrédient",
+    "injonction",
+    "liquider",
+    "magnétique",
+    "marron",
+    "match",
+    "mirage",
+    "moucher",
+    "méthane",
+    "météorite",
+    "niveau",
+    "obscurcir",
+    "obscurité",
+    "organe",
+    "palet",
+    "plaisant",
+    "potassium",
+    "procédé",
+    "propriété",
+    "quatre",
+    "racisme",
+    "ramasser",
+    "rançon",
+    "rasoir",
+    "respiratoire",
+    "récupérer",
+    "silhouette",
+    "soie",
+    "succomber",
+    "suprême",
+    "système",
+    "tissu",
+    "téléspectateur",
+    "usage",
+    "utilisation",
+    "vaillant",
+    "vierge",
+    "vif",
+    "évidence"
+  ],
+  "coverage": {
+    "words": 100,
+    "inPack": 57,
+    "inPackPct": 57.0,
+    "withAtLeastOneCandidate": 90,
+    "withAtLeastOneCandidatePct": 90.0,
+    "withStoredExample": 55,
+    "withStoredExamplePct": 55.0,
+    "details": [
+      {
+        "word": "abbé",
+        "inPack": false,
+        "candidateCountBeforeCap": 4,
+        "storedExamples": 0
+      },
+      {
+        "word": "addition",
+        "inPack": true,
+        "candidateCountBeforeCap": 11,
+        "storedExamples": 10
+      },
+      {
+        "word": "admettre",
+        "inPack": true,
+        "candidateCountBeforeCap": 108,
+        "storedExamples": 10
+      },
+      {
+        "word": "adversaire",
+        "inPack": true,
+        "candidateCountBeforeCap": 21,
+        "storedExamples": 10
+      },
+      {
+        "word": "altérer",
+        "inPack": false,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 0
+      },
+      {
+        "word": "amasser",
+        "inPack": false,
+        "candidateCountBeforeCap": 6,
+        "storedExamples": 0
+      },
+      {
+        "word": "antidote",
+        "inPack": true,
+        "candidateCountBeforeCap": 5,
+        "storedExamples": 5
+      },
+      {
+        "word": "arnaquer",
+        "inPack": true,
+        "candidateCountBeforeCap": 8,
+        "storedExamples": 8
+      },
+      {
+        "word": "atterrir",
+        "inPack": true,
+        "candidateCountBeforeCap": 24,
+        "storedExamples": 10
+      },
+      {
+        "word": "bingo",
+        "inPack": true,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "blaguer",
+        "inPack": true,
+        "candidateCountBeforeCap": 94,
+        "storedExamples": 10
+      },
+      {
+        "word": "blessé",
+        "inPack": true,
+        "candidateCountBeforeCap": 202,
+        "storedExamples": 10
+      },
+      {
+        "word": "bordel",
+        "inPack": true,
+        "candidateCountBeforeCap": 11,
+        "storedExamples": 10
+      },
+      {
+        "word": "bougie",
+        "inPack": true,
+        "candidateCountBeforeCap": 35,
+        "storedExamples": 10
+      },
+      {
+        "word": "brûlant",
+        "inPack": true,
+        "candidateCountBeforeCap": 9,
+        "storedExamples": 9
+      },
+      {
+        "word": "brûlure",
+        "inPack": true,
+        "candidateCountBeforeCap": 6,
+        "storedExamples": 6
+      },
+      {
+        "word": "but",
+        "inPack": true,
+        "candidateCountBeforeCap": 142,
+        "storedExamples": 10
+      },
+      {
+        "word": "californien",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "chagriner",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "charlatan",
+        "inPack": false,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 0
+      },
+      {
+        "word": "chiot",
+        "inPack": true,
+        "candidateCountBeforeCap": 20,
+        "storedExamples": 10
+      },
+      {
+        "word": "clientèle",
+        "inPack": false,
+        "candidateCountBeforeCap": 7,
+        "storedExamples": 0
+      },
+      {
+        "word": "contagieux",
+        "inPack": true,
+        "candidateCountBeforeCap": 6,
+        "storedExamples": 6
+      },
+      {
+        "word": "contravention",
+        "inPack": false,
+        "candidateCountBeforeCap": 5,
+        "storedExamples": 0
+      },
+      {
+        "word": "crevé",
+        "inPack": false,
+        "candidateCountBeforeCap": 13,
+        "storedExamples": 0
+      },
+      {
+        "word": "cristal",
+        "inPack": true,
+        "candidateCountBeforeCap": 10,
+        "storedExamples": 10
+      },
+      {
+        "word": "croyant",
+        "inPack": false,
+        "candidateCountBeforeCap": 4,
+        "storedExamples": 0
+      },
+      {
+        "word": "curé",
+        "inPack": true,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 1
+      },
+      {
+        "word": "différent",
+        "inPack": true,
+        "candidateCountBeforeCap": 226,
+        "storedExamples": 10
+      },
+      {
+        "word": "distorsion",
+        "inPack": true,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "docile",
+        "inPack": false,
+        "candidateCountBeforeCap": 4,
+        "storedExamples": 0
+      },
+      {
+        "word": "déchiffrer",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "décimer",
+        "inPack": false,
+        "candidateCountBeforeCap": 2,
+        "storedExamples": 0
+      },
+      {
+        "word": "délirer",
+        "inPack": true,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 1
+      },
+      {
+        "word": "démocratique",
+        "inPack": false,
+        "candidateCountBeforeCap": 15,
+        "storedExamples": 0
+      },
+      {
+        "word": "démolition",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "démêler",
+        "inPack": false,
+        "candidateCountBeforeCap": 2,
+        "storedExamples": 0
+      },
+      {
+        "word": "enculé",
+        "inPack": true,
+        "candidateCountBeforeCap": 11566,
+        "storedExamples": 10
+      },
+      {
+        "word": "entaille",
+        "inPack": false,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 0
+      },
+      {
+        "word": "exceptionnel",
+        "inPack": true,
+        "candidateCountBeforeCap": 8,
+        "storedExamples": 8
+      },
+      {
+        "word": "faction",
+        "inPack": false,
+        "candidateCountBeforeCap": 6,
+        "storedExamples": 0
+      },
+      {
+        "word": "fiche",
+        "inPack": true,
+        "candidateCountBeforeCap": 98,
+        "storedExamples": 10
+      },
+      {
+        "word": "filtrer",
+        "inPack": false,
+        "candidateCountBeforeCap": 4,
+        "storedExamples": 0
+      },
+      {
+        "word": "foret",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "formation",
+        "inPack": true,
+        "candidateCountBeforeCap": 15,
+        "storedExamples": 10
+      },
+      {
+        "word": "fresque",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "fricoter",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "frimeur",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "gala",
+        "inPack": true,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 1
+      },
+      {
+        "word": "glander",
+        "inPack": false,
+        "candidateCountBeforeCap": 12,
+        "storedExamples": 0
+      },
+      {
+        "word": "gracieux",
+        "inPack": false,
+        "candidateCountBeforeCap": 4,
+        "storedExamples": 0
+      },
+      {
+        "word": "gradin",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "grillé",
+        "inPack": true,
+        "candidateCountBeforeCap": 19,
+        "storedExamples": 10
+      },
+      {
+        "word": "génital",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "habitude",
+        "inPack": true,
+        "candidateCountBeforeCap": 314,
+        "storedExamples": 10
+      },
+      {
+        "word": "hangar",
+        "inPack": true,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 1
+      },
+      {
+        "word": "hideux",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "historique",
+        "inPack": true,
+        "candidateCountBeforeCap": 28,
+        "storedExamples": 10
+      },
+      {
+        "word": "identique",
+        "inPack": true,
+        "candidateCountBeforeCap": 12,
+        "storedExamples": 10
+      },
+      {
+        "word": "industrie",
+        "inPack": true,
+        "candidateCountBeforeCap": 32,
+        "storedExamples": 10
+      },
+      {
+        "word": "infection",
+        "inPack": true,
+        "candidateCountBeforeCap": 14,
+        "storedExamples": 10
+      },
+      {
+        "word": "ingrédient",
+        "inPack": true,
+        "candidateCountBeforeCap": 17,
+        "storedExamples": 10
+      },
+      {
+        "word": "injonction",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "liquider",
+        "inPack": true,
+        "candidateCountBeforeCap": 44,
+        "storedExamples": 10
+      },
+      {
+        "word": "magnétique",
+        "inPack": true,
+        "candidateCountBeforeCap": 7,
+        "storedExamples": 7
+      },
+      {
+        "word": "marron",
+        "inPack": true,
+        "candidateCountBeforeCap": 17,
+        "storedExamples": 10
+      },
+      {
+        "word": "match",
+        "inPack": true,
+        "candidateCountBeforeCap": 126,
+        "storedExamples": 10
+      },
+      {
+        "word": "mirage",
+        "inPack": false,
+        "candidateCountBeforeCap": 2,
+        "storedExamples": 0
+      },
+      {
+        "word": "moucher",
+        "inPack": false,
+        "candidateCountBeforeCap": 49,
+        "storedExamples": 0
+      },
+      {
+        "word": "méthane",
+        "inPack": false,
+        "candidateCountBeforeCap": 0,
+        "storedExamples": 0
+      },
+      {
+        "word": "météorite",
+        "inPack": false,
+        "candidateCountBeforeCap": 2,
+        "storedExamples": 0
+      },
+      {
+        "word": "niveau",
+        "inPack": true,
+        "candidateCountBeforeCap": 88,
+        "storedExamples": 10
+      },
+      {
+        "word": "obscurcir",
+        "inPack": false,
+        "candidateCountBeforeCap": 2,
+        "storedExamples": 0
+      },
+      {
+        "word": "obscurité",
+        "inPack": true,
+        "candidateCountBeforeCap": 16,
+        "storedExamples": 10
+      },
+      {
+        "word": "organe",
+        "inPack": true,
+        "candidateCountBeforeCap": 12,
+        "storedExamples": 10
+      },
+      {
+        "word": "palet",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "plaisant",
+        "inPack": false,
+        "candidateCountBeforeCap": 14,
+        "storedExamples": 0
+      },
+      {
+        "word": "potassium",
+        "inPack": false,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 0
+      },
+      {
+        "word": "procédé",
+        "inPack": false,
+        "candidateCountBeforeCap": 9,
+        "storedExamples": 0
+      },
+      {
+        "word": "propriété",
+        "inPack": true,
+        "candidateCountBeforeCap": 30,
+        "storedExamples": 10
+      },
+      {
+        "word": "quatre",
+        "inPack": true,
+        "candidateCountBeforeCap": 308,
+        "storedExamples": 10
+      },
+      {
+        "word": "racisme",
+        "inPack": false,
+        "candidateCountBeforeCap": 6,
+        "storedExamples": 0
+      },
+      {
+        "word": "ramasser",
+        "inPack": true,
+        "candidateCountBeforeCap": 33,
+        "storedExamples": 10
+      },
+      {
+        "word": "rançon",
+        "inPack": true,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 1
+      },
+      {
+        "word": "rasoir",
+        "inPack": true,
+        "candidateCountBeforeCap": 8,
+        "storedExamples": 8
+      },
+      {
+        "word": "respiratoire",
+        "inPack": true,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 3
+      },
+      {
+        "word": "récupérer",
+        "inPack": true,
+        "candidateCountBeforeCap": 39,
+        "storedExamples": 10
+      },
+      {
+        "word": "silhouette",
+        "inPack": false,
+        "candidateCountBeforeCap": 13,
+        "storedExamples": 0
+      },
+      {
+        "word": "soie",
+        "inPack": true,
+        "candidateCountBeforeCap": 14,
+        "storedExamples": 10
+      },
+      {
+        "word": "succomber",
+        "inPack": false,
+        "candidateCountBeforeCap": 6,
+        "storedExamples": 0
+      },
+      {
+        "word": "suprême",
+        "inPack": true,
+        "candidateCountBeforeCap": 11,
+        "storedExamples": 10
+      },
+      {
+        "word": "système",
+        "inPack": true,
+        "candidateCountBeforeCap": 116,
+        "storedExamples": 10
+      },
+      {
+        "word": "tissu",
+        "inPack": true,
+        "candidateCountBeforeCap": 23,
+        "storedExamples": 10
+      },
+      {
+        "word": "téléspectateur",
+        "inPack": false,
+        "candidateCountBeforeCap": 3,
+        "storedExamples": 0
+      },
+      {
+        "word": "usage",
+        "inPack": true,
+        "candidateCountBeforeCap": 55,
+        "storedExamples": 10
+      },
+      {
+        "word": "utilisation",
+        "inPack": true,
+        "candidateCountBeforeCap": 25,
+        "storedExamples": 10
+      },
+      {
+        "word": "vaillant",
+        "inPack": false,
+        "candidateCountBeforeCap": 1,
+        "storedExamples": 0
+      },
+      {
+        "word": "vierge",
+        "inPack": true,
+        "candidateCountBeforeCap": 9,
+        "storedExamples": 9
+      },
+      {
+        "word": "vif",
+        "inPack": true,
+        "candidateCountBeforeCap": 43,
+        "storedExamples": 10
+      },
+      {
+        "word": "évidence",
+        "inPack": true,
+        "candidateCountBeforeCap": 26,
+        "storedExamples": 10
+      }
+    ]
+  }
+}

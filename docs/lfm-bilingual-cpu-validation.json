@@ -1,0 +1,1359 @@
+{
+  "status": "completed",
+  "startedAt": "2026-12-28T22:06:23.485Z",
+  "completedAt": "2026-12-28T22:08:39.146Z",
+  "environment": {
+    "runtime": "Node v26.15.1",
+    "platform": "win32",
+    "architecture": "x64",
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct-ONNX",
+    "dtype": "q4",
+    "device": "cpu",
+    "note": "CPU q4 substitute validation, NOT the browser WebGPU q4f16 lfm-test.html run. All sentences and translations below are actual output of this run. Sampling is stochastic; reruns are not bit-reproducible."
+  },
+  "modelLoadMs": 11911,
+  "groups": {
+    "fr": [
+      "responsabilité",
+      "dévouement",
+      "patience",
+      "gentillesse",
+      "jalousie",
+      "honnêteté",
+      "confiance",
+      "courage"
+    ],
+    "en": [
+      "ambition",
+      "curiosity",
+      "determination",
+      "generosity",
+      "independence",
+      "creativity",
+      "confidence",
+      "wisdom"
+    ]
+  },
+  "settings": {
+    "maxSentenceAttempts": 6,
+    "sentenceSampling": {
+      "do_sample": true,
+      "temperature": [
+        0.55,
+        0.55,
+        0.55,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "top_p": 0.9,
+      "top_k": 40,
+      "max_new_tokens": 56
+    },
+    "translationSampling": {
+      "do_sample": false,
+      "max_new_tokens": 96
+    }
+  },
+  "hardGate": "One occurrence of one recognized form of the target lemma; 8–15 words; one complete sentence; basic clues; no common English leak in French; no other target word from the same group; no group-ambiguous surface; conservative abstract-framing blocklist enabled. French forms come from the on-demand Kaikki form index. Dictionary expressions are optional and never checked. This is not a grammar classifier.",
+  "translationTargets": [
+    "zh",
+    "en"
+  ],
+  "summary": {
+    "all": {
+      "words": 16,
+      "firstPass": 9,
+      "firstPassPct": 56.25,
+      "passedAfterRetry": 1,
+      "finalPass": 10,
+      "finalPassPct": 62.5,
+      "sentenceAttempts": 49,
+      "contaminatedSentenceRejections": 0,
+      "translations": 20,
+      "translationsPassed": 20,
+      "translationGroups": {
+        "fr->zh": {
+          "calls": 2,
+          "passed": 2
+        },
+        "fr->en": {
+          "calls": 2,
+          "passed": 2
+        },
+        "en->zh": {
+          "calls": 8,
+          "passed": 8
+        },
+        "en->en": {
+          "calls": 8,
+          "passed": 8
+        }
+      }
+    },
+    "byLanguage": {
+      "fr": {
+        "words": 8,
+        "firstPass": 1,
+        "firstPassPct": 12.5,
+        "passedAfterRetry": 1,
+        "finalPass": 2,
+        "finalPassPct": 25,
+        "sentenceAttempts": 41,
+        "contaminatedSentenceRejections": 0,
+        "translations": 4,
+        "translationsPassed": 4,
+        "translationGroups": {
+          "fr->zh": {
+            "calls": 2,
+            "passed": 2
+          },
+          "fr->en": {
+            "calls": 2,
+            "passed": 2
+          }
+        }
+      },
+      "en": {
+        "words": 8,
+        "firstPass": 8,
+        "firstPassPct": 100,
+        "passedAfterRetry": 0,
+        "finalPass": 8,
+        "finalPassPct": 100,
+        "sentenceAttempts": 8,
+        "contaminatedSentenceRejections": 0,
+        "translations": 16,
+        "translationsPassed": 16,
+        "translationGroups": {
+          "en->zh": {
+            "calls": 8,
+            "passed": 8
+          },
+          "en->en": {
+            "calls": 8,
+            "passed": 8
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "language": "fr",
+      "word": "responsabilité",
+      "avoidWords": [
+        "dévouement",
+        "patience",
+        "gentillesse",
+        "jalousie",
+        "honnêteté",
+        "confiance",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : responsabilité\nCatégorie : nom féminin\nExpressions utiles (facultatif) : responsabilité sociale ; degré de responsabilité ; responsabilité morale\nN’utilise aucun de ces autres mots cibles dans la phrase : « dévouement », « patience », « gentillesse », « jalousie », « honnêteté », « confiance », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « responsabilité » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; n’utilise qu’une seule forme du mot cible et jamais un synonyme à sa place.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 12595,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 3869,
+          "raw": "Elle a pris conscience de ses obligations en confirmant ses engagements chaque matin.",
+          "sentence": "Elle a pris conscience de ses obligations en confirmant ses engagements chaque matin.",
+          "blankSentence": "Elle a pris conscience de ses obligations en confirmant ses engagements chaque matin.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 1984,
+          "raw": "Elle a pris conscience de ses obligations et a ajusté ses habitudes.",
+          "sentence": "Elle a pris conscience de ses obligations et a ajusté ses habitudes.",
+          "blankSentence": "Elle a pris conscience de ses obligations et a ajusté ses habitudes.",
+          "words": 12,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 2057,
+          "raw": "Elle assume ses obligations avec constance, guidant son quotidien par des gestes précis.",
+          "sentence": "Elle assume ses obligations avec constance, guidant son quotidien par des gestes précis.",
+          "blankSentence": "Elle assume ses obligations avec constance, guidant son quotidien par des gestes précis.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 1586,
+          "raw": "Elle assume ses obligations avec un ordre serré et précis.",
+          "sentence": "Elle assume ses obligations avec un ordre serré et précis.",
+          "blankSentence": "Elle assume ses obligations avec un ordre serré et précis.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 1526,
+          "raw": "Elle assume ses obligations en préparant le lieu de son engagement.",
+          "sentence": "Elle assume ses obligations en préparant le lieu de son engagement.",
+          "blankSentence": "Elle assume ses obligations en préparant le lieu de son engagement.",
+          "words": 11,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 1572,
+          "raw": "Elle assumait chaque détail avec diligence et précision.",
+          "sentence": "Elle assumait chaque détail avec diligence et précision.",
+          "blankSentence": "Elle assumait chaque détail avec diligence et précision.",
+          "words": 8,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false,
+      "translations": []
+    },
+    {
+      "language": "fr",
+      "word": "dévouement",
+      "avoidWords": [
+        "responsabilité",
+        "patience",
+        "gentillesse",
+        "jalousie",
+        "honnêteté",
+        "confiance",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : dévouement\nCatégorie : nom masculin\nSens : Fait de s’investir pleinement dans une action, souvent au profit des autres.\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « patience », « gentillesse », « jalousie », « honnêteté », « confiance », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « dévouement » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 14036,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2665,
+          "raw": "Elle s’est engagée pleinement dans ce projet, travaillant sans relâche pour le succès de tous.",
+          "sentence": "Elle s’est engagée pleinement dans ce projet, travaillant sans relâche pour le succès de tous.",
+          "blankSentence": "Elle s’est engagée pleinement dans ce projet, travaillant sans relâche pour le succès de tous.",
+          "words": 15,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 2168,
+          "raw": "Elle a consacré son énergie à aider son ami lors d’un événement important.",
+          "sentence": "Elle a consacré son énergie à aider son ami lors d’un événement important.",
+          "blankSentence": "Elle a consacré son énergie à aider son ami lors d’un événement important.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 2846,
+          "raw": "Elle s’est engagée pleinement pour rappeler son rendez-vous à son voisin.",
+          "sentence": "Elle s’est engagée pleinement pour rappeler son rendez-vous à son voisin.",
+          "blankSentence": "Elle s’est engagée pleinement pour rappeler son rendez-vous à son voisin.",
+          "words": 11,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 1767,
+          "raw": "Elle s’est engagée pleinement pour ramener le groupe à temps.",
+          "sentence": "Elle s’est engagée pleinement pour ramener le groupe à temps.",
+          "blankSentence": "Elle s’est engagée pleinement pour ramener le groupe à temps.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 2198,
+          "raw": "Elle s’investit pleinement pour porter son projet à succès.",
+          "sentence": "Elle s’investit pleinement pour porter son projet à succès.",
+          "blankSentence": "Elle s’investit pleinement pour porter son projet à succès.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 2392,
+          "raw": "Elle s’est engagée fermement, guidant chaque étape avec détermination.",
+          "sentence": "Elle s’est engagée fermement, guidant chaque étape avec détermination.",
+          "blankSentence": "Elle s’est engagée fermement, guidant chaque étape avec détermination.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false,
+      "translations": []
+    },
+    {
+      "language": "fr",
+      "word": "patience",
+      "avoidWords": [
+        "responsabilité",
+        "dévouement",
+        "gentillesse",
+        "jalousie",
+        "honnêteté",
+        "confiance",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : patience\nCatégorie : nom féminin\nExpressions utiles (facultatif) : prendre patience ; prendre son mal en patience ; jeu de patience\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « dévouement », « gentillesse », « jalousie », « honnêteté », « confiance », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « patience » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; n’utilise qu’une seule forme du mot cible et jamais un synonyme à sa place.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 13936,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2383,
+          "raw": "Elle a pris soin de garder le temps précis pour son prochain rendez-vous.",
+          "sentence": "Elle a pris soin de garder le temps précis pour son prochain rendez-vous.",
+          "blankSentence": "Elle a pris soin de garder le temps précis pour son prochain rendez-vous.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 2573,
+          "raw": "Elle a pris son temps pour préparer le discours, montrant son calme face à la pression.",
+          "sentence": "Elle a pris son temps pour préparer le discours, montrant son calme face à la pression.",
+          "blankSentence": "Elle a pris son temps pour préparer le discours, montrant son calme face à la pression.",
+          "words": 16,
+          "reasons": [
+            "cible_0_fois",
+            "longueur_16"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 2487,
+          "raw": "Elle fixa attentivement le délai sur le carnet et prépara son espace avec calme.",
+          "sentence": "Elle fixa attentivement le délai sur le carnet et prépara son espace avec calme.",
+          "blankSentence": "Elle fixa attentivement le délai sur le carnet et prépara son espace avec calme.",
+          "words": 14,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 1927,
+          "raw": "Elle a choisi son calme pour avancer rapidement.",
+          "sentence": "Elle a choisi son calme pour avancer rapidement.",
+          "blankSentence": "Elle a choisi son calme pour avancer rapidement.",
+          "words": 8,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 2295,
+          "raw": "Elle a retenu son temps pour fixer le lieu de son prochain rendez-vous.",
+          "sentence": "Elle a retenu son temps pour fixer le lieu de son prochain rendez-vous.",
+          "blankSentence": "Elle a retenu son temps pour fixer le lieu de son prochain rendez-vous.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 2270,
+          "raw": "Elle a retenu son mal pour garder son temps bien géré.",
+          "sentence": "Elle a retenu son mal pour garder son temps bien géré.",
+          "blankSentence": "Elle a retenu son mal pour garder son temps bien géré.",
+          "words": 11,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false,
+      "translations": []
+    },
+    {
+      "language": "fr",
+      "word": "gentillesse",
+      "avoidWords": [
+        "responsabilité",
+        "dévouement",
+        "patience",
+        "jalousie",
+        "honnêteté",
+        "confiance",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : gentillesse\nCatégorie : nom féminin\nSens : Agrément accompagné de délicatesse.\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « dévouement », « patience », « jalousie », « honnêteté », « confiance », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « gentillesse » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 12267,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2151,
+          "raw": "Elle a offert une douce assistance à son ami en lui indiquant le chemin avec calme.",
+          "sentence": "Elle a offert une douce assistance à son ami en lui indiquant le chemin avec calme.",
+          "blankSentence": "Elle a offert une douce assistance à son ami en lui indiquant le chemin avec calme.",
+          "words": 16,
+          "reasons": [
+            "cible_0_fois",
+            "longueur_16"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 2113,
+          "raw": "Elle a fait attention en notant l’heure et en la collant sur la porte.",
+          "sentence": "Elle a fait attention en notant l’heure et en la collant sur la porte.",
+          "blankSentence": "Elle a fait attention en notant l’heure et en la collant sur la porte.",
+          "words": 14,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 1961,
+          "raw": "Elle a posé doucement le message sur la table pour marquer son engagement.",
+          "sentence": "Elle a posé doucement le message sur la table pour marquer son engagement.",
+          "blankSentence": "Elle a posé doucement le message sur la table pour marquer son engagement.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 2091,
+          "raw": "Elle ajusta la lumière avec une douce précision, guidant le moment de la journée.",
+          "sentence": "Elle ajusta la lumière avec une douce précision, guidant le moment de la journée.",
+          "blankSentence": "Elle ajusta la lumière avec une douce précision, guidant le moment de la journée.",
+          "words": 14,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 2158,
+          "raw": "Elle a offert un sourire sincère en saluant le passant près de la porte.",
+          "sentence": "Elle a offert un sourire sincère en saluant le passant près de la porte.",
+          "blankSentence": "Elle a offert un sourire sincère en saluant le passant près de la porte.",
+          "words": 14,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 1793,
+          "raw": "Elle a fait attention en écrivant le message avec une touche légère.",
+          "sentence": "Elle a fait attention en écrivant le message avec une touche légère.",
+          "blankSentence": "Elle a fait attention en écrivant le message avec une touche légère.",
+          "words": 12,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false,
+      "translations": []
+    },
+    {
+      "language": "fr",
+      "word": "jalousie",
+      "avoidWords": [
+        "responsabilité",
+        "dévouement",
+        "patience",
+        "gentillesse",
+        "honnêteté",
+        "confiance",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : jalousie\nCatégorie : nom féminin\nExpressions utiles (facultatif) : vert de jalousie ; délire de jalousie\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « dévouement », « patience », « gentillesse », « honnêteté », « confiance », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « jalousie » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; n’utilise qu’une seule forme du mot cible et jamais un synonyme à sa place.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 14593,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2228,
+          "raw": "Elle surveillait son emploi du temps avec une attention particulière.",
+          "sentence": "Elle surveillait son emploi du temps avec une attention particulière.",
+          "blankSentence": "Elle surveillait son emploi du temps avec une attention particulière.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 2328,
+          "raw": "Elle a remarqué son échange et a ajusté ses actions pour rester concentrée.",
+          "sentence": "Elle a remarqué son échange et a ajusté ses actions pour rester concentrée.",
+          "blankSentence": "Elle a remarqué son échange et a ajusté ses actions pour rester concentrée.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 2669,
+          "raw": "Elle a remarqué son manque d’attention et a ajusté ses habitudes pour mieux se rapprocher.",
+          "sentence": "Elle a remarqué son manque d’attention et a ajusté ses habitudes pour mieux se rapprocher.",
+          "blankSentence": "Elle a remarqué son manque d’attention et a ajusté ses habitudes pour mieux se rapprocher.",
+          "words": 15,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 2328,
+          "raw": "Elle a observé son horaire et l’a fixé au mur pour rester concentrée.",
+          "sentence": "Elle a observé son horaire et l’a fixé au mur pour rester concentrée.",
+          "blankSentence": "Elle a observé son horaire et l’a fixé au mur pour rester concentrée.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 2581,
+          "raw": "Elle a remarqué son ombre près de la fenêtre et s'est entendue un regard inquiet.",
+          "sentence": "Elle a remarqué son ombre près de la fenêtre et s'est entendue un regard inquiet.",
+          "blankSentence": "Elle a remarqué son ombre près de la fenêtre et s'est entendue un regard inquiet.",
+          "words": 15,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 2460,
+          "raw": "Elle observa attentivement chaque détail pour éviter tout oubli de rendez-vous.",
+          "sentence": "Elle observa attentivement chaque détail pour éviter tout oubli de rendez-vous.",
+          "blankSentence": "Elle observa attentivement chaque détail pour éviter tout oubli de rendez-vous.",
+          "words": 11,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false,
+      "translations": []
+    },
+    {
+      "language": "fr",
+      "word": "honnêteté",
+      "avoidWords": [
+        "responsabilité",
+        "dévouement",
+        "patience",
+        "gentillesse",
+        "jalousie",
+        "confiance",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : honnêteté\nCatégorie : nom féminin\nSens : État moral constitué par l’instinct ou l’habitude de la vertu, de la probité.\nExpressions utiles (facultatif) : honnêteté intellectuelle\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « dévouement », « patience », « gentillesse », « jalousie », « confiance », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « honnêteté » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; n’utilise qu’une seule forme du mot cible et jamais un synonyme à sa place.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 14478,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2449,
+          "raw": "Elle a guidé son engagement en écrivant soigneusement son plan sur le tableau.",
+          "sentence": "Elle a guidé son engagement en écrivant soigneusement son plan sur le tableau.",
+          "blankSentence": "Elle a guidé son engagement en écrivant soigneusement son plan sur le tableau.",
+          "words": 13,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 2329,
+          "raw": "Elle agit avec une rigueur qui révèle sa vertu profonde.",
+          "sentence": "Elle agit avec une rigueur qui révèle sa vertu profonde.",
+          "blankSentence": "Elle agit avec une rigueur qui révèle sa vertu profonde.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 2565,
+          "raw": "Elle agit avec une clarté qui guide son chemin quotidien.",
+          "sentence": "Elle agit avec une clarté qui guide son chemin quotidien.",
+          "blankSentence": "Elle agit avec une clarté qui guide son chemin quotidien.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 2071,
+          "raw": "Elle maintient une rigueur constante dans son travail quotidien.",
+          "sentence": "Elle maintient une rigueur constante dans son travail quotidien.",
+          "blankSentence": "Elle maintient une rigueur constante dans son travail quotidien.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 5,
+          "generationMs": 2880,
+          "raw": "Elle se souvint souvent de ces moments où la vérité guidait ses actions, même sans se douter.",
+          "sentence": "Elle se souvint souvent de ces moments où la vérité guidait ses actions, même sans se douter.",
+          "blankSentence": "Elle se souvint souvent de ces moments où la vérité guidait ses actions, même sans se douter.",
+          "words": 17,
+          "reasons": [
+            "cible_0_fois",
+            "longueur_17",
+            "cadrage_abstrait"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": true,
+          "passed": false
+        },
+        {
+          "attempt": 6,
+          "generationMs": 2182,
+          "raw": "Elle a guidé son engagement avec fermeté et précision.",
+          "sentence": "Elle a guidé son engagement avec fermeté et précision.",
+          "blankSentence": "Elle a guidé son engagement avec fermeté et précision.",
+          "words": 9,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        }
+      ],
+      "passedAt": null,
+      "firstPass": false,
+      "finalPass": false,
+      "translations": []
+    },
+    {
+      "language": "fr",
+      "word": "confiance",
+      "avoidWords": [
+        "responsabilité",
+        "dévouement",
+        "patience",
+        "gentillesse",
+        "jalousie",
+        "honnêteté",
+        "courage"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : confiance\nCatégorie : nom féminin\nSens : Sentiment de sécurité vis-à-vis de quelqu’un ou quelque chose.\nExpressions utiles (facultatif) : faire confiance ; homme de confiance ; question de confiance\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « dévouement », « patience », « gentillesse », « jalousie », « honnêteté », « courage ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « confiance » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; n’utilise qu’une seule forme du mot cible et jamais un synonyme à sa place.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 12213,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2292,
+          "raw": "Elle s’est assurée de la bonne date avant la rencontre.",
+          "sentence": "Elle s’est assurée de la bonne date avant la rencontre.",
+          "blankSentence": "Elle s’est assurée de la bonne date avant la rencontre.",
+          "words": 10,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 2,
+          "generationMs": 2146,
+          "raw": "Elle a ressenti une assurance solide face à la situation à venir.",
+          "sentence": "Elle a ressenti une assurance solide face à la situation à venir.",
+          "blankSentence": "Elle a ressenti une assurance solide face à la situation à venir.",
+          "words": 12,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 3,
+          "generationMs": 2371,
+          "raw": "Elle a senti la sécurité dans ses gestes et a choisi de rester attentive.",
+          "sentence": "Elle a senti la sécurité dans ses gestes et a choisi de rester attentive.",
+          "blankSentence": "Elle a senti la sécurité dans ses gestes et a choisi de rester attentive.",
+          "words": 14,
+          "reasons": [
+            "cible_0_fois"
+          ],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": false
+        },
+        {
+          "attempt": 4,
+          "generationMs": 2853,
+          "raw": "Elle s’assura de son chemin avec sérénité, guidée par une confiance solide.",
+          "sentence": "Elle s’assura de son chemin avec sérénité, guidée par une confiance solide.",
+          "blankSentence": "Elle s’assura de son chemin avec sérénité, guidée par une _____ solide.",
+          "words": 12,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "matchedForm": "confiance",
+          "matchedFormLabel": "nom · nom féminin singulier",
+          "passed": true
+        }
+      ],
+      "passedAt": 3,
+      "firstPass": false,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Traduis la phrase suivante en chinois simplifié naturel.\nConserve tout le sens de la phrase, sans ajouter d’explication ni de commentaire.\nRéponds uniquement par la traduction.\nPhrase : Elle s’assura de son chemin avec sérénité, guidée par une confiance solide.",
+          "generationMs": 1108,
+          "raw": "她以平静的心态走着，受着坚定的信心指引。",
+          "translation": "她以平静的心态走着，受着坚定的信心指引。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Traduis la phrase suivante en anglais naturel.\nConserve tout le sens de la phrase, sans ajouter d’explication ni de commentaire.\nRéponds uniquement par la traduction.\nPhrase : Elle s’assura de son chemin avec sérénité, guidée par une confiance solide.",
+          "generationMs": 1442,
+          "raw": "She ensured her path was clear with calmness, guided by strong confidence.",
+          "translation": "She ensured her path was clear with calmness, guided by strong confidence.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "fr",
+      "word": "courage",
+      "avoidWords": [
+        "responsabilité",
+        "dévouement",
+        "patience",
+        "gentillesse",
+        "jalousie",
+        "honnêteté",
+        "confiance"
+      ],
+      "dictionaryHit": true,
+      "prompt": "Mot : courage\nCatégorie : nom masculin\nExpressions utiles (facultatif) : bon courage ; prendre courage ; trouver le courage\nN’utilise aucun de ces autres mots cibles dans la phrase : « responsabilité », « dévouement », « patience », « gentillesse », « jalousie », « honnêteté », « confiance ».\n\nÉcris une seule phrase naturelle en français de 8 à 15 mots.\nUtilise exactement une fois le mot cible « courage » : sa forme de base ou une seule forme conjuguée/accordée reconnue. N’emploie pas deux formes différentes de ce mot.\nEmploie le mot cible comme un nom ; ne l’utilise jamais comme un adverbe. Ajoute devant lui un déterminant ou une préposition appropriés (« le », « la », « du », « de la », « avec »). Tu peux l’accorder en genre et en nombre, mais n’utilise qu’une seule forme de ce nom.\nLes expressions ci-dessus sont des suggestions facultatives, pas une obligation.\nTu peux en utiliser une, t’en inspirer, ou écrire une autre phrase naturelle sans les employer.\nSi tu utilises une expression, tu peux conjuguer ou accorder normalement les autres verbes et mots ; n’utilise qu’une seule forme du mot cible et jamais un synonyme à sa place.\nFais comprendre le sens par une action ou un comportement concret et observable dans une situation précise de la vie quotidienne.\nNe donne pas de définition abstraite et évite les formules vagues comme « guide ses choix », « se manifeste dans », « joue un rôle », « représente » ou « est important ».\nMontre une scène observable : qui fait quoi, où, avec quel objet ou quelle conséquence.\nExemple de scène concrète : « Elle a noté l’heure sur un papier et l’a collé sur la porte pour ne pas oublier son rendez-vous. »\nLe contexte doit permettre de deviner le sens du mot.\nRespecte la grammaire française.\nRéponds uniquement par la phrase complète.",
+      "totalMs": 4803,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 2546,
+          "raw": "Il décida d’avancer malgré la peur, prenant courage avec détermination.",
+          "sentence": "Il décida d’avancer malgré la peur, prenant courage avec détermination.",
+          "blankSentence": "Il décida d’avancer malgré la peur, prenant _____ avec détermination.",
+          "words": 10,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "matchedForm": "courage",
+          "matchedFormLabel": "nom · nom masculin singulier",
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Traduis la phrase suivante en chinois simplifié naturel.\nConserve tout le sens de la phrase, sans ajouter d’explication ni de commentaire.\nRéponds uniquement par la traduction.\nPhrase : Il décida d’avancer malgré la peur, prenant courage avec détermination.",
+          "generationMs": 1255,
+          "raw": "他尽管害怕，还是决定前进，充满勇气和决心。",
+          "translation": "他尽管害怕，还是决定前进，充满勇气和决心。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Traduis la phrase suivante en anglais naturel.\nConserve tout le sens de la phrase, sans ajouter d’explication ni de commentaire.\nRéponds uniquement par la traduction.\nPhrase : Il décida d’avancer malgré la peur, prenant courage avec détermination.",
+          "generationMs": 1002,
+          "raw": "He chose to move forward despite the fear, showing courage with determination.",
+          "translation": "He chose to move forward despite the fear, showing courage with determination.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "ambition",
+      "avoidWords": [
+        "curiosity",
+        "determination",
+        "generosity",
+        "independence",
+        "creativity",
+        "confidence",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"ambition\"\nDo not use any of these other target words in the sentence: \"curiosity\", \"determination\", \"generosity\", \"independence\", \"creativity\", \"confidence\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"ambition\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 2660,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1375,
+          "raw": "She pursued her ambition by applying for the leadership role at her workplace.",
+          "sentence": "She pursued her ambition by applying for the leadership role at her workplace.",
+          "blankSentence": "She pursued her _____ by applying for the leadership role at her workplace.",
+          "words": 13,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She pursued her ambition by applying for the leadership role at her workplace.",
+          "generationMs": 696,
+          "raw": "她通过申请公司的领导职位来实现自己的抱负。",
+          "translation": "她通过申请公司的领导职位来实现自己的抱负。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She pursued her ambition by applying for the leadership role at her workplace.",
+          "generationMs": 590,
+          "raw": "She worked hard to become a leader at her job.",
+          "translation": "She worked hard to become a leader at her job.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "curiosity",
+      "avoidWords": [
+        "ambition",
+        "determination",
+        "generosity",
+        "independence",
+        "creativity",
+        "confidence",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"curiosity\"\nDo not use any of these other target words in the sentence: \"ambition\", \"determination\", \"generosity\", \"independence\", \"creativity\", \"confidence\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"curiosity\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 3240,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1479,
+          "raw": "She leaned closer to examine the ancient artifact, driven by her curiosity.",
+          "sentence": "She leaned closer to examine the ancient artifact, driven by her curiosity.",
+          "blankSentence": "She leaned closer to examine the ancient artifact, driven by her _____.",
+          "words": 12,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She leaned closer to examine the ancient artifact, driven by her curiosity.",
+          "generationMs": 795,
+          "raw": "她因好奇心而更近了古物，继续研究。",
+          "translation": "她因好奇心而更近了古物，继续研究。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She leaned closer to examine the ancient artifact, driven by her curiosity.",
+          "generationMs": 967,
+          "raw": "She got closer to look at the old object because she wanted to know more.",
+          "translation": "She got closer to look at the old object because she wanted to know more.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "determination",
+      "avoidWords": [
+        "ambition",
+        "curiosity",
+        "generosity",
+        "independence",
+        "creativity",
+        "confidence",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"determination\"\nDo not use any of these other target words in the sentence: \"ambition\", \"curiosity\", \"generosity\", \"independence\", \"creativity\", \"confidence\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"determination\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 2889,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1269,
+          "raw": "She showed determination by finishing the project ahead of schedule despite challenges.",
+          "sentence": "She showed determination by finishing the project ahead of schedule despite challenges.",
+          "blankSentence": "She showed _____ by finishing the project ahead of schedule despite challenges.",
+          "words": 12,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She showed determination by finishing the project ahead of schedule despite challenges.",
+          "generationMs": 788,
+          "raw": "她在面对挑战的情况下，依然坚持按时完成项目。",
+          "translation": "她在面对挑战的情况下，依然坚持按时完成项目。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She showed determination by finishing the project ahead of schedule despite challenges.",
+          "generationMs": 832,
+          "raw": "She worked hard and completed the project early, even when things got tough.",
+          "translation": "She worked hard and completed the project early, even when things got tough.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "generosity",
+      "avoidWords": [
+        "ambition",
+        "curiosity",
+        "determination",
+        "independence",
+        "creativity",
+        "confidence",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"generosity\"\nDo not use any of these other target words in the sentence: \"ambition\", \"curiosity\", \"determination\", \"independence\", \"creativity\", \"confidence\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"generosity\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 3214,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1476,
+          "raw": "She showed generosity by sharing her lunch with a neighbor who was hungry.",
+          "sentence": "She showed generosity by sharing her lunch with a neighbor who was hungry.",
+          "blankSentence": "She showed _____ by sharing her lunch with a neighbor who was hungry.",
+          "words": 13,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She showed generosity by sharing her lunch with a neighbor who was hungry.",
+          "generationMs": 1189,
+          "raw": "她通过和饥饿的邻居分享午餐展现了慷慨。",
+          "translation": "她通过和饥饿的邻居分享午餐展现了慷慨。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She showed generosity by sharing her lunch with a neighbor who was hungry.",
+          "generationMs": 549,
+          "raw": "She helped her neighbor by giving them her lunch.",
+          "translation": "She helped her neighbor by giving them her lunch.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "independence",
+      "avoidWords": [
+        "ambition",
+        "curiosity",
+        "determination",
+        "generosity",
+        "creativity",
+        "confidence",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"independence\"\nDo not use any of these other target words in the sentence: \"ambition\", \"curiosity\", \"determination\", \"generosity\", \"creativity\", \"confidence\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"independence\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 3200,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1234,
+          "raw": "She emphasized her independence by leaving the keys outside her home.",
+          "sentence": "She emphasized her independence by leaving the keys outside her home.",
+          "blankSentence": "She emphasized her _____ by leaving the keys outside her home.",
+          "words": 11,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She emphasized her independence by leaving the keys outside her home.",
+          "generationMs": 1055,
+          "raw": "她通过把钥匙放在外面来强调自己的独立性。",
+          "translation": "她通过把钥匙放在外面来强调自己的独立性。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She emphasized her independence by leaving the keys outside her home.",
+          "generationMs": 911,
+          "raw": "She showed she was independent by putting the keys in the front.",
+          "translation": "She showed she was independent by putting the keys in the front.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "creativity",
+      "avoidWords": [
+        "ambition",
+        "curiosity",
+        "determination",
+        "generosity",
+        "independence",
+        "confidence",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"creativity\"\nDo not use any of these other target words in the sentence: \"ambition\", \"curiosity\", \"determination\", \"generosity\", \"independence\", \"confidence\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"creativity\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 2626,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1223,
+          "raw": "She demonstrated creativity by designing a unique mural for the community wall.",
+          "sentence": "She demonstrated creativity by designing a unique mural for the community wall.",
+          "blankSentence": "She demonstrated _____ by designing a unique mural for the community wall.",
+          "words": 12,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She demonstrated creativity by designing a unique mural for the community wall.",
+          "generationMs": 612,
+          "raw": "她通过设计独特的社区墙画展示了创造力。",
+          "translation": "她通过设计独特的社区墙画展示了创造力。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She demonstrated creativity by designing a unique mural for the community wall.",
+          "generationMs": 791,
+          "raw": "She showed original thinking by making a special mural for the community.",
+          "translation": "She showed original thinking by making a special mural for the community.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "confidence",
+      "avoidWords": [
+        "ambition",
+        "curiosity",
+        "determination",
+        "generosity",
+        "independence",
+        "creativity",
+        "wisdom"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"confidence\"\nDo not use any of these other target words in the sentence: \"ambition\", \"curiosity\", \"determination\", \"generosity\", \"independence\", \"creativity\", \"wisdom\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"confidence\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 3616,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1362,
+          "raw": "She felt her confidence as she confidently shared her ideas at the meeting.",
+          "sentence": "She felt her confidence as she confidently shared her ideas at the meeting.",
+          "blankSentence": "She felt her _____ as she confidently shared her ideas at the meeting.",
+          "words": 13,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She felt her confidence as she confidently shared her ideas at the meeting.",
+          "generationMs": 1185,
+          "raw": "她在会议上自信地分享自己的想法时，感觉到自己的信心越来越强。",
+          "translation": "她在会议上自信地分享自己的想法时，感觉到自己的信心越来越强。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She felt her confidence as she confidently shared her ideas at the meeting.",
+          "generationMs": 1070,
+          "raw": "She became more sure of herself while talking about her ideas in the meeting.",
+          "translation": "She became more sure of herself while talking about her ideas in the meeting.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "word": "wisdom",
+      "avoidWords": [
+        "ambition",
+        "curiosity",
+        "determination",
+        "generosity",
+        "independence",
+        "creativity",
+        "confidence"
+      ],
+      "dictionaryHit": false,
+      "prompt": "Target word: \"wisdom\"\nDo not use any of these other target words in the sentence: \"ambition\", \"curiosity\", \"determination\", \"generosity\", \"independence\", \"creativity\", \"confidence\".\n\nWrite one natural English sentence of 8 to 15 words.\nUse the exact target word \"wisdom\" exactly once, without changing its spelling or form.\nShow the meaning through a concrete, observable action or behavior in a specific everyday situation.\nDo not give an abstract definition and avoid vague wording such as \"guides his choices\", \"plays a role\", \"is important\" or \"represents\".\nShow a scene someone could observe: who does what, where, with which object, or with what consequence.\nConcrete scene example: \"She wrote the appointment time on a note and taped it to the door so she would not forget.\"\nThe context must make the meaning of the word clear.\nUse correct English grammar.\nReturn only the complete sentence.",
+      "totalMs": 2771,
+      "attempts": [
+        {
+          "attempt": 1,
+          "generationMs": 1136,
+          "raw": "She carefully applied wisdom while organizing her workspace.",
+          "sentence": "She carefully applied wisdom while organizing her workspace.",
+          "blankSentence": "She carefully applied _____ while organizing her workspace.",
+          "words": 8,
+          "reasons": [],
+          "otherTargetsFound": [],
+          "abstractFraming": false,
+          "passed": true
+        }
+      ],
+      "passedAt": 0,
+      "firstPass": true,
+      "finalPass": true,
+      "translations": [
+        {
+          "target": "zh",
+          "prompt": "Translate the following English sentence into natural Simplified Chinese.\nKeep the full meaning of the sentence. Do not add explanations or comments.\nReturn only the translation.\nSentence: She carefully applied wisdom while organizing her workspace.",
+          "generationMs": 787,
+          "raw": "她在整理工作空间时谨慎地运用了智慧。",
+          "translation": "她在整理工作空间时谨慎地运用了智慧。",
+          "reasons": [],
+          "passed": true
+        },
+        {
+          "target": "en",
+          "prompt": "Explain the meaning of the following English sentence in simpler English.\nDo not repeat the original sentence. Return only the simpler English explanation.\nSentence: She carefully applied wisdom while organizing her workspace.",
+          "generationMs": 849,
+          "raw": "She did a good job using good judgment while setting up her work area.",
+          "translation": "She did a good job using good judgment while setting up her work area.",
+          "reasons": [],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

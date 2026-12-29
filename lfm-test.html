@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond Correct · 本地模型测试</title>
+<style>
+body{max-width:760px;margin:6vh auto;padding:1rem;background:#faf9ff;color:#242039;font:17px/1.6 system-ui}
+button,select,textarea{font:inherit;padding:.55em;border:1px solid #ccc;border-radius:8px}
+button{background:#5943cc;color:white;cursor:pointer}button:disabled{opacity:.6}
+textarea{width:95%}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a{color:#5943cc}
+</style>
+<h1>本地小模型例句测试</h1>
+<p>先检测下载源。生成时首次下载约 255 MB（350M）、570 MB（Qwen）、760 MB（1.2B）、1.2 GB（1.7B）或 2.8 GB（4B） 权重及配套文件，建议使用 Wi-Fi。只生成本地例句与翻译/释义，不调用 API。</p>
+<p>法语“本地词典”模式会按首字母读取词典分片，浏览器只下载并缓存实际查询到的字母。全部压缩分片约 9.2 MB；词典没有条目或加载失败时自动回退普通法语提示词。词典数据来自 <a href="https://kaikki.org/frwiktionary/rawdata.html">Wiktionnaire / Kaikki.org</a>，表达排序另用 Lexique（CC BY-SA 4.0），许可见 <a href="./dictionary/fr/ATTRIBUTION.md">署名与许可</a>。词性、阴阳性、释义和搭配只是辅助信息；搭配可选。首次提示强调词性，重试时可补充搭配或释义；程序硬性检查目标词、完整句和同组禁用词，并对部分明显抽象模板触发重试（不是通用语法检查）。通过后还会单独生成中文或英文翻译/释义。</p>
+<select id="source"><option value="lfm12" selected>LFM2.5-1.2B-Instruct · Hugging Face</option><option value="qwen17">Qwen3-1.7B · Hugging Face</option><option value="qwen4">Qwen3-4B</option><option value="qwen">Qwen3-0.6B · Hugging Face</option><option value="hf">LFM2.5-350M · Hugging Face</option><option value="ms">LFM2.5-350M · 魔搭 · onnx-community（待验证）</option></select>
+<p>法语变位/性数配合索引约 9.9 MB，按句中词形首字母加载。例如目标 <code>prendre</code>、生成 “Elle prend le bus…” 时会识别并挖去 <code>prend</code>，结果区显示 <code>prendre → prend</code>（直陈式现在时第三人称单数）；正式站的词库下拉仍显示原形 <code>prendre</code>，提交后显示句中词形 <code>prend</code>。</p>
+<button id="check">检测文件</button>
+<p><select id="lang"><option value="fr">法语</option><option value="en">英语</option></select> 每次最多 8 个词 · 翻译/释义语言 <select id="translation"><option value="zh" selected>简体中文</option><option value="en">English</option></select></p>
+<p>法语模式提示词 <select id="instruction"><option value="guided" selected>法语 + 本地词典（自动查询）</option><option value="en">英文指令（通用）</option><option value="fr">法语指令（通用）</option></select></p><textarea id="words" rows="3">responsabilité, dévouement, patience, gentillesse, jalousie, honnêteté, confiance, courage</textarea>
+<p><button id="go">加载模型并测试</button></p>
+<output id="status"></output><pre id="results"></pre>
+<script type="module" src="./src/lfm-test.ts"></script></html>
